@@ -37,13 +37,16 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
+      - name: Run tests
+        run: npm test
+
       - name: Refresh scholarship data
         env:
           MAX_UNIVERSITIES_PER_DIRECTORY: "0"
-          MAX_SCHOLARSHIP_PAGES: "180"
+          MAX_SCHOLARSHIP_PAGES: "450"
           MIN_SCHOLARSHIP_SCORE: "10"
-          MAX_CANDIDATE_URLS_PER_SOURCE: "8"
-          CONCURRENT_CANDIDATE_FETCHES: "12"
+          MAX_CANDIDATE_URLS_PER_SOURCE: "10"
+          CONCURRENT_CANDIDATE_FETCHES: "16"
         run: npm run refresh
 
       - name: Commit refreshed data

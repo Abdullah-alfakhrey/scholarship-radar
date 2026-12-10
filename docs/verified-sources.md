@@ -1,39 +1,134 @@
-# Verified Sources
+# Verified sources
 
-This is the current verified source registry used by the crawler. The machine-readable source of truth is `data/verified-source-registry.json`.
+The crawler reads these sources twice a day. The machine-readable list, with seed URLs and notes, is `data/verified-source-registry.json`. Sources marked *(paused)* have `crawlerEnabled: false`.
 
-## Official Scholarship Hubs
+## Scholarship programmes and government schemes (45)
 
-- Commonwealth Scholarship Commission
-- Gates Cambridge
-- Clarendon Scholarships
-- Fulbright Foreign Student Program
-- Knight-Hennessy Scholars
-- DAAD Scholarships
-- Erasmus Mundus Catalogue
-- Swedish Institute Scholarships
-- University of Sydney Scholarships
-- HBKU Admissions
-- Khalifa University Admissions
-- KAUST Study
-- Qatar University Graduate Admissions
+- [A*STAR – Singapore International Graduate Award](https://www.a-star.edu.sg/Scholarships/for-graduate-studies/singapore-international-graduate-award-singa)
+- [AUF – Bourses de la Francophonie](https://www.auf.org/nouvelles_auf/appels-a-candidatures/)
+- [Australia Awards Scholarships](https://www.dfat.gov.au/people-to-people/australia-awards/australia-awards-scholarships)
+- [Chevening Scholarships](https://www.chevening.org/scholarships/)
+- [Chinese Government Scholarship (CSC)](https://en.csc.edu.cn/)
+- [Clarendon Scholarships](https://www.ox.ac.uk/clarendon)
+- [Commonwealth Scholarship Commission](https://cscuk.fcdo.gov.uk/scholarships/)
+- [DAAD Scholarships](https://www.daad.de/en/studying-in-germany/scholarships/daad-scholarships/)
+- [EPFL Doctoral School](https://www.epfl.ch/education/phd/admission-criteria/)
+- [Erasmus Mundus Catalogue](https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en)
+- [ETH Zurich Doctoral Studies](https://ethz.ch/en/doctorate.html)
+- [French Eiffel Excellence Scholarship](https://www.campusfrance.org/en/eiffel-scholarship-program-of-excellence)
+- [Fulbright Foreign Student Program](https://foreign.fulbrightonline.org/about/foreign-student-program)
+- [Gates Cambridge](https://www.gatescambridge.org/programme/the-scholarship/)
+- [Global Korea Scholarship](https://www.studyinkorea.go.kr/cmm/plan/scholarship.do)
+- [Government of Ireland International Education Scholarships](https://hea.ie/policy/internationalisation/goi-ies/)
+- [HBKU Admissions](https://www.hbku.edu.qa/en/admissions)
+- [Hong Kong PhD Fellowship Scheme (HKPFS)](https://cerg1.ugc.edu.hk/hkpfs/index.html)
+- [Islamic Development Bank Scholarships](https://www.isdb.org/scholarships)
+- [Italian Government Scholarships for Foreigners](https://www.esteri.it/en/opportunita/borse-di-studio/per-stranieri/)
+- [Japanese Government MEXT Scholarship](https://www.studyinjapan.go.jp/en/smap-stopj-applications-scholarship.html)
+- [Joint Japan/World Bank Graduate Scholarship Program](https://www.worldbank.org/en/programs/scholarships/jj-wbgsp)
+- [KAUST Study](https://admissions.kaust.edu.sa/how-to-apply/admission-timelines)
+- [Khalifa University Admissions](https://www.ku.ac.ae/admissions)
+- [Knight-Hennessy Scholars](https://knight-hennessy.stanford.edu/admission)
+- [Marie Skłodowska-Curie Actions (MSCA)](https://marie-sklodowska-curie-actions.ec.europa.eu/actions/doctoral-networks)
+- [Master Mind Scholarship](https://www.studyinflanders.be/scholarships/master-mind-scholarships)
+- [Max Planck IMPRS PhD Programs](https://www.mpg.de/imprs/open_positions)
+- [McCall MacBain Scholars](https://mccallmacbainscholars.org/apply/)
+- [NAWA Poland – Scholarships for Foreigners](https://nawa.gov.pl/en/students/incoming-to-poland/scholarships-and-fellowships)
+- [New Zealand International Scholarships](https://www.mfat.govt.nz/en/aid-and-development/new-zealand-scholarships/)
+- [OeAD Austria – Scholarships](https://oead.at/en/to-austria/grants-scholarships/)
+- [Orange Tulip Scholarship (Netherlands)](https://www.nuffic.nl/en/subjects/orange-tulip-scholarship)
+- [Qatar University Graduate Admissions](https://www.qu.edu.qa/en-us/students/admission/graduate/)
+- [Rhodes Scholarships](https://www.rhodeshouse.ox.ac.uk/scholarships/the-scholarship/)
+- [Rotary Peace Fellowships](https://www.rotary.org/en/our-programs/peace-fellowships)
+- [Schwarzman Scholars](https://www.schwarzmanscholars.org/)
+- [Stipendium Hungaricum](https://stipendiumhungaricum.hu/)
+- [Swedish Institute Scholarships](https://si.se/en/apply/scholarships/)
+- [Swiss Government Excellence Scholarships](https://www.sbfi.admin.ch/en/swiss-government-excellence-scholarships)
+- [Taiwan Scholarship Program](https://www.studyintaiwan.org/scholarship)
+- [Türkiye Scholarships](https://www.turkiyeburslari.gov.tr/fulltimeprograms)
+- [University of Sydney Scholarships](https://www.sydney.edu.au/scholarships/)
+- [Vanier Canada Graduate Scholarships](https://vanier.gc.ca/en/home-accueil.html) *(paused)*
+- [VLIR-UOS Scholarships (Belgium)](https://www.vliruos.be/en/scholarships/our-scholarships)
+- [Yenching Academy](https://yenchingacademy.pku.edu.cn/ADMISSIONS.htm)
 
-## Scholarship Directories
+## University funding pages (51)
 
-- Opportunities Corners
-- Scholarship Roar
-- Scholars4Dev
-- WeMakeScholars
+- [Australian National University – Scholarships](https://www.anu.edu.au/study/scholarships/find-a-scholarship)
+- [Cambridge Trust – Scholarships](https://www.cambridgetrust.org/scholarships/)
+- [Carnegie Mellon University – Graduate Fellowships](https://www.cmu.edu/graduate/prospective-students/funding-your-degree/index.html)
+- [Columbia University – Graduate Fellowships](https://gsas.columbia.edu/student-guide/financial-support/fellowships)
+- [Cornell Graduate School – Funding](https://gradschool.cornell.edu/financial-support/fellowships/)
+- [Durham University – Research Studentships](https://www.durham.ac.uk/study/postgraduate/fees-and-funding/doctoral/)
+- [Ghent University – PhD Scholarships](https://www.ugent.be/en/research/phd/prospective-students/scholarships)
+- [Heidelberg University – International Scholars](https://www.uni-heidelberg.de/en/research/graduate-education/graduate-programs/scholarships)
+- [HKUST – Fellowships and Awards](https://pg.ust.hk/prospective-students/fellowship-and-awards/)
+- [Imperial College London – Graduate Scholarships](https://www.imperial.ac.uk/study/fees-and-funding/postgraduate-doctoral/grants-scholarships/presidents-phd/)
+- [KAIST – Graduate Scholarships](https://www.kaist.ac.kr/en/html/campus/07.html)
+- [King's College London – Graduate Scholarships](https://www.kcl.ac.uk/study/postgraduate-research/funding)
+- [KTH Royal Institute of Technology – PhD](https://www.kth.se/en/studies/phd)
+- [KU Leuven – Doctoral Fellowships](https://www.kuleuven.be/english/research/phd/scholarships)
+- [Leiden University – PhD Scholarships](https://www.universiteitleiden.nl/en/education/study-at-leiden-university/scholarships-and-funding)
+- [LSE – Graduate Scholarships and Funding](https://www.lse.ac.uk/study-at-lse/Graduate/fees-and-funding/postgraduate-scholarships-and-funding)
+- [Lund University – Scholarships and PhD](https://www.lu.se/study-in-sweden/why-lund-university/scholarships-and-funding)
+- [MBZUAI Admissions](https://mbzuai.ac.ae/study/admission-process)
+- [MIT – Graduate Fellowships and Funding](https://gradadmissions.mit.edu/financial-support/fellowships)
+- [Monash University – Graduate Research Scholarships](https://www.monash.edu/graduate-research/future-students/scholarships)
+- [Nanyang Technological University – Research Scholarships](https://www.ntu.edu.sg/admissions/graduate/financialmatters/scholarships)
+- [National University of Singapore – Research Scholarships](https://nusgs.nus.edu.sg/scholarships/)
+- [POSTECH – International Graduate Scholarships](https://international.postech.ac.kr/admissions/scholarship/)
+- [Princeton Graduate School – Fellowships](https://gradschool.princeton.edu/costs-funding/sources-funding/university-fellowships)
+- [Stockholm University – PhD Programmes](https://www.su.se/english/education/phd-programmes)
+- [Technical University of Munich – Doctoral Positions](https://www.tum.de/en/studies/degree-programs/detail/doctorate)
+- [TU Delft – PhD Positions](https://www.tudelft.nl/en/education/programmes/phd)
+- [TU Eindhoven – PhD Positions](https://www.tue.nl/en/education/phd-program/)
+- [UCL Graduate Scholarships](https://www.ucl.ac.uk/scholarships/research-excellence-scholarship)
+- [University of Bath – Postgraduate Scholarships](https://www.bath.ac.uk/guides/funding-your-postgraduate-studies/)
+- [University of Bristol – Postgraduate Scholarships](https://www.bristol.ac.uk/fees-funding/postgraduate/phd/)
+- [University of British Columbia – Graduate Scholarships](https://www.grad.ubc.ca/scholarships-awards-funding)
+- [University of Copenhagen – PhD Programmes](https://candidate.ku.dk/phd/)
+- [University of Edinburgh – Research Scholarships](https://registryservices.ed.ac.uk/student-funding/postgraduate/international/other-funding/doctoral-college)
+- [University of Glasgow – Postgraduate Scholarships](https://www.gla.ac.uk/postgraduate/scholarships/)
+- [University of Groningen – PhD Programmes](https://www.rug.nl/education/phd-programmes/)
+- [University of Hong Kong – Scholarships](https://gradsch.hku.hk/gradsch/prospective-students/scholarship-grants-fellowships)
+- [University of Leeds – PhD Scholarships](https://scholarships.leeds.ac.uk/)
+- [University of Manchester – Doctoral Scholarships](https://www.manchester.ac.uk/study/postgraduate-research/funding/)
+- [University of Melbourne – Scholarships](https://scholarships.unimelb.edu.au/)
+- [University of Nottingham – Postgraduate Funding](https://www.nottingham.ac.uk/pgstudy/funding/)
+- [University of Oslo – PhD Positions](https://www.uio.no/english/research/phd/)
+- [University of Oxford – Graduate Scholarships](https://www.ox.ac.uk/admissions/graduate/fees-and-funding/graduate-scholarships)
+- [University of Queensland – Research Training Scholarships](https://scholarships.uq.edu.au/graduate-school)
+- [University of Sheffield – Postgraduate Research Funding](https://www.sheffield.ac.uk/postgraduate/research/scholarships)
+- [University of Southampton – Postgraduate Funding](https://www.southampton.ac.uk/student-finance/scholarships)
+- [University of Toronto – Graduate Funding](https://sgs.utoronto.ca/awards/)
+- [University of Warwick – Postgraduate Funding](https://warwick.ac.uk/services/dc/schols_fund/scholarships_and_funding/)
+- [UNSW Sydney – Research Scholarships](https://research.unsw.edu.au/research-scholarships)
+- [Wageningen University – PhD Programme](https://www.wur.nl/en/education-programmes/phd-programme.htm)
+- [Yale Graduate School of Arts & Sciences – Funding](https://gsas.yale.edu/financial-support)
 
-## University Directories
+## Directories and databases (19)
 
-- UCAS provider directory
-  Used to discover official UK university websites.
-- EUA member directory
-  Used to discover official EU university websites.
+- [Academic Positions – PhD Vacancies](https://academicpositions.com/jobs/phd-positions)
+- [Academic Transfer – PhD Positions (Netherlands)](https://www.academictransfer.com/en/jobs/?sector=universities&type=phd)
+- [EUA member directory](https://www.eua.eu/our-membership/member-directory.html)
+- [EURAXESS Jobs (PhD)](https://euraxess.ec.europa.eu/jobs/search)
+- [FindAPhD (fully funded international)](https://www.findaphd.com/phds/non-european-students/?Funding=3)
+- [FindAPostDoc – PhD Studentships](https://www.findapostdoc.com/search/phd-studentships.aspx) *(paused)*
+- [Inomics – PhD Positions and Scholarships](https://inomics.com/opportunity/phd-positions)
+- [jobs.ac.uk – Funded PhD Studentships](https://www.jobs.ac.uk/search/?type[]=studentships)
+- [Nature Careers PhD positions](https://www.nature.com/naturecareers/jobs/phd)
+- [Opportunities Corners](https://opportunitiescorners.com/)
+- [Opportunity Desk – Scholarships](https://opportunitydesk.org/category/scholarships/)
+- [PhD-scholarships.eu](https://phd-scholarships.eu/) *(paused)*
+- [PhDportal.eu – Funded International PhDs](https://www.phdportal.eu/phd-studies/scholarships/)
+- [Scholars4Dev](https://www.scholars4dev.com/)
+- [Scholarship Roar](https://scholarshiproar.com/)
+- [ScholarshipDB PhD fellowships](https://scholarshipdb.net/PhD-Scholarships)
+- [ScholarshipPositions – Fully Funded](https://scholarshippositions.com/)
+- [Scholarships.eu – PhD Scholarships](https://www.scholarships.eu/scholarships/phd/)
+- [UCAS provider directory](https://www.ucas.com/explore/search/providers?page=1)
+- [Universities Australia directory](https://www.universitiesaustralia.edu.au/universities/our-universities/)
+- [WeMakeScholars](https://www.wemakescholars.com/)
 
-## Notes
+## Other (1)
 
-- These sources were verified on `2026-03-14` before being added to the registry.
-- The university-directory crawlers are designed to catch general fully funded master's scholarships in UK and EU universities, even if the page is not specific to climate, sustainability, architecture, or design.
-- To add more sources, edit `data/verified-source-registry.json`.
+- [UKRI Funding Finder – PhD Studentships](https://www.ukri.org/what-we-do/developing-people-and-skills/)

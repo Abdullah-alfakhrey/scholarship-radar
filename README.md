@@ -1,77 +1,68 @@
 # Scholarship Radar
 
-A static scholarship dashboard that refreshes every 12 hours and is designed to publish on GitHub Pages.
+A simple, fast list of **fully funded master's and PhD scholarships** for international students, with a focus on applicants from Iraq. The site is static, published on GitHub Pages, and its data is refreshed every 12 hours by a free crawler in GitHub Actions.
 
-## What This Project Does
+## How the data stays accurate
 
-- Crawls a verified registry of free official scholarship sites and free public scholarship directories
-- Focuses on the UK, EU, US, Australia, and Gulf countries
-- Filters for Iraq-specific eligibility or broad international eligibility
-- Prioritizes architecture, sustainability, circular economy, climate change, climate policy, and adjacent design-to-climate fields
-- Rotates through verified UK and EU university websites discovered from official directories, so it can catch general fully funded master's scholarships even when they are not field-specific
-- Publishes results to a simple dashboard using `data/scholarships.json`
+The list combines two layers:
 
-## Why This Architecture
+1. **A hand-checked catalogue** (`data/manual-curation.json`). Each major programme has been checked against its official page and records:
+   - `verifiedAt`: the date it was checked
+   - `deadlineType`: `confirmed`, `estimated`, `varies` (by course or country) or `rolling`
+   - `cycle`: the usual annual window (`{"opens": "MM-DD", "closes": "MM-DD"}`, or a list for multi-intake programmes)
+   - `coverage`, `eligibility`, `iraqEligible` and a short summary
+2. **A crawler** (`scripts/update-scholarships.js`). It reads every enabled source in `data/verified-source-registry.json` (see `docs/verified-sources.md`) and adds funded pages it finds, marked *auto-detected*. A page from a source that a curated entry already covers (its `sourceId`) is folded into that entry instead of being listed twice. A crawled deadline replaces a curated one only when the curated deadline is outdated and the crawler found a future, clearly labelled deadline.
 
-Searching the entire web literally from a GitHub Action is not realistic. The free pattern in this project is:
+The site and the crawler use the same rules, from `shared/scholarship-core.js`:
 
-1. Crawl a curated list of verified scholarship sources and free scholarship directories.
-2. Use seed pages and sitemap discovery to find candidate scholarship pages.
-3. Discover official university websites from verified UK and EU directories, then crawl those university domains for general fully funded master's funding pages.
-4. Apply strict filtering rules to keep only relevant matches.
-5. Publish the cleaned dataset to a static dashboard.
+- **Status:** open, opening soon, rolling, closed or check dates.
+- **Rolling forward:** when a round closes, the next round is estimated from its cycle and shown as an estimate (dashed outline and `~`) until official dates are published.
+- **Geography:** country and region come from the source, then the country domain (for example `.edu.qa` gives Qatar), then whole-word matches in the text.
+- **Funding:** coverage (tuition, stipend, travel, housing, insurance) decides whether an award counts as full or partial funding.
 
-That is what this project scaffolds for you.
+Statuses are recomputed in the browser every time the page loads, so they stay correct between crawls.
 
-## Stack
+## Local setup
 
-- Static UI: `index.html`, `styles.css`, `script.js`
-- Data updater: `scripts/update-scholarships.js`
-- Scheduler and deploy: GitHub Actions and GitHub Pages
-- Source list and crawl rules: `scripts/config.js`
-- Verified source registry: `data/verified-source-registry.json`
-- Rolling university crawl state: `data/university-crawl-state.json`
+```bash
+npm install
+npm test             # unit tests for the shared rules, crawler parsing and merging
+npm run rebuild-data # re-normalise data/scholarships.json without network access
+npm run refresh      # full crawl (needs internet access to the sources), then validate
+npm run dev          # http://localhost:4173
+```
 
-## Local Setup
+## Updating the catalogue
 
-1. Run `npm install`
-2. Run `npm run refresh`
-3. Run `npm run dev`
-4. Open [http://localhost:4173](http://localhost:4173)
+- **Add or correct a scholarship:** edit `data/manual-curation.json`, set `verifiedAt` to today, then run `npm run rebuild-data`.
+- **Add a source:** add it to `data/verified-source-registry.json` with `crawlerEnabled: true`. To fold its crawled pages into a curated entry, give that entry the source's id as its `sourceId`.
+- **Hide noisy pages:** use `excludeUrls` / `excludeDomains` in `data/manual-curation.json`.
+- **Edit the "Keep searching" links:** these are the `directories` in `data/manual-curation.json`.
 
-## Manual Curation
+## Crawl settings
 
-Use `data/manual-curation.json` to:
+The workflow in `.github/workflows/refresh-and-deploy.yml` runs at 03:17 and 15:17 UTC (06:17 and 18:17 in Iraq). It runs the tests, crawls, validates the data, commits any changes and deploys `dist/` to GitHub Pages. Its budget is set with environment variables:
 
-- Add hand-reviewed scholarships the crawler missed
-- Exclude noisy URLs
-- Exclude domains that keep producing low-quality pages
+| Variable | Workflow value | Meaning |
+| --- | --- | --- |
+| `MAX_SCHOLARSHIP_PAGES` | 450 | Pages fetched per run |
+| `MAX_CANDIDATE_URLS_PER_SOURCE` | 10 | Candidate pages kept per source |
+| `CONCURRENT_CANDIDATE_FETCHES` | 16 | Parallel page fetches |
+| `MIN_SCHOLARSHIP_SCORE` | 10 | Minimum relevance score for a crawled page |
+| `MAX_UNIVERSITIES_PER_DIRECTORY` | 0 | University-directory rotation (0 turns it off) |
 
-## Verified Sources
+`REQUEST_TIMEOUT_MS`, `FETCH_ATTEMPTS` and `CONCURRENT_SOURCE_DISCOVERY` are also available.
 
-- The crawler registry lives in `data/verified-source-registry.json`
-- A human-readable summary lives in `docs/verified-sources.md`
-- Add new official sites there first, then the crawler will pick them up automatically if `crawlerEnabled` is `true`
+## Project layout
 
-## UK And EU University Crawlers
+- `index.html`, `styles.css`, `script.js`, `favicon.svg`: the site
+- `shared/scholarship-core.js`: timeline, geography and coverage rules shared by the site and the crawler
+- `scripts/update-scholarships.js`: the crawler (`--offline` re-normalises the existing data)
+- `scripts/lib/catalogue.js`: cleans crawled items and merges them with the curated catalogue
+- `scripts/source-enrichments.js`: fallback facts for sources without a curated entry
+- `scripts/validate-data.js`, `scripts/build-site.js`: validation and the static build
+- `tests/`: `node:test` suites
 
-- `UCAS provider directory` is used to discover official UK university websites
-- `EUA member directory` is used to discover official EU university websites
-- The crawler keeps a rolling cursor in `data/university-crawl-state.json`
-- That means each refresh can scan a different batch of verified universities instead of repeatedly hitting the same few websites
-- University-directory matches are allowed to be general fully funded master's scholarships, even when they are not tied to architecture, climate, or sustainability keywords
+## Important
 
-## Publish To GitHub
-
-1. Create a GitHub repository and push this project
-2. In GitHub Pages settings, publish from the `main` branch root for the first live deployment
-3. If your GitHub token includes `workflow` scope, you can switch back to `GitHub Actions` later
-4. The prepared workflow schedule is `03:17` and `15:17` UTC, which is `06:17` and `18:17` in Iraq
-
-## Important Notes
-
-- Automated extraction is helpful, but it is not perfect. Always verify the official scholarship page before applying.
-- Some scholarship sites block bots or hide details in PDFs and application portals. That is why `reviewNeeded` exists in the dashboard.
-- The earlier jellyfish demo has been preserved under `legacy/jelly-drift/`.
-- A ready-to-use GitHub Actions workflow template is preserved in `docs/refresh-and-deploy.workflow.yml.example`. Move it into `.github/workflows/` after your GitHub token has `workflow` scope.
-- You can expand coverage by adding more verified sources to `data/verified-source-registry.json`.
+Automated extraction helps, but it is not perfect. Always confirm the deadline and eligibility on the official page before applying.

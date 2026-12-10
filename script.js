@@ -1,663 +1,807 @@
-/* Scholarship Radar — client dashboard (April 2026) */
+(function () {
+  "use strict";
 
-const elements = {
-  keywordFilter: document.getElementById("keywordFilter"),
-  regionFilter: document.getElementById("regionFilter"),
-  statusFilter: document.getElementById("statusFilter"),
-  sourceFilter: document.getElementById("sourceFilter"),
-  officialOnlyFilter: document.getElementById("officialOnlyFilter"),
-  degreeToggle: document.querySelector(".degree-toggle"),
-  totalScholarships: document.getElementById("totalScholarships"),
-  mastersCount: document.getElementById("mastersCount"),
-  phdCount: document.getElementById("phdCount"),
-  officialSources: document.getElementById("officialSources"),
-  lastUpdated: document.getElementById("lastUpdated"),
-  statusText: document.getElementById("statusText"),
-  searchNowButton: document.getElementById("searchNowButton"),
-  reloadFeedButton: document.getElementById("reloadFeedButton"),
-  searchActionNote: document.getElementById("searchActionNote"),
-  staleDataWarning: document.getElementById("staleDataWarning"),
-  dataNotice: document.getElementById("dataNotice"),
-  resultsSummary: document.getElementById("resultsSummary"),
-  resultsGrid: document.getElementById("resultsGrid"),
-  emptyState: document.getElementById("emptyState"),
-};
-
-const state = {
-  items: [],
-  filteredItems: [],
-  meta: {},
-  filters: {
-    keyword: "",
-    region: "all",
-    status: "all",
-    source: "all",
-    officialOnly: false,
-    degree: "all",
-  },
-};
-
-const ACTION_NOTE_DEFAULT =
-  "The crawler runs automatically every 12 hours via GitHub Actions.";
-
-const GITHUB_ACTIONS_URL =
-  "https://github.com/Abdullah-alfakhrey/scholarship-radar/actions";
-
-document.addEventListener("DOMContentLoaded", init);
-
-async function init() {
-  if (elements.officialOnlyFilter) {
-    elements.officialOnlyFilter.checked = state.filters.officialOnly;
-  }
-  bindEvents();
-  await loadScholarships();
-}
-
-function bindEvents() {
-  elements.keywordFilter.addEventListener("input", (event) => {
-    state.filters.keyword = event.target.value.trim().toLowerCase();
-    applyFilters();
-  });
-
-  elements.regionFilter.addEventListener("change", (event) => {
-    state.filters.region = event.target.value;
-    applyFilters();
-  });
-
-  elements.statusFilter.addEventListener("change", (event) => {
-    state.filters.status = event.target.value;
-    applyFilters();
-  });
-
-  elements.sourceFilter.addEventListener("change", (event) => {
-    state.filters.source = event.target.value;
-    applyFilters();
-  });
-
-  elements.officialOnlyFilter.addEventListener("change", (event) => {
-    state.filters.officialOnly = event.target.checked;
-    applyFilters();
-  });
-
-  if (elements.degreeToggle) {
-    elements.degreeToggle.addEventListener("click", (event) => {
-      const chip = event.target.closest("[data-degree]");
-      if (!chip) return;
-
-      [...elements.degreeToggle.querySelectorAll("[data-degree]")].forEach(
-        (node) => {
-          node.classList.toggle("chip-active", node === chip);
-          node.setAttribute("aria-selected", node === chip ? "true" : "false");
-        }
-      );
-      state.filters.degree = chip.getAttribute("data-degree");
-      applyFilters();
-    });
-  }
-
-  elements.searchNowButton.addEventListener("click", () => {
-    reloadDashboard("search");
-  });
-
-  elements.reloadFeedButton.addEventListener("click", () => {
-    reloadDashboard("reload");
-  });
-}
-
-async function loadScholarships({ force = false } = {}) {
-  try {
-    const requestUrl = force
-      ? `./data/scholarships.json?refresh=${Date.now()}`
-      : "./data/scholarships.json";
-    const response = await fetch(requestUrl, { cache: "no-store" });
-
-    if (!response.ok) {
-      throw new Error(`Dashboard feed returned ${response.status}`);
-    }
-
-    const payload = await response.json();
-    state.meta = payload.meta || {};
-    state.items = Array.isArray(payload.items)
-      ? payload.items.map(normalizeItem)
-      : [];
-
-    populateSelect(
-      elements.regionFilter,
-      uniqueValues(state.items.map((item) => item.region))
-    );
-
-    renderNotice();
-    renderStaleWarning();
-    applyFilters();
-    return true;
-  } catch (error) {
-    elements.statusText.textContent =
-      "The scholarship feed could not be loaded. Check that the generated JSON file exists.";
-    elements.resultsSummary.textContent = error.message;
-    elements.emptyState.hidden = false;
-    elements.dataNotice.hidden = false;
-    elements.dataNotice.textContent =
-      "Dashboard data is unavailable right now. Run the refresh script locally or through GitHub Actions.";
-    elements.searchActionNote.textContent = ACTION_NOTE_DEFAULT;
-    return false;
-  }
-}
-
-async function reloadDashboard(trigger) {
-  const previousGeneratedAt = state.meta.generatedAt || "";
-  const primaryButton =
-    trigger === "search" ? elements.searchNowButton : elements.reloadFeedButton;
-  const primaryLabel = primaryButton.innerHTML;
-
-  setReloadButtonsDisabled(true);
-  primaryButton.innerHTML =
-    trigger === "search" ? "Refreshing…" : "Reloading…";
-  elements.statusText.textContent =
-    trigger === "search"
-      ? "Checking for the newest published scholarship data…"
-      : "Reloading the latest published scholarship feed…";
-
-  try {
-    const loaded = await loadScholarships({ force: true });
-
-    if (!loaded) {
-      elements.searchActionNote.textContent =
-        "The dashboard could not reload the published feed right now. Try again in a moment.";
-      return;
-    }
-
-    const generatedAtChanged =
-      Boolean(previousGeneratedAt) &&
-      previousGeneratedAt !== state.meta.generatedAt;
-    const refreshedAt = formatDate(state.meta.generatedAt);
-
-    if (generatedAtChanged) {
-      elements.searchActionNote.textContent = refreshedAt
-        ? `A newer published feed was found — refreshed ${refreshedAt}.`
-        : "A newer published feed was found.";
-      return;
-    }
-
-    if (trigger === "search") {
-      elements.searchActionNote.innerHTML =
-        'No newer data yet. ' +
-        `<a href="${GITHUB_ACTIONS_URL}" target="_blank" rel="noopener noreferrer">Trigger the crawler manually →</a>`;
-    } else {
-      elements.searchActionNote.textContent =
-        "Latest published feed reloaded.";
-    }
-  } finally {
-    primaryButton.innerHTML = primaryLabel;
-    setReloadButtonsDisabled(false);
-  }
-}
-
-function setReloadButtonsDisabled(disabled) {
-  elements.searchNowButton.disabled = disabled;
-  elements.reloadFeedButton.disabled = disabled;
-}
-
-function normalizeItem(item) {
-  return {
-    ...item,
-    criteria: Array.isArray(item.criteria) ? item.criteria : [],
-    requirements: Array.isArray(item.requirements) ? item.requirements : [],
-    benefits: item.benefits || item.funding || "Benefits need review",
-    location: item.location || item.region || "Location needs review",
-    score: Number(item.score || 0),
-    deadlineIso: item.deadlineIso || "",
-    deadlineLabel: item.deadline || "Not found",
-    applicationStatus: item.applicationStatus || "Check source",
-    applicationStatusCode: item.applicationStatusCode || "needs-review",
-    sourceType: item.sourceType || "directory",
-    reviewNeeded: Boolean(item.reviewNeeded),
-    degreeLevel: item.degreeLevel || "",
+  const core = window.ScholarshipCore;
+  const DATA_URL = "data/scholarships.json";
+  const DEFAULTS = { q: "", level: "all", status: "all", dest: "all", sort: "deadline", full: false, iraq: false };
+  const STATUS_FILTERS = [
+    { value: "all", label: "All" },
+    { value: "open", label: "Open now" },
+    { value: "upcoming", label: "Opening soon" },
+    { value: "rolling", label: "Rolling" },
+    { value: "unknown", label: "Check dates" },
+    { value: "closed", label: "Closed" },
+  ];
+  const STATUS_WORDS = {
+    open: "Open",
+    upcoming: "Opening soon",
+    rolling: "Rolling",
+    closed: "Closed",
+    unknown: "Check dates",
   };
-}
 
-function uniqueValues(values) {
-  return [...new Set(values.filter(Boolean))].sort((left, right) =>
-    left.localeCompare(right)
-  );
-}
+  // Query words that should match more than their literal spelling.
+  const SYNONYMS = {
+    uk: ["united kingdom", "uk"],
+    britain: ["united kingdom"],
+    england: ["united kingdom", "england"],
+    us: ["united states", "usa"],
+    usa: ["united states", "usa"],
+    america: ["united states", "america"],
+    uae: ["united arab emirates", "uae", "abu dhabi", "dubai"],
+    emirates: ["united arab emirates"],
+    turkey: ["turkiye", "turkey"],
+    korea: ["korea"],
+    holland: ["netherlands"],
+    dutch: ["netherlands"],
+    gulf: ["saudi arabia", "qatar", "united arab emirates", "kuwait", "oman", "bahrain"],
+    "middle-east": ["middle east"],
+    eu: ["europe"],
+    ai: ["artificial intelligence", "machine learning", " ai "],
+    ml: ["machine learning"],
+    cs: ["computer science", "computing"],
+    stem: ["science", "engineering", "technology", "mathematics"],
+    climate: ["climate", "sustainab", "environment"],
+    sustainability: ["sustainab", "climate", "environment"],
+    architecture: ["architecture", "design", "built environment", "any subject"],
+  };
+  // Degree words filter on the programme's level, not on any mention of a degree.
+  const LEVEL_WORDS = {
+    phd: ["phd", "doctoral", "doctorate", "dphil", "doctor"],
+    masters: ["master", "masters", "msc", "ma", "mba", "llm"],
+  };
+  const STOPWORDS = new Set([
+    "scholarship",
+    "scholarships",
+    "fully",
+    "funded",
+    "full",
+    "funding",
+    "for",
+    "in",
+    "the",
+    "and",
+    "of",
+    "a",
+    "to",
+    "programme",
+    "program",
+    "degree",
+  ]);
 
-function populateSelect(select, values) {
-  const currentValue = select.value;
+  const els = {};
+  let state = { ...DEFAULTS };
+  let items = [];
+  let meta = {};
+  const openIds = new Set();
+  const now = new Date();
 
-  while (select.options.length > 1) {
-    select.remove(1);
+  document.addEventListener("DOMContentLoaded", init);
+
+  function init() {
+    [
+      "search",
+      "search-form",
+      "suggestions",
+      "level-filter",
+      "status-filter",
+      "destination-filter",
+      "sort-filter",
+      "full-filter",
+      "iraq-filter",
+      "results-title",
+      "clear-filters",
+      "list",
+      "empty",
+      "empty-reset",
+      "notice",
+      "pulse",
+      "updated-at",
+      "directory-list",
+      "theme-toggle",
+      "hero-lede",
+    ].forEach((id) => {
+      els[toCamel(id)] = document.getElementById(id);
+    });
+
+    state = readStateFromUrl();
+    bindEvents();
+    renderSkeleton();
+    loadData();
   }
 
-  values.forEach((value) => {
-    const option = document.createElement("option");
-    option.value = value;
-    option.textContent = value;
-    select.appendChild(option);
-  });
+  // ── Data ────────────────────────────────────────────────────────────────
 
-  if ([...select.options].some((option) => option.value === currentValue)) {
-    select.value = currentValue;
+  async function loadData() {
+    try {
+      const response = await fetch(DATA_URL, { cache: "no-cache" });
+      if (!response.ok) throw new Error(`HTTP ${response.status}`);
+      const payload = await response.json();
+      meta = payload.meta || {};
+      items = (payload.items || []).map(prepareItem);
+      renderMeta();
+      renderDirectories(payload.directories || []);
+      renderDestinations();
+      syncControls();
+      render();
+    } catch (error) {
+      els.list.setAttribute("aria-busy", "false");
+      els.list.innerHTML = "";
+      els.resultsTitle.textContent = "The scholarship list could not be loaded.";
+      els.notice.hidden = false;
+      els.notice.textContent = `Please refresh the page in a moment. (${error.message})`;
+    }
   }
-}
 
-function applyFilters() {
-  const filtered = state.items.filter((item) => {
-    if (state.filters.region !== "all" && item.region !== state.filters.region) {
-      return false;
+  function prepareItem(item) {
+    let timeline = core.resolveTimeline(item, now);
+    if (timeline.status === "unknown" && ["open", "closed", "rolling"].includes(item.statusHint)) {
+      timeline = { ...timeline, status: item.statusHint };
     }
 
-    if (
-      state.filters.status !== "all" &&
-      item.applicationStatusCode !== state.filters.status
-    ) {
-      return false;
-    }
+    const level = String(item.degreeLevel || "");
+    const coverage = Array.isArray(item.coverage) ? item.coverage : [];
+    const haystack = normalize(
+      [
+        item.title,
+        item.institution,
+        item.country,
+        item.region,
+        item.location,
+        item.fields,
+        level,
+        level.includes("PhD") ? "phd doctoral doctorate" : "",
+        level.includes("Master") ? "masters" : "",
+        item.summary,
+        item.eligibility,
+        item.benefits,
+        coverage.map((key) => core.COVERAGE_LABELS[key]).join(" "),
+        item.iraqEligible ? "iraq iraqi" : "",
+      ]
+        .filter(Boolean)
+        .join(" ")
+    );
+    // "Iraq is not eligible" should not match a search for Iraq.
+    const searchable = item.iraqEligible === false ? haystack.replace(/iraq\w*/g, "") : haystack;
 
-    if (
-      state.filters.source !== "all" &&
-      item.sourceType !== state.filters.source
-    ) {
-      return false;
-    }
+    return {
+      ...item,
+      timeline,
+      status: timeline.status,
+      coverage,
+      isMasters: /master/i.test(level),
+      isPhd: /phd/i.test(level),
+      haystack: ` ${searchable} `,
+      titleKey: normalize(item.title),
+      checkedAt: item.verifiedAt || (item.lastSeenAt || "").slice(0, 10),
+    };
+  }
 
-    if (state.filters.officialOnly && item.sourceType !== "official") {
-      return false;
-    }
+  // ── Filtering ───────────────────────────────────────────────────────────
 
-    if (
-      state.filters.degree !== "all" &&
-      !matchesDegree(item.degreeLevel, state.filters.degree)
-    ) {
-      return false;
-    }
-
-    if (!state.filters.keyword) {
-      return true;
-    }
-
-    const searchable = [
-      item.title,
-      item.institution,
-      item.location,
-      item.summary,
-      item.eligibility,
-      item.benefits,
-      item.region,
-      item.applicationStatus,
-      item.degreeLevel,
-      ...(item.criteria || []),
-      ...(item.requirements || []),
-    ]
-      .filter(Boolean)
-      .join(" ")
+  function normalize(value) {
+    return String(value || "")
+      .normalize("NFKD")
+      .replace(/[̀-ͯ]/g, "")
+      .replace(/[’']/g, "")
       .toLowerCase();
-
-    return searchable.includes(state.filters.keyword);
-  });
-
-  state.filteredItems = filtered.sort(sortScholarships);
-  renderOverview();
-  renderCards();
-}
-
-function matchesDegree(itemLevel, filterLevel) {
-  const level = (itemLevel || "").toLowerCase();
-
-  if (filterLevel === "Master's") {
-    return level.includes("master");
-  }
-  if (filterLevel === "PhD") {
-    return level.includes("phd") || level.includes("doctoral");
-  }
-  if (filterLevel === "Master's & PhD") {
-    return (
-      (level.includes("master") &&
-        (level.includes("phd") || level.includes("doctoral"))) ||
-      level.includes("master's & phd")
-    );
-  }
-  return true;
-}
-
-function sortScholarships(left, right) {
-  const leftStatus = applicationStatusPriority(left.applicationStatusCode);
-  const rightStatus = applicationStatusPriority(right.applicationStatusCode);
-
-  if (leftStatus !== rightStatus) {
-    return leftStatus - rightStatus;
   }
 
-  const leftDeadline = left.deadlineIso
-    ? new Date(left.deadlineIso).getTime()
-    : Number.POSITIVE_INFINITY;
-  const rightDeadline = right.deadlineIso
-    ? new Date(right.deadlineIso).getTime()
-    : Number.POSITIVE_INFINITY;
-
-  if (leftDeadline !== rightDeadline) {
-    return leftDeadline - rightDeadline;
+  function queryGroups(query) {
+    return normalize(query)
+      .replace(/middle east/g, "middle-east")
+      .split(/[^a-z0-9-]+/)
+      .filter((token) => token && !STOPWORDS.has(token))
+      .map((token) => {
+        if (LEVEL_WORDS.phd.includes(token)) return { level: "phd" };
+        if (LEVEL_WORDS.masters.includes(token)) return { level: "masters" };
+        return SYNONYMS[token] || [token.replace(/-/g, " ")];
+      });
   }
 
-  if (right.score !== left.score) {
-    return right.score - left.score;
-  }
-
-  return (left.title || "").localeCompare(right.title || "");
-}
-
-function renderOverview() {
-  const mastersOnly = state.filteredItems.filter((item) =>
-    /master/i.test(item.degreeLevel || "")
-  ).length;
-  const phdOnly = state.filteredItems.filter((item) =>
-    /phd|doctoral/i.test(item.degreeLevel || "")
-  ).length;
-  const officialCount = state.filteredItems.filter(
-    (item) => item.sourceType === "official"
-  ).length;
-
-  if (elements.totalScholarships) {
-    elements.totalScholarships.textContent = String(
-      state.filteredItems.length
-    );
-  }
-  if (elements.mastersCount) {
-    elements.mastersCount.textContent = String(mastersOnly);
-  }
-  if (elements.phdCount) {
-    elements.phdCount.textContent = String(phdOnly);
-  }
-  if (elements.officialSources) {
-    elements.officialSources.textContent = String(officialCount);
-  }
-  if (elements.lastUpdated) {
-    elements.lastUpdated.textContent =
-      formatDate(state.meta.generatedAt) || "Not run yet";
-  }
-
-  const totalMatches = state.filteredItems.length;
-  const liveCount = Number(state.meta.liveCount || 0);
-  const trackedCount = Number(
-    state.meta.trackedCount || liveCount || 0
-  );
-  const openCount = Number(state.meta.openCount || 0);
-  const closedCount = Number(state.meta.closedCount || 0);
-  const rollingCount = Number(state.meta.rollingCount || 0);
-  const provider = state.meta.provider || "Generated feed";
-  const generatedText = formatDate(state.meta.generatedAt);
-
-  elements.statusText.textContent = generatedText
-    ? `Latest refresh from ${provider} on ${generatedText}. Always verify the deadline on the source page before you apply.`
-    : "The dashboard is ready, but the automated feed has not produced live scholarship data yet.";
-
-  if (!elements.searchActionNote.textContent.trim()) {
-    elements.searchActionNote.textContent = ACTION_NOTE_DEFAULT;
-  }
-
-  elements.resultsSummary.textContent =
-    `${totalMatches} visible result${totalMatches === 1 ? "" : "s"}. ` +
-    `${trackedCount} tracked · ${openCount} open · ${rollingCount} rolling · ${closedCount} closed.`;
-}
-
-function renderStaleWarning() {
-  if (!elements.staleDataWarning) return;
-
-  const generatedAt = state.meta.generatedAt;
-
-  if (!generatedAt) {
-    elements.staleDataWarning.hidden = false;
-    elements.staleDataWarning.textContent =
-      "No scholarship data has been generated yet. Run the refresh pipeline or trigger the GitHub Actions workflow.";
-    return;
-  }
-
-  const ageHours =
-    (Date.now() - new Date(generatedAt).getTime()) / (1000 * 60 * 60);
-
-  if (ageHours > 24) {
-    const ageDays = Math.floor(ageHours / 24);
-    elements.staleDataWarning.hidden = false;
-    elements.staleDataWarning.innerHTML =
-      `Data is ${ageDays} day${ageDays === 1 ? "" : "s"} old. ` +
-      `<a href="${GITHUB_ACTIONS_URL}" target="_blank" rel="noopener noreferrer">Trigger the crawler now →</a>`;
-  } else {
-    elements.staleDataWarning.hidden = true;
-    elements.staleDataWarning.textContent = "";
-  }
-}
-
-function renderNotice() {
-  const notice = state.meta.notice;
-
-  if (!notice) {
-    elements.dataNotice.hidden = true;
-    elements.dataNotice.textContent = "";
-    return;
-  }
-
-  elements.dataNotice.hidden = false;
-  elements.dataNotice.textContent = notice;
-}
-
-function renderCards() {
-  elements.resultsGrid.innerHTML = "";
-
-  if (!state.filteredItems.length) {
-    elements.emptyState.hidden = false;
-    return;
-  }
-
-  elements.emptyState.hidden = true;
-
-  const fragment = document.createDocumentFragment();
-  state.filteredItems.forEach((item) => {
-    fragment.appendChild(buildCard(item));
-  });
-  elements.resultsGrid.appendChild(fragment);
-}
-
-function buildCard(item) {
-  const article = document.createElement("article");
-  article.className = "result-card";
-
-  // Top line: status + degree + source type
-  const topline = document.createElement("div");
-  topline.className = "card-topline";
-
-  topline.appendChild(
-    makeBadge(
-      item.applicationStatus,
-      `badge-${item.applicationStatusCode}`
-    )
-  );
-
-  if (item.degreeLevel) {
-    topline.appendChild(
-      makeBadge(item.degreeLevel, `badge-degree-${degreeClass(item.degreeLevel)}`)
+  function matchesQuery(item, groups) {
+    return groups.every((alternatives) =>
+      alternatives.level === "phd"
+        ? item.isPhd
+        : alternatives.level === "masters"
+          ? item.isMasters
+          : alternatives.some((alternative) => {
+        if (alternative.trim().length <= 3) {
+          return new RegExp(`(^|[^a-z0-9])${escapeRegExp(alternative.trim())}([^a-z0-9]|$)`).test(item.haystack);
+        }
+        return item.haystack.includes(alternative);
+      })
     );
   }
 
-  topline.appendChild(
-    makeBadge(
-      item.sourceType === "official"
-        ? "Official source"
-        : item.sourceType === "manual"
-          ? "Curated"
-          : "Directory",
-      `badge-${item.sourceType}`
-    )
-  );
-
-  if (item.reviewNeeded) {
-    topline.appendChild(makeBadge("Verify on source", "badge-review"));
+  function matchesFilters(item, groups, ignore) {
+    if (state.level === "masters" && !item.isMasters) return false;
+    if (state.level === "phd" && !item.isPhd) return false;
+    if (ignore !== "status" && state.status !== "all" && item.status !== state.status) return false;
+    if (state.full && item.funding !== "full") return false;
+    if (state.iraq && item.iraqEligible !== true) return false;
+    if (state.dest !== "all") {
+      const [kind, value] = splitDestination(state.dest);
+      if (kind === "r" && item.region !== value) return false;
+      if (kind === "c" && item.country !== value) return false;
+    }
+    return groups.length === 0 || matchesQuery(item, groups);
   }
 
-  // Title & meta
-  const title = document.createElement("h3");
-  title.className = "card-title";
-  title.textContent = item.title;
+  function splitDestination(value) {
+    const index = value.indexOf(":");
+    return [value.slice(0, index), value.slice(index + 1)];
+  }
 
-  const meta = document.createElement("p");
-  meta.className = "card-meta";
-  const parts = [item.institution, item.location].filter(Boolean);
-  meta.innerHTML = parts
-    .map((part, index) =>
-      index < parts.length - 1
-        ? `${escapeHtml(part)}<span class="dot">•</span>`
-        : escapeHtml(part)
-    )
-    .join("");
+  function sortItems(list) {
+    const sorted = [...list];
+    if (state.sort === "az") {
+      sorted.sort((a, b) => a.title.localeCompare(b.title));
+    } else if (state.sort === "recent") {
+      sorted.sort((a, b) => (b.checkedAt || "").localeCompare(a.checkedAt || "") || a.title.localeCompare(b.title));
+    } else {
+      sorted.sort(compareByDeadline);
+    }
+    return sorted;
+  }
 
-  // Summary
-  const summary = document.createElement("p");
-  summary.className = "card-summary";
-  summary.textContent =
-    item.summary ||
-    "Automated scholarship match based on the current crawler rules.";
+  function compareByDeadline(a, b) {
+    const priority = (core.STATUS_PRIORITY[a.status] ?? 9) - (core.STATUS_PRIORITY[b.status] ?? 9);
+    if (priority) return priority;
+    const left = a.status === "upcoming" ? a.timeline.opensIso || a.timeline.deadlineIso : a.timeline.deadlineIso;
+    const right = b.status === "upcoming" ? b.timeline.opensIso || b.timeline.deadlineIso : b.timeline.deadlineIso;
+    if ((left || "") !== (right || "")) {
+      if (!left) return 1;
+      if (!right) return -1;
+      return a.status === "closed" ? right.localeCompare(left) : left.localeCompare(right);
+    }
+    if (a.verified !== b.verified) return a.verified ? -1 : 1;
+    return a.title.localeCompare(b.title);
+  }
 
-  // Fact grid
-  const facts = document.createElement("div");
-  facts.className = "fact-grid";
-  facts.appendChild(
-    makeFactBox(
-      "Deadline",
-      item.deadlineLabel && item.deadlineLabel !== "Not found"
-        ? item.deadlineLabel
-        : "Check source",
-      "fact-deadline"
-    )
-  );
-  facts.appendChild(makeFactBox("Location", item.location));
-  facts.appendChild(
-    makeFactBox(
-      "Benefits",
-      truncate(item.benefits, 120) || "Benefits need review"
-    )
-  );
-  facts.appendChild(
-    makeFactBox(
-      "Eligibility",
-      truncate(item.eligibility, 120) ||
-        "Eligibility needs manual confirmation on the source page."
-    )
-  );
+  // ── Rendering ───────────────────────────────────────────────────────────
 
-  // Criteria list
-  const criteriaItems = item.criteria.length ? item.criteria : item.requirements;
-  let criteriaList = null;
-  if (criteriaItems && criteriaItems.length) {
-    criteriaList = document.createElement("ul");
-    criteriaList.className = "criteria-list";
-    criteriaItems.slice(0, 3).forEach((criteria) => {
-      const listItem = document.createElement("li");
-      listItem.textContent = criteria;
-      criteriaList.appendChild(listItem);
+  function render() {
+    const groups = queryGroups(state.q);
+    const visible = sortItems(items.filter((item) => matchesFilters(item, groups)));
+    const statusPool = items.filter((item) => matchesFilters(item, groups, "status"));
+
+    renderStatusChips(statusPool);
+
+    const filtered = isFiltered();
+    els.resultsTitle.innerHTML =
+      visible.length === items.length
+        ? `<strong>${items.length}</strong> scholarships`
+        : `<strong>${visible.length}</strong> of ${items.length} scholarships`;
+    els.clearFilters.hidden = !filtered;
+    els.empty.hidden = visible.length > 0;
+    els.list.setAttribute("aria-busy", "false");
+    els.list.innerHTML = visible.map(renderItem).join("");
+
+    writeStateToUrl();
+  }
+
+  function renderSkeleton() {
+    els.list.innerHTML = Array.from({ length: 6 }, () => '<li class="skeleton" aria-hidden="true"></li>').join("");
+  }
+
+  function renderStatusChips(pool) {
+    const counts = pool.reduce((acc, item) => {
+      acc[item.status] = (acc[item.status] || 0) + 1;
+      return acc;
+    }, {});
+    counts.all = pool.length;
+
+    els.statusFilter.innerHTML = STATUS_FILTERS.filter(
+      (filter) => filter.value === "all" || counts[filter.value] || state.status === filter.value
+    )
+      .map(
+        (filter) => `
+          <button type="button" class="chip" role="radio" data-value="${filter.value}" data-status="${filter.value}"
+            aria-checked="${state.status === filter.value}">
+            ${filter.value === "all" ? "" : '<span class="dot" aria-hidden="true"></span>'}
+            ${filter.label}
+            <span class="count">${counts[filter.value] || 0}</span>
+          </button>`
+      )
+      .join("");
+  }
+
+  function renderItem(item) {
+    const t = item.timeline;
+    const coverageTag = item.coverage.length
+      ? `<span class="tag" title="What the award pays for">${item.coverage
+          .map((key) => escapeHtml(core.COVERAGE_LABELS[key]))
+          .join(" · ")}</span>`
+      : "";
+    const fundingTag =
+      item.funding === "full"
+        ? '<span class="tag is-full">Full funding</span>'
+        : item.funding === "partial"
+          ? '<span class="tag">Partial funding</span>'
+          : "";
+    const tags = [
+      item.degreeLevel ? `<span class="tag">${escapeHtml(item.degreeLevel)}</span>` : "",
+      fundingTag,
+      coverageTag,
+      item.iraqEligible === true ? '<span class="tag is-iraq">Iraq eligible</span>' : "",
+      item.verified ? "" : '<span class="tag is-auto">Auto-detected</span>',
+    ].join("");
+    const place = [item.institution, item.country || item.location].filter(Boolean);
+    const uniquePlace = place.filter((value, index) => place.indexOf(value) === index);
+
+    return `
+      <li class="item" id="item-${escapeAttr(item.id)}" data-id="${escapeAttr(item.id)}">
+        <details ${openIds.has(item.id) ? "open" : ""}>
+          <summary>
+            ${renderWhen(item)}
+            <div class="item-main">
+              <h3 class="item-title">${escapeHtml(item.title)}</h3>
+              <p class="item-meta">${uniquePlace.map(escapeHtml).join(" · ")}</p>
+              <div class="tags">${tags}</div>
+            </div>
+            <div class="item-side">
+              <span class="status is-${t.status === "unknown" ? "unknown" : item.status}">${STATUS_WORDS[item.status]}</span>
+              <svg class="chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </div>
+          </summary>
+          ${renderBody(item)}
+        </details>
+      </li>`;
+  }
+
+  function renderWhen(item) {
+    const t = item.timeline;
+    const est = t.estimated ? "~" : "";
+
+    if (item.status === "open" && t.deadlineIso) {
+      const date = core.parseIsoDate(t.deadlineIso);
+      const days = t.daysLeft;
+      const sub =
+        days === 0
+          ? "Today"
+          : days === 1
+            ? "Tomorrow"
+            : days < 60
+              ? `${days} days<span class="when-left"> left</span>`
+              : String(date.getUTCFullYear());
+      return whenTile("open", "Closes", `${est}${shortDate(date)}`, sub, days <= 14, false, t.estimated);
+    }
+
+    if (item.status === "upcoming") {
+      const iso = t.opensIso || t.deadlineIso;
+      const date = core.parseIsoDate(iso);
+      if (date) {
+        return whenTile(
+          "upcoming",
+          t.opensIso ? "Opens" : "Closes",
+          t.estimated ? `~${monthName(date)}` : shortDate(date),
+          String(date.getUTCFullYear()),
+          false,
+          false,
+          t.estimated
+        );
+      }
+    }
+
+    if (item.status === "rolling") {
+      return whenTile("rolling", "Rolling", "Any time", "", false, true);
+    }
+
+    if (item.status === "closed") {
+      const date = core.parseIsoDate(t.deadlineIso || t.lastDeadlineIso || "");
+      return whenTile("closed", "Closed", date ? shortDate(date) : "—", date ? String(date.getUTCFullYear()) : "");
+    }
+
+    if (item.status === "open") {
+      return whenTile("open", "Open", "Now", "", false, true);
+    }
+
+    return whenTile("unknown", "Dates", "See page", "", false, true);
+  }
+
+  function whenTile(status, top, main, sub, urgent, isWord, estimated) {
+    return `
+      <div class="when is-${status}${estimated ? " is-estimated" : ""}" aria-hidden="true">
+        <span class="when-top">${escapeHtml(top)}</span>
+        <span class="when-main${isWord ? " is-word" : ""}">${escapeHtml(main)}</span>
+        ${sub ? `<span class="when-sub${urgent ? " is-urgent" : ""}">${sub}</span>` : ""}
+      </div>`;
+  }
+
+  function renderBody(item) {
+    const t = item.timeline;
+    const description = core.describeTimeline(t);
+    const steps = dedupe([...(item.criteria || []), ...(item.requirements || [])]).slice(0, 6);
+    const rows = [];
+
+    if (item.deadlineLabel && !t.rolledOver) {
+      rows.push(["Deadline", item.deadlineLabel]);
+    } else if (t.deadlineIso && item.status !== "rolling") {
+      rows.push([
+        item.status === "closed" ? "Closed" : "Deadline",
+        `${core.formatDay(t.deadlineIso)}${t.estimated ? " (estimated)" : ""}`,
+      ]);
+    } else {
+      rows.push(["Deadline", description.headline]);
+    }
+
+    if (t.opensIso && item.status === "upcoming") {
+      rows.push(["Opens", `${core.formatDay(t.opensIso, { monthOnly: t.estimated })}${t.estimated ? " (estimated)" : ""}`]);
+    }
+    if (item.status === "open" && typeof t.daysLeft === "number" && t.deadlineIso) {
+      rows.push(["Time left", t.daysLeft === 0 ? "Closes today" : `${t.daysLeft} day${t.daysLeft === 1 ? "" : "s"}`]);
+    }
+    if (item.degreeLevel) rows.push(["Level", item.degreeLevel]);
+    rows.push(["Where", item.location || item.country || "See official page"]);
+    if (item.fields) rows.push(["Fields", item.fields]);
+
+    const provenance = item.verified
+      ? `<p class="provenance is-verified"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Checked against the official page${
+          item.verifiedAt ? ` on ${core.formatDay(item.verifiedAt)}` : ""
+        }</p>`
+      : `<p class="provenance"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v4M12 16h.01"/></svg>Found automatically${
+          item.sourceName ? ` via ${escapeHtml(item.sourceName)}` : ""
+        }${item.lastSeenAt ? ` on ${core.formatDay(item.lastSeenAt.slice(0, 10))}` : ""}. Check the details on the official page.</p>`;
+
+    const note = item.deadlineNote || (t.rolledOver ? "Dates are estimated from the previous round." : "");
+
+    return `
+      <div class="item-body">
+        <div class="facts">
+          ${item.summary ? `<p class="summary-text">${escapeHtml(item.summary)}</p>` : ""}
+          ${fact("What it covers", item.benefits)}
+          ${fact("Who can apply", item.eligibility)}
+          ${
+            steps.length
+              ? `<div class="fact"><h4>Good to know</h4><ul>${steps.map((step) => `<li>${escapeHtml(step)}</li>`).join("")}</ul></div>`
+              : ""
+          }
+        </div>
+        <aside class="aside" aria-label="Key dates and links">
+          <dl>${rows.map(([key, value]) => `<div><dt>${escapeHtml(key)}</dt><dd>${escapeHtml(value)}</dd></div>`).join("")}</dl>
+          ${note ? `<p class="deadline-note">${escapeHtml(note)}</p>` : ""}
+          <div class="actions">
+            <a class="button primary" href="${escapeAttr(item.applyUrl || item.url)}" target="_blank" rel="noopener">How to apply ↗</a>
+            ${
+              item.url && item.url !== item.applyUrl
+                ? `<a class="button" href="${escapeAttr(item.url)}" target="_blank" rel="noopener">Official page ↗</a>`
+                : ""
+            }
+          </div>
+          ${provenance}
+        </aside>
+      </div>`;
+  }
+
+  function fact(title, text) {
+    if (!text) return "";
+    return `<div class="fact"><h4>${escapeHtml(title)}</h4><p>${escapeHtml(text)}</p></div>`;
+  }
+
+  function renderMeta() {
+    const counts = items.reduce((acc, item) => {
+      acc[item.status] = (acc[item.status] || 0) + 1;
+      return acc;
+    }, {});
+    const verified = items.filter((item) => item.verified).length;
+    const stats = [
+      [counts.open || 0, "open now"],
+      [counts.upcoming || 0, "opening soon"],
+      [verified, "checked by hand"],
+      [meta.verifiedSourceCount || 0, "official sources crawled"],
+    ].filter(([value]) => value > 0);
+
+    renderSoon();
+    els.pulse.innerHTML = stats.map(([value, label]) => `<div><dt>${label}</dt><dd>${value}</dd></div>`).join("");
+
+    if (meta.verifiedSourceCount) {
+      els.heroLede.textContent = `${verified} programmes checked by hand against their official pages, plus new finds from a crawler that reads ${meta.verifiedSourceCount} official sources twice a day.`;
+    }
+
+    if (meta.generatedAt) {
+      const generated = new Date(meta.generatedAt);
+      const hours = Math.max(0, (now - generated) / 36e5);
+      els.updatedAt.hidden = false;
+      els.updatedAt.textContent = `Updated ${relativeTime(hours)}`;
+      els.updatedAt.title = generated.toLocaleString();
+      els.updatedAt.classList.toggle("is-stale", hours > 36);
+    }
+
+    if (meta.notice) {
+      els.notice.hidden = false;
+      els.notice.textContent = meta.notice;
+    }
+  }
+
+  function renderSoon() {
+    const open = items
+      .filter((item) => item.status === "open" && item.timeline.deadlineIso)
+      .sort((a, b) => a.timeline.deadlineIso.localeCompare(b.timeline.deadlineIso) || (a.verified ? -1 : 1));
+    // Firm dates first: estimated ones only fill the panel when needed.
+    const firm = open.filter((item) => !item.timeline.estimated);
+    const soon = (firm.length >= 3 ? firm : open).slice(0, 5);
+    const panel = document.getElementById("soon");
+    panel.hidden = soon.length === 0;
+    document.getElementById("soon-list").innerHTML = soon
+      .map((item) => {
+        const t = item.timeline;
+        const date = core.parseIsoDate(t.deadlineIso);
+        const days = t.daysLeft === 0 ? "today" : t.daysLeft === 1 ? "tomorrow" : `in ${t.daysLeft} days`;
+        return `
+          <li>
+            <a href="#item-${escapeAttr(item.id)}" data-open="${escapeAttr(item.id)}">
+              <span class="soon-date">${t.estimated ? "~" : ""}${shortDate(date)}<small class="${
+                t.daysLeft <= 14 ? "is-urgent" : ""
+              }">${days}</small></span>
+              <span class="soon-title">${escapeHtml(item.title)}<span>${escapeHtml(item.country || item.institution)}</span></span>
+            </a>
+          </li>`;
+      })
+      .join("");
+  }
+
+  function renderDestinations() {
+    const byRegion = new Map();
+    items.forEach((item) => {
+      if (!item.region) return;
+      if (!byRegion.has(item.region)) byRegion.set(item.region, new Map());
+      if (item.country && !/^Multiple/.test(item.country)) {
+        const countries = byRegion.get(item.region);
+        countries.set(item.country, (countries.get(item.country) || 0) + 1);
+      }
+    });
+
+    const regionCount = (region) => items.filter((item) => item.region === region).length;
+    const options = ['<option value="all">Anywhere</option>'];
+
+    core.REGIONS.filter((region) => byRegion.has(region)).forEach((region) => {
+      const countries = [...byRegion.get(region).entries()].sort((a, b) => a[0].localeCompare(b[0]));
+      const regionLabel = region === "Worldwide" ? "Several countries" : `All of ${region}`;
+      options.push(`<optgroup label="${escapeAttr(region)}">`);
+      if (countries.length !== 1 || region === "Worldwide" || regionCount(region) !== countries[0][1]) {
+        options.push(`<option value="r:${escapeAttr(region)}">${escapeHtml(regionLabel)} (${regionCount(region)})</option>`);
+      }
+      countries.forEach(([country, count]) => {
+        options.push(`<option value="c:${escapeAttr(country)}">${escapeHtml(country)} (${count})</option>`);
+      });
+      options.push("</optgroup>");
+    });
+
+    els.destinationFilter.innerHTML = options.join("");
+    if (![...els.destinationFilter.options].some((option) => option.value === state.dest)) {
+      state.dest = "all";
+    }
+  }
+
+  function renderDirectories(directories) {
+    els.directoryList.innerHTML = directories
+      .map(
+        (directory) => `
+          <li>
+            <a href="${escapeAttr(directory.url)}" target="_blank" rel="noopener">
+              <strong>${escapeHtml(directory.title)}</strong>
+              <span>${escapeHtml(directory.description || "")}</span>
+            </a>
+          </li>`
+      )
+      .join("");
+    document.getElementById("directories").hidden = directories.length === 0;
+  }
+
+  // ── Events and state ────────────────────────────────────────────────────
+
+  function bindEvents() {
+    let searchTimer;
+    els.search.addEventListener("input", () => {
+      state.q = els.search.value;
+      clearTimeout(searchTimer);
+      searchTimer = setTimeout(render, 120);
+    });
+    els.searchForm.addEventListener("submit", (event) => {
+      event.preventDefault();
+      update({ q: els.search.value });
+      document.getElementById("results").scrollIntoView({ behavior: "smooth" });
+    });
+    els.search.addEventListener("keydown", (event) => {
+      if (event.key === "Escape") {
+        els.search.value = "";
+        update({ q: "" });
+      }
+    });
+
+    document.getElementById("soon-all").addEventListener("click", () => {
+      update({ status: "open" });
+      document.getElementById("results").scrollIntoView({ behavior: "smooth" });
+    });
+
+    document.getElementById("soon-list").addEventListener("click", (event) => {
+      const link = event.target.closest("a[data-open]");
+      if (!link) return;
+      event.preventDefault();
+      const id = link.dataset.open;
+      if (!document.getElementById(`item-${id}`)) resetFilters();
+      const row = document.getElementById(`item-${id}`);
+      if (!row) return;
+      row.querySelector("details").open = true;
+      row.scrollIntoView({ behavior: "smooth", block: "start" });
+      row.querySelector("summary").focus({ preventScroll: true });
+    });
+
+    els.suggestions.addEventListener("click", (event) => {
+      const button = event.target.closest("button[data-query]");
+      if (!button) return;
+      els.search.value = button.dataset.query;
+      update({ q: button.dataset.query });
+    });
+
+    els.levelFilter.addEventListener("click", (event) => {
+      const button = event.target.closest("button[data-value]");
+      if (button) update({ level: button.dataset.value });
+    });
+
+    els.statusFilter.addEventListener("click", (event) => {
+      const button = event.target.closest("button[data-value]");
+      if (button) update({ status: button.dataset.value });
+    });
+
+    [els.levelFilter, els.statusFilter].forEach((group) => {
+      group.addEventListener("keydown", (event) => {
+        if (!["ArrowLeft", "ArrowRight"].includes(event.key)) return;
+        const buttons = [...group.querySelectorAll("button")];
+        const index = buttons.indexOf(document.activeElement);
+        if (index < 0) return;
+        const next = buttons[(index + (event.key === "ArrowRight" ? 1 : -1) + buttons.length) % buttons.length];
+        next.focus();
+        next.click();
+        group.querySelector(`button[data-value="${next.dataset.value}"]`)?.focus();
+      });
+    });
+
+    els.destinationFilter.addEventListener("change", () => update({ dest: els.destinationFilter.value }));
+    els.sortFilter.addEventListener("change", () => update({ sort: els.sortFilter.value }));
+    els.fullFilter.addEventListener("change", () => update({ full: els.fullFilter.checked }));
+    els.iraqFilter.addEventListener("change", () => update({ iraq: els.iraqFilter.checked }));
+    els.clearFilters.addEventListener("click", resetFilters);
+    els.emptyReset.addEventListener("click", resetFilters);
+
+    els.list.addEventListener(
+      "toggle",
+      (event) => {
+        const item = event.target.closest(".item");
+        if (!item) return;
+        if (event.target.open) openIds.add(item.dataset.id);
+        else openIds.delete(item.dataset.id);
+      },
+      true
+    );
+
+    document.addEventListener("keydown", (event) => {
+      if (event.key !== "/" || event.metaKey || event.ctrlKey) return;
+      const tag = (document.activeElement && document.activeElement.tagName) || "";
+      if (["INPUT", "TEXTAREA", "SELECT"].includes(tag)) return;
+      event.preventDefault();
+      els.search.focus();
+    });
+
+    els.themeToggle.addEventListener("click", () => {
+      const current =
+        document.documentElement.dataset.theme ||
+        (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+      const next = current === "dark" ? "light" : "dark";
+      document.documentElement.dataset.theme = next;
+      try {
+        localStorage.setItem("sr-theme", next);
+      } catch (error) {
+        /* private mode */
+      }
     });
   }
 
-  // Actions
-  const actions = document.createElement("div");
-  actions.className = "card-actions";
-  actions.appendChild(
-    makeLink("Apply ↗", item.applyUrl || item.url, "btn btn-primary")
-  );
-  actions.appendChild(makeLink("Source", item.url, "btn btn-ghost"));
-
-  article.appendChild(topline);
-  article.appendChild(title);
-  article.appendChild(meta);
-  article.appendChild(summary);
-  article.appendChild(facts);
-  if (criteriaList) article.appendChild(criteriaList);
-  article.appendChild(actions);
-
-  return article;
-}
-
-function degreeClass(level) {
-  const lowered = (level || "").toLowerCase();
-  if (lowered.includes("master") && (lowered.includes("phd") || lowered.includes("doctoral"))) {
-    return "both";
+  function update(patch) {
+    state = { ...state, ...patch };
+    syncControls();
+    render();
   }
-  if (lowered.includes("phd") || lowered.includes("doctoral")) {
-    return "phd";
+
+  function resetFilters() {
+    state = { ...DEFAULTS, sort: state.sort };
+    els.search.value = "";
+    syncControls();
+    render();
   }
-  return "master";
-}
 
-function makeBadge(label, className) {
-  const badge = document.createElement("span");
-  badge.className = `badge ${className}`.trim();
-  badge.textContent = startCase(label);
-  return badge;
-}
+  function isFiltered() {
+    return ["q", "level", "status", "dest", "full", "iraq"].some((key) => state[key] !== DEFAULTS[key]);
+  }
 
-function makeFactBox(label, value, extraClass) {
-  const box = document.createElement("dl");
-  box.className = `fact-box${extraClass ? ` ${extraClass}` : ""}`;
+  function syncControls() {
+    if (els.search.value !== state.q) els.search.value = state.q;
+    els.levelFilter.querySelectorAll("button").forEach((button) => {
+      button.setAttribute("aria-checked", String(button.dataset.value === state.level));
+      button.tabIndex = button.dataset.value === state.level ? 0 : -1;
+    });
+    if (els.destinationFilter.options.length) els.destinationFilter.value = state.dest;
+    els.sortFilter.value = state.sort;
+    els.fullFilter.checked = state.full;
+    els.iraqFilter.checked = state.iraq;
+  }
 
-  const title = document.createElement("dt");
-  title.textContent = label;
+  function readStateFromUrl() {
+    const params = new URLSearchParams(window.location.search);
+    const next = { ...DEFAULTS };
+    if (params.has("q")) next.q = params.get("q");
+    if (["masters", "phd"].includes(params.get("level"))) next.level = params.get("level");
+    if (STATUS_FILTERS.some((filter) => filter.value === params.get("status"))) next.status = params.get("status");
+    if (/^[rc]:/.test(params.get("dest") || "")) next.dest = params.get("dest");
+    if (["az", "recent"].includes(params.get("sort"))) next.sort = params.get("sort");
+    next.full = params.get("full") === "1";
+    next.iraq = params.get("iraq") === "1";
+    return next;
+  }
 
-  const body = document.createElement("dd");
-  body.textContent = value;
+  function writeStateToUrl() {
+    const params = new URLSearchParams();
+    if (state.q) params.set("q", state.q);
+    if (state.level !== "all") params.set("level", state.level);
+    if (state.status !== "all") params.set("status", state.status);
+    if (state.dest !== "all") params.set("dest", state.dest);
+    if (state.sort !== "deadline") params.set("sort", state.sort);
+    if (state.full) params.set("full", "1");
+    if (state.iraq) params.set("iraq", "1");
+    const query = params.toString();
+    const url = `${window.location.pathname}${query ? `?${query}` : ""}${window.location.hash}`;
+    window.history.replaceState(null, "", url);
+  }
 
-  box.appendChild(title);
-  box.appendChild(body);
-  return box;
-}
+  // ── Helpers ─────────────────────────────────────────────────────────────
 
-function makeLink(label, href, className) {
-  const link = document.createElement("a");
-  link.className = className;
-  link.href = href;
-  link.target = "_blank";
-  link.rel = "noreferrer noopener";
-  link.textContent = label;
-  return link;
-}
+  const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
 
-function formatDate(value) {
-  if (!value) return "";
+  function shortDate(date) {
+    return `${date.getUTCDate()} ${MONTHS[date.getUTCMonth()]}`;
+  }
 
-  const date = new Date(value);
-  if (Number.isNaN(date.getTime())) return "";
+  function monthName(date) {
+    return MONTHS[date.getUTCMonth()];
+  }
 
-  return new Intl.DateTimeFormat(undefined, {
-    year: "numeric",
-    month: "short",
-    day: "numeric",
-    hour: "numeric",
-    minute: "2-digit",
-  }).format(date);
-}
+  function relativeTime(hours) {
+    if (hours < 1) return "just now";
+    if (hours < 24) return `${Math.round(hours)} hour${Math.round(hours) === 1 ? "" : "s"} ago`;
+    const days = Math.round(hours / 24);
+    return `${days} day${days === 1 ? "" : "s"} ago`;
+  }
 
-function startCase(value) {
-  return String(value)
-    .replace(/[-_]/g, " ")
-    .replace(/\b\w/g, (character) => character.toUpperCase());
-}
+  function dedupe(values) {
+    const seen = new Set();
+    return values.filter((value) => {
+      const key = normalize(value);
+      if (!value || seen.has(key)) return false;
+      seen.add(key);
+      return true;
+    });
+  }
 
-function truncate(value, maxLength) {
-  const text = String(value || "").trim();
-  if (!text) return "";
-  if (text.length <= maxLength) return text;
-  return text.slice(0, maxLength - 1).trimEnd() + "…";
-}
+  function toCamel(id) {
+    return id.replace(/-([a-z])/g, (_, letter) => letter.toUpperCase());
+  }
 
-function escapeHtml(value) {
-  return String(value)
-    .replace(/&/g, "&amp;")
-    .replace(/</g, "&lt;")
-    .replace(/>/g, "&gt;")
-    .replace(/"/g, "&quot;")
-    .replace(/'/g, "&#039;");
-}
+  function escapeRegExp(value) {
+    return value.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+  }
 
-function applicationStatusPriority(value) {
-  if (value === "open") return 0;
-  if (value === "rolling") return 1;
-  if (value === "needs-review") return 2;
-  if (value === "closed") return 3;
-  return 4;
-}
+  function escapeHtml(value) {
+    return String(value == null ? "" : value)
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;");
+  }
+
+  function escapeAttr(value) {
+    const text = String(value == null ? "" : value);
+    if (/^\s*javascript:/i.test(text)) return "#";
+    return escapeHtml(text);
+  }
+})();

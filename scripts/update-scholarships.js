@@ -28,6 +28,12 @@ const {
   USER_AGENT,
   VERIFIED_SOURCE_REGISTRY,
 } = require("./config");
+const core = require("../shared/scholarship-core");
+const catalogue = require("./lib/catalogue");
+const {
+  DEFAULT_DEGREE_LEVEL_BY_SOURCE_ID,
+  SOURCE_SCHOLARSHIP_ENRICHMENTS,
+} = require("./source-enrichments");
 
 const ROOT_DIR = path.resolve(__dirname, "..");
 const OUTPUT_PATH = path.join(ROOT_DIR, "data", "scholarships.json");
@@ -311,811 +317,37 @@ const SOURCE_APPLY_URL_HINTS = {
   "master-mind": "https://www.studyinflanders.be/scholarships/master-mind-scholarships",
 };
 
-// Stable, publicly-known scholarship facts that the HTML crawler struggles to
-// extract reliably. These enrichments fill gaps left by dynamic pages, PDFs,
-// or multi-step portals. Values here only apply when the crawler's own
-// extraction returned empty or generic placeholder text.
-// Default degree level for each curated source. Used when the page-level
-// extractor could not decide and the enrichment does not set one explicitly.
-const DEFAULT_DEGREE_LEVEL_BY_SOURCE_ID = {
-  chevening: "Master's",
-  commonwealth: "Master's",
-  "gates-cambridge": "Master's & PhD",
-  clarendon: "Master's & PhD",
-  daad: "Master's",
-  fulbright: "Master's & PhD",
-  "knight-hennessy": "Master's & PhD",
-  "swedish-institute": "Master's",
-  "stipendium-hungaricum": "Master's & PhD",
-  "turkiye-scholarships": "Master's & PhD",
-  "schwarzman-scholars": "Master's",
-  "swiss-government-excellence": "PhD",
-  gks: "Master's & PhD",
-  "mccall-macbain": "Master's",
-  "yenching-academy": "Master's",
-  "goi-ies": "Master's & PhD",
-  "master-mind": "Master's",
-  hbku: "Master's & PhD",
-  kaust: "Master's & PhD",
-  rhodes: "Master's & PhD",
-  vanier: "PhD",
-  csc: "Master's & PhD",
-  "australia-awards": "Master's & PhD",
-  msca: "PhD",
-  "epfl-edoc": "PhD",
-  "eth-zurich-phd": "PhD",
-  "mpi-imprs": "PhD",
-  findaphd: "PhD",
-  euraxess: "PhD",
-  "nature-careers": "PhD",
-  scholarshipdb: "PhD",
-  "erasmus-mundus": "Master's",
-  "sydney": "Master's & PhD",
-  "khalifa": "Master's & PhD",
-  "qatar-university": "Master's & PhD",
-  // Individual university scholarships
-  "imperial-phd": "PhD",
-  "ucl-phd": "Master's & PhD",
-  "manchester-phd": "PhD",
-  "edinburgh-phd": "PhD",
-  "bristol-phd": "PhD",
-  "warwick-phd": "PhD",
-  "durham-phd": "PhD",
-  "kcl-phd": "Master's & PhD",
-  "mit-graduate": "Master's & PhD",
-  "yale-graduate": "PhD",
-  "princeton-graduate": "PhD",
-  "columbia-graduate": "PhD",
-  "cornell-graduate": "PhD",
-  "cmu-graduate": "PhD",
-  "toronto-graduate": "Master's & PhD",
-  "ubc-graduate": "PhD",
-  "leiden-phd": "Master's & PhD",
-  "ku-leuven-phd": "PhD",
-  "delft-phd": "PhD",
-  "copenhagen-phd": "PhD",
-  "oslo-phd": "PhD",
-  "tum-phd": "PhD",
-  "heidelberg-phd": "PhD",
-  "anu-scholarships": "Master's & PhD",
-  "monash-scholarships": "PhD",
-  "nus-phd": "Master's & PhD",
-  "ntu-phd": "PhD",
-  "kaist-phd": "Master's & PhD",
-  // PhD job boards
-  "jobs-ac-uk": "PhD",
-  phdportal: "PhD",
-  "academic-positions": "PhD",
-  "phd-scholarships-eu": "PhD",
-  findpostdoc: "PhD",
-  "ukri-funding": "PhD",
-  "research-professional": "PhD",
-  "eiffel-scholarship": "Master's & PhD",
-  "mext-scholarship": "Master's & PhD",
-  "orange-tulip": "Master's",
-  "vlir-uos": "Master's",
-  "oead-austria": "Master's & PhD",
-  "nawa-poland": "Master's & PhD",
-  "taiwan-scholarship": "Master's & PhD",
-  "italian-government-scholarship": "Master's & PhD",
-  "new-zealand-scholarships": "Master's & PhD",
-  "agence-universitaire-francophonie": "Master's & PhD",
-  "oxford-graduate": "Master's & PhD",
-  "cambridge-trust": "Master's & PhD",
-  "lse-phd": "Master's & PhD",
-  "glasgow-phd": "Master's & PhD",
-  "leeds-phd": "Master's & PhD",
-  "sheffield-phd": "Master's & PhD",
-  "southampton-phd": "Master's & PhD",
-  "nottingham-phd": "Master's & PhD",
-  "bath-phd": "Master's & PhD",
-  "lund-phd": "Master's & PhD",
-  "stockholm-phd": "PhD",
-  "groningen-phd": "PhD",
-  "ghent-phd": "PhD",
-  "wageningen-phd": "PhD",
-  "tu-eindhoven-phd": "PhD",
-  "kth-phd": "PhD",
-  "postech-phd": "Master's & PhD",
-  "hku-phd": "PhD",
-  "hkust-phd": "PhD",
-  "hkpfs": "PhD",
-  "unsw-scholarships": "PhD",
-  "melbourne-scholarships": "Master's & PhD",
-  "uq-scholarships": "PhD",
-  "scholarship-positions": "Master's & PhD",
-  "opportunitydesk": "Master's & PhD",
-  "academic-transfer": "PhD",
-  "inomics-phd": "PhD",
-};
-
-const SOURCE_SCHOLARSHIP_ENRICHMENTS = {
-  chevening: {
-    title: "Chevening Scholarships",
-    institution: "UK Foreign, Commonwealth & Development Office",
-    degreeLevel: "Master's",
-    benefits:
-      "Fully funded: tuition fees, monthly stipend, travel costs to and from the UK, an arrival allowance, a homeward departure allowance, and the cost of one visa application.",
-    eligibility:
-      "Open to citizens of Chevening-eligible countries (including Iraq). Applicants must have at least two years of work experience and return to their home country for at least two years after the award.",
-    summary:
-      "Chevening Scholarships are the UK government's global scholarship programme, funding outstanding emerging leaders to pursue a one-year master's degree at any UK university.",
-    criteria: [
-      "Open to citizens of Chevening-eligible countries including Iraq.",
-      "At least two years of work experience required.",
-      "Must return to home country for a minimum of two years after the scholarship.",
-      "Strong leadership potential and a clear career plan are assessed.",
-    ],
-    requirements: [
-      "At least two years of work experience.",
-      "An undergraduate degree that allows access to a UK postgraduate programme.",
-      "Must apply to three different eligible UK university courses.",
-    ],
-    applicationCycle: { opensMonth: 8, closesMonth: 11, closesDay: 7 },
-  },
-  commonwealth: {
-    title: "Commonwealth Master's Scholarships",
-    institution: "Commonwealth Scholarship Commission in the UK",
-    benefits:
-      "Fully funded: tuition fees, monthly living allowance (stipend), return economy airfare, thesis grant, warm clothing allowance (if applicable), and study travel grant.",
-    eligibility:
-      "Open to citizens of Commonwealth countries (Iraq is not a Commonwealth member, but some schemes accept non-Commonwealth applicants via partner nominations).",
-    summary:
-      "Commonwealth Scholarships for master's study in the UK, funded by the UK government for citizens of Commonwealth countries.",
-    criteria: [
-      "Must be a citizen of or have refugee status in an eligible Commonwealth country.",
-      "Must hold a first degree of at least upper second class (2:1) honours standard.",
-      "Must be available to start academic studies in the UK by the start of the UK academic year.",
-    ],
-    applicationCycle: { opensMonth: 9, closesMonth: 12, closesDay: 18 },
-  },
-  "gates-cambridge": {
-    title: "Gates Cambridge Scholarship",
-    institution: "University of Cambridge",
-    benefits:
-      "Fully funded: the full cost of studying at Cambridge (tuition fees and maintenance grant at the standard rate), one return economy airfare, immigration health surcharge, and discretionary funding.",
-    eligibility:
-      "Open to applicants from any country outside the UK. There are no restrictions on nationality, ordinary residence, or field of study.",
-    summary:
-      "Gates Cambridge Scholarships are prestigious full-cost awards for outstanding applicants from outside the UK to pursue a postgraduate degree at the University of Cambridge.",
-    criteria: [
-      "Open to applicants from any country outside the UK.",
-      "No restrictions on nationality, ordinary residence, or field of study.",
-      "Outstanding intellectual ability, leadership potential, and commitment to improving the lives of others.",
-    ],
-    applicationCycle: { opensMonth: 9, closesMonth: 1, closesDay: 8 },
-  },
-  clarendon: {
-    title: "Clarendon Scholarships",
-    institution: "University of Oxford",
-    benefits:
-      "Fully funded: course fees and a generous grant for living expenses for the full duration of fee liability.",
-    eligibility:
-      "Open to all graduate applicants regardless of nationality, ordinary residence, or field of study. Selection is automatic — applicants are considered when they apply for graduate study at Oxford.",
-    summary:
-      "Clarendon Scholarships are the University of Oxford's flagship graduate scholarship scheme, offering over 140 fully funded awards each year.",
-    criteria: [
-      "No restrictions on nationality, ordinary residence, or field of study.",
-      "Awarded on the basis of academic excellence and potential.",
-      "All full-time and part-time DPhil and Master's courses are eligible.",
-      "Candidates are automatically considered upon applying to Oxford.",
-    ],
-    applicationCycle: { opensMonth: 9, closesMonth: 1, closesDay: 22 },
-  },
-  daad: {
-    title: "DAAD Study Scholarships for Master's Studies",
-    institution: "German Academic Exchange Service (DAAD)",
-    benefits:
-      "Monthly payments of 934 euros, health insurance, travel subsidy, and study and research allowance. Tuition fees are not charged at most German universities.",
-    eligibility:
-      "Open to graduates from all countries (including Iraq) with a first academic degree. The degree should not date back more than 6 years at the time of application.",
-    summary:
-      "DAAD scholarships for graduates from all academic disciplines wishing to complete a postgraduate course of study (Master's) in Germany.",
-    applicationCycle: { opensMonth: 7, closesMonth: 10, closesDay: 15 },
-  },
-  fulbright: {
-    title: "Fulbright Foreign Student Program",
-    institution: "U.S. Department of State",
-    benefits:
-      "Fully funded: tuition, airfare, a monthly living stipend, health insurance, and academic support. Some Fulbright commissions also cover book and settling-in allowances.",
-    eligibility:
-      "Open to citizens of participating countries. Iraq has a Fulbright commission — Iraqi applicants should apply through the local Fulbright office in Baghdad.",
-    summary:
-      "The Fulbright Foreign Student Program brings citizens of other countries to the United States for master's or PhD study at U.S. universities.",
-    criteria: [
-      "Open to citizens of participating countries including Iraq.",
-      "A bachelor's degree or equivalent is required.",
-      "English language proficiency is required (TOEFL/IELTS).",
-      "Applicants must return to their home country for at least two years after the award.",
-    ],
-    applicationCycle: { opensMonth: 2, closesMonth: 6, closesDay: 15 },
-  },
-  "knight-hennessy": {
-    title: "Knight-Hennessy Scholars at Stanford University",
-    institution: "Stanford University",
-    benefits:
-      "Fully funded: tuition, stipend, and travel to and from Stanford for up to three years of graduate study in any Stanford graduate program.",
-    eligibility:
-      "Open to applicants of any country. You must have earned a bachelor's degree (or equivalent) from any university in the world.",
-    summary:
-      "Knight-Hennessy Scholars develops a community of future global leaders through a fully funded multidisciplinary graduate education at Stanford University.",
-    criteria: [
-      "Open to applicants of any nationality.",
-      "Must earn a bachelor's degree by August of the matriculation year.",
-      "Independence of thought, purposeful leadership, and a civic mindset are key criteria.",
-    ],
-    applicationCycle: { opensMonth: 5, closesMonth: 10, closesDay: 9 },
-  },
-  "swedish-institute": {
-    title: "Swedish Institute Scholarships for Global Professionals (SISGP)",
-    institution: "Swedish Institute",
-    benefits:
-      "Fully funded: tuition fees, monthly living allowance of SEK 10,000, travel grant, and insurance.",
-    eligibility:
-      "Open to citizens of 34 eligible countries including Iraq. Applicants must have at least 3,000 hours of work/volunteering experience and demonstrated leadership.",
-    summary:
-      "The Swedish Institute Scholarships for Global Professionals (SISGP) supports ambitious professionals from eligible countries for full-time master's study in Sweden.",
-    applicationCycle: { opensMonth: 10, closesMonth: 2, closesDay: 10 },
-  },
-  "stipendium-hungaricum": {
-    title: "Stipendium Hungaricum Scholarship",
-    institution: "Tempus Public Foundation / Hungarian Government",
-    benefits:
-      "Fully funded: tuition-free education, monthly stipend (HUF 43,700 for Master's students), dormitory placement or housing contribution (HUF 40,000/month), and medical insurance.",
-    eligibility:
-      "Open to citizens of partner countries (Iraq is a Stipendium Hungaricum sending partner). Applicants must apply through the nominating authority in their home country.",
-    summary:
-      "Stipendium Hungaricum is a Hungarian government scholarship providing fully funded study opportunities for international students at Hungarian universities.",
-    criteria: [
-      "Open to citizens of partner countries including Iraq.",
-      "Must apply through the nominating authority (typically the Ministry of Higher Education).",
-      "A bachelor's degree is required for Master's programmes.",
-    ],
-    applicationCycle: { opensMonth: 11, closesMonth: 1, closesDay: 15 },
-  },
-  "turkiye-scholarships": {
-    title: "Turkiye Scholarships",
-    institution: "Republic of Turkiye, Presidency for Turks Abroad and Related Communities",
-    benefits:
-      "Fully funded: tuition, monthly stipend (1,400 TL for Master's students), accommodation, health insurance, one-time return flight ticket, and Turkish language course.",
-    eligibility:
-      "Open to citizens of all countries. Iraqi applicants are eligible. Must not be a Turkish citizen or have lost Turkish citizenship.",
-    summary:
-      "Turkiye Scholarships is a government-funded programme providing fully funded education at Turkish universities for international students at all academic levels.",
-    criteria: [
-      "Open to international students from all countries including Iraq.",
-      "For Master's programmes, applicants must have a GPA of at least 75/100.",
-      "Age limit: under 30 for Master's, under 35 for PhD.",
-    ],
-    applicationCycle: { opensMonth: 1, closesMonth: 2, closesDay: 20 },
-  },
-  "schwarzman-scholars": {
-    title: "Schwarzman Scholars",
-    institution: "Schwarzman Scholars at Tsinghua University",
-    benefits:
-      "Fully funded: tuition, room and board, travel to and from Beijing, health insurance, a personal stipend, and an in-residence study tour.",
-    eligibility:
-      "Open to applicants of any nationality between 18 and 28 years old. Must have a bachelor's degree by August of the enrollment year.",
-    summary:
-      "Schwarzman Scholars is a one-year, fully-funded Master's program at Tsinghua University in Beijing, designed to prepare future leaders for a world where China plays a major role.",
-    applicationCycle: { opensMonth: 4, closesMonth: 9, closesDay: 15 },
-  },
-  "swiss-government-excellence": {
-    title: "Swiss Government Excellence Scholarships",
-    institution: "Swiss Federal Commission for Scholarships for Foreign Students (FCS)",
-    benefits:
-      "Monthly stipend of CHF 1,920, tuition fee exemption, health insurance, housing allowance, and return airfare.",
-    eligibility:
-      "Open to postgraduate researchers and artists from approximately 180 countries. Iraqi applicants are eligible. Must be nominated through their country's diplomatic representation in Switzerland.",
-    summary:
-      "Swiss Government Excellence Scholarships provide funding for postgraduate researchers and artists from abroad who wish to pursue research or further studies in Switzerland.",
-    applicationCycle: { opensMonth: 8, closesMonth: 11, closesDay: 30 },
-  },
-  gks: {
-    title: "Global Korea Scholarship (GKS/KGSP)",
-    institution: "National Institute for International Education (NIIED), Korean Government",
-    benefits:
-      "Fully funded: tuition, monthly allowance (KRW 900,000 for Master's), settlement allowance, return airfare, medical insurance, and Korean language training.",
-    eligibility:
-      "Open to citizens of countries that have diplomatic ties with South Korea. Iraqi applicants are eligible. Must not hold Korean citizenship.",
-    summary:
-      "The Global Korea Scholarship (GKS) is a Korean government programme inviting outstanding international students to pursue graduate degrees at Korean universities.",
-    criteria: [
-      "Open to citizens of partner countries including Iraq.",
-      "Must have a GPA of 80/100 or above in previous degree.",
-      "Must be under 40 years of age at the time of application.",
-      "Must not have previously received a KGSP scholarship.",
-    ],
-    applicationCycle: { opensMonth: 2, closesMonth: 3, closesDay: 31 },
-  },
-  "mccall-macbain": {
-    title: "McCall MacBain Scholarships at McGill",
-    institution: "McGill University",
-    benefits:
-      "Fully funded: full tuition, fees, and a living stipend of CAD 2,000/month for the duration of the master's or professional degree programme.",
-    eligibility:
-      "Open to applicants from any country. Must be applying to an eligible full-time master's or professional degree programme at McGill University.",
-    summary:
-      "McCall MacBain Scholarships provide fully-funded master's or professional degree study at McGill University for outstanding students with demonstrated leadership and community engagement.",
-    applicationCycle: { opensMonth: 6, closesMonth: 8, closesDay: 20 },
-  },
-  "yenching-academy": {
-    title: "Yenching Academy Fellowship at Peking University",
-    institution: "Peking University",
-    benefits:
-      "Fully funded: tuition fees, accommodation on the PKU campus, monthly living stipend, comprehensive medical insurance, and one round-trip international airfare.",
-    eligibility:
-      "Open to outstanding international and Chinese applicants from all countries. Approximately 75% of the student body are international students.",
-    summary:
-      "The Yenching Academy fellowship supports an interdisciplinary Master's in China Studies at Peking University, one of the most competitive programmes in Asia.",
-    applicationCycle: { opensMonth: 9, closesMonth: 1, closesDay: 5 },
-  },
-  "goi-ies": {
-    title: "Government of Ireland International Education Scholarships",
-    institution: "Higher Education Authority (Ireland)",
-    benefits:
-      "Scholarship of EUR 10,000 per year towards tuition fees and a stipend contribution, for up to one year (Master's) or three years (PhD).",
-    eligibility:
-      "Open to non-EEA international students from all nationalities. Applicants must have a conditional or final offer from an eligible Irish higher education institution.",
-    summary:
-      "The Government of Ireland International Education Scholarships (GOI-IES) support high-calibre international students pursuing postgraduate education in Ireland.",
-    applicationCycle: { opensMonth: 1, closesMonth: 3, closesDay: 12 },
-  },
-  "master-mind": {
-    title: "Master Mind Scholarships (Flanders)",
-    institution: "Flemish Government, Study in Flanders",
-    benefits:
-      "A scholarship of up to EUR 8,400 to cover tuition and/or living costs for a one-year master's programme at a Flemish university or university college.",
-    eligibility:
-      "Open to outstanding students from all nationalities worldwide. Must be admitted to an eligible English-taught master's programme in Flanders or Brussels.",
-    summary:
-      "Master Mind Scholarships are funded by the Flemish Government for international students pursuing an initial master's degree at a Flemish higher education institution.",
-    applicationCycle: { opensMonth: 10, closesMonth: 3, closesDay: 1 },
-  },
-  hbku: {
-    title: "HBKU Graduate Scholarships",
-    institution: "Hamad Bin Khalifa University",
-    benefits:
-      "Tuition waiver, monthly living stipend, accommodation support, health insurance, and a round-trip airfare upon starting and completing the programme.",
-    eligibility:
-      "Open to international and Qatari students. Scholarships are awarded competitively during the admissions process.",
-    summary:
-      "HBKU provides competitive scholarship packages including tuition waivers and stipends for graduate students admitted to its programmes in Doha, Qatar.",
-    applicationCycle: { opensMonth: 10, closesMonth: 4, closesDay: 1 },
-  },
-  kaust: {
-    title: "KAUST Fellowship",
-    institution: "King Abdullah University of Science and Technology",
-    degreeLevel: "Master's & PhD",
-    benefits:
-      "Fully funded: full tuition, monthly living allowance, housing, medical and dental coverage, and relocation support.",
-    eligibility:
-      "Open to outstanding students from all nationalities worldwide. KAUST is a graduate-only research university — all admitted students receive full fellowship support.",
-    summary:
-      "KAUST provides a full fellowship to every admitted student, covering tuition, living allowance, housing, and medical insurance at its campus in Saudi Arabia.",
-    applicationCycle: { opensMonth: 9, closesMonth: 1, closesDay: 20 },
-  },
-  rhodes: {
-    title: "Rhodes Scholarships",
-    institution: "University of Oxford (Rhodes Trust)",
-    degreeLevel: "Master's & PhD",
-    benefits:
-      "Fully funded: all Oxford university and college fees, an annual stipend for living costs, return economy airfare to and from Oxford, visa costs, and an arrival allowance. Typically covers 2–3 years of postgraduate study.",
-    eligibility:
-      "Open to citizens of the ~20 Rhodes constituencies plus a new Global Scholarship covering the rest of the world (including Iraq). Typically aged 18–25 at the time of application with a completed undergraduate degree and strong academic record.",
-    summary:
-      "The Rhodes Scholarships are the oldest and most prestigious international postgraduate awards, funding fully paid Master's or DPhil (PhD) study at the University of Oxford for outstanding young leaders.",
-    criteria: [
-      "Open to constituency citizens and, via the Global Scholarship, to applicants from any country (including Iraq).",
-      "Outstanding intellect, character, leadership, and commitment to service.",
-      "Must be under 25 at the time of application (higher for some constituencies).",
-      "Must hold an undergraduate degree with first-class or strong upper-second honours equivalent.",
-    ],
-    applicationCycle: { opensMonth: 6, closesMonth: 10, closesDay: 1 },
-  },
-  vanier: {
-    title: "Vanier Canada Graduate Scholarships",
-    institution: "Government of Canada",
-    degreeLevel: "PhD",
-    benefits:
-      "Fully funded: CAD 50,000 per year for three years, covering full living costs. Tuition is typically waived or covered separately by the host Canadian institution.",
-    eligibility:
-      "Open to Canadian and international students pursuing a doctoral degree at a participating Canadian university. Candidates must be nominated by the institution and have not completed more than 20 months of doctoral studies at the time of nomination.",
-    summary:
-      "The Vanier Canada Graduate Scholarships recognise world-class doctoral students demonstrating academic excellence, research potential, and leadership. International applicants are welcome and funding covers three years of PhD study.",
-    criteria: [
-      "Open to Canadian and international doctoral applicants.",
-      "Must be nominated by a Canadian institution with a Vanier CGS allocation.",
-      "Demonstrated research excellence and leadership are required.",
-      "Applications are assessed on academic excellence, research potential, and leadership.",
-    ],
-    applicationCycle: { opensMonth: 6, closesMonth: 10, closesDay: 31 },
-  },
-  csc: {
-    title: "Chinese Government Scholarship (CSC)",
-    institution: "China Scholarship Council",
-    degreeLevel: "Master's & PhD",
-    benefits:
-      "Fully funded: tuition, on-campus accommodation or housing allowance, comprehensive medical insurance, and a monthly stipend of CNY 3,000 (Master's) or CNY 3,500 (PhD).",
-    eligibility:
-      "Open to citizens of any non-Chinese country including Iraq. Applicants must be in good health, meet age limits (under 35 for Master's, under 40 for PhD), and hold the appropriate prior degree.",
-    summary:
-      "The Chinese Government Scholarship (CSC) is a fully funded programme supporting international students to pursue a Master's or PhD at over 280 designated Chinese universities.",
-    criteria: [
-      "Open to international applicants from any non-Chinese country including Iraq.",
-      "Master's applicants must be under 35 years old; PhD applicants under 40.",
-      "Strong academic record and a clear research plan are required.",
-    ],
-    applicationCycle: { opensMonth: 12, closesMonth: 4, closesDay: 15 },
-  },
-  "australia-awards": {
-    title: "Australia Awards Scholarships",
-    institution: "Australian Government (DFAT)",
-    degreeLevel: "Master's & PhD",
-    benefits:
-      "Fully funded: full tuition, return air travel, establishment allowance, Contribution to Living Expenses (CLE), Overseas Student Health Cover (OSHC), introductory academic programme, and supplementary academic support.",
-    eligibility:
-      "Open to citizens of participating partner countries in Asia, the Pacific, Africa, and the Middle East. Iraqi applicants are not currently on the DFAT list — check the latest partner country list before applying.",
-    summary:
-      "Australia Awards Scholarships are long-term development awards from the Australian Government providing fully funded Master's or PhD study at Australian institutions for applicants from partner countries.",
-    criteria: [
-      "Must be a citizen of a participating partner country on the DFAT list.",
-      "Must commit to returning home for at least two years after the scholarship.",
-      "Strong academic record and a demonstrated link between study plans and development needs.",
-    ],
-    applicationCycle: { opensMonth: 2, closesMonth: 4, closesDay: 30 },
-  },
-  msca: {
-    title: "Marie Skłodowska-Curie Actions Doctoral Networks",
-    institution: "European Commission",
-    degreeLevel: "PhD",
-    benefits:
-      "Salaried PhD position (not a stipend): monthly living allowance, mobility allowance, and family allowance if applicable. Research and training costs are covered by the host institution.",
-    eligibility:
-      "Open to researchers of any nationality who have not lived in the host country for more than 12 months in the past three years. Must hold a degree granting access to doctoral studies.",
-    summary:
-      "MSCA Doctoral Networks fund fully paid PhD positions across consortia of European universities and companies. Researchers of any nationality, including Iraqi applicants, can apply directly to individual calls published on EURAXESS.",
-    criteria: [
-      "Open to researchers of any nationality.",
-      "Must satisfy the MSCA mobility rule (not lived in the host country for more than 12 months in the past 3 years).",
-      "A Master's or equivalent degree giving access to doctoral study is required.",
-    ],
-    applicationCycle: { opensMonth: 1, closesMonth: 12, closesDay: 31 },
-  },
-  "epfl-edoc": {
-    title: "EPFL Doctoral Programme",
-    institution: "EPFL — École Polytechnique Fédérale de Lausanne",
-    degreeLevel: "PhD",
-    benefits:
-      "Every admitted doctoral candidate is employed as a salaried research or teaching assistant. Standard gross salaries start around CHF 55,000/year in year 1 and rise each year, covering full living costs in Switzerland.",
-    eligibility:
-      "Open to applicants of any nationality with an excellent Master's degree in a relevant field. Applicants apply through individual doctoral programmes, each with its own admission committee.",
-    summary:
-      "EPFL's doctoral school offers fully funded, salaried PhD positions across engineering, science, architecture, management, and humanities. All admitted candidates receive a full employment contract with the school.",
-    applicationCycle: { opensMonth: 8, closesMonth: 4, closesDay: 30 },
-  },
-  "eth-zurich-phd": {
-    title: "ETH Zurich Doctoral Studies",
-    institution: "ETH Zurich",
-    degreeLevel: "PhD",
-    benefits:
-      "Doctoral candidates are employed as research or teaching assistants with full salaries (starting around CHF 50,000–60,000/year) fully covering living costs in Zurich. Tuition fees are minimal compared to the salary.",
-    eligibility:
-      "Open to applicants of any nationality with an outstanding Master's degree in a relevant discipline. Admission is handled by the individual research groups and doctoral programmes.",
-    summary:
-      "ETH Zurich offers salaried doctoral positions across 16 departments and dozens of doctoral programmes. International applicants are welcome and all doctoral candidates receive an employment contract.",
-    applicationCycle: { opensMonth: 9, closesMonth: 12, closesDay: 15 },
-  },
-  "mpi-imprs": {
-    title: "Max Planck International PhD Programs (IMPRS)",
-    institution: "Max Planck Society",
-    degreeLevel: "PhD",
-    benefits:
-      "Fully funded: PhD contract or stipend (typically EUR 1,500–2,300/month net), research funding, travel support, and free German language training. Most IMPRS programmes charge no tuition fees.",
-    eligibility:
-      "Open to outstanding international applicants with an excellent Master's degree (or equivalent) in a relevant discipline. Application language is typically English.",
-    summary:
-      "The International Max Planck Research Schools (IMPRS) offer structured, fully funded PhD programmes at Max Planck Institutes across Germany, covering natural sciences, humanities, and social sciences.",
-    criteria: [
-      "Open to international applicants of any nationality.",
-      "An excellent Master's degree in a relevant discipline is required.",
-      "Strong research motivation and relevant research experience are expected.",
-    ],
-    applicationCycle: { opensMonth: 10, closesMonth: 2, closesDay: 15 },
-  },
-  "knight-hennessy-phd": {
-    title: "Knight-Hennessy Scholars PhD track",
-    institution: "Stanford University",
-    degreeLevel: "PhD",
-    benefits:
-      "Fully funded: tuition, stipend, and travel to and from Stanford for up to three years of graduate study. PhD students receive additional funding from their graduate programme beyond the three-year Knight-Hennessy support.",
-    eligibility:
-      "Open to applicants of any nationality pursuing a PhD, MD, JD, MBA, or Master's at Stanford. Applicants must earn their first bachelor's degree in the seven years prior to admission.",
-    summary:
-      "Knight-Hennessy Scholars funds the first three years of graduate study (including PhDs) at Stanford University for future global leaders of any nationality.",
-    applicationCycle: { opensMonth: 5, closesMonth: 10, closesDay: 9 },
-  },
-  "gates-cambridge-phd": {
-    title: "Gates Cambridge PhD Scholarship",
-    institution: "University of Cambridge",
-    degreeLevel: "PhD",
-    benefits:
-      "Fully funded: the full cost of studying at Cambridge (tuition fees and maintenance stipend of around £20,000/year) for up to four years of a PhD, plus one return economy airfare, a visa allowance, and the immigration health surcharge.",
-    eligibility:
-      "Open to applicants from any country outside the UK. No restrictions on nationality, ordinary residence, or field of study.",
-    summary:
-      "Gates Cambridge Scholarships provide full funding for up to four years of PhD research at the University of Cambridge for outstanding applicants from outside the UK.",
-    applicationCycle: { opensMonth: 9, closesMonth: 12, closesDay: 3 },
-  },
-  "daad-phd": {
-    title: "DAAD Research Grants — Doctoral Programmes in Germany",
-    institution: "German Academic Exchange Service (DAAD)",
-    degreeLevel: "PhD",
-    benefits:
-      "Monthly payments of EUR 1,300, health / accident / personal liability insurance cover, travel allowance, and research / printing cost allowance. Tuition fees are not charged at most German public universities.",
-    eligibility:
-      "Open to excellently-qualified graduates from all countries (including Iraq) with a very good Master's degree obtained within the past six years, who plan to pursue a doctorate in Germany.",
-    summary:
-      "DAAD Research Grants support outstanding foreign doctoral candidates and young academics undertaking a PhD in Germany, either at a structured doctoral programme or with an individual supervisor.",
-    applicationCycle: { opensMonth: 7, closesMonth: 11, closesDay: 3 },
-  },
-  "swiss-government-excellence-phd": {
-    title: "Swiss Government Excellence Scholarships — PhD",
-    institution: "Swiss Federal Commission for Scholarships for Foreign Students (FCS)",
-    degreeLevel: "PhD",
-    benefits:
-      "Monthly stipend of CHF 1,920, tuition fee exemption, housing allowance, health insurance, return airfare, and a half-price public transport card.",
-    eligibility:
-      "Open to postgraduate researchers and PhD candidates from about 180 countries (including Iraq). Applicants must be under 35 and hold a Master's degree.",
-    summary:
-      "Swiss Government Excellence Scholarships support international PhD candidates conducting research at a Swiss public university or recognised institution.",
-    applicationCycle: { opensMonth: 8, closesMonth: 11, closesDay: 30 },
-  },
-
-  // ── Individual university enrichments ───────────────────────────────────
-
-  "imperial-phd": {
-    title: "Imperial College London — President's PhD Scholarships",
-    institution: "Imperial College London",
-    degreeLevel: "PhD",
-    benefits:
-      "Fully funded: full tuition fees at the home/overseas rate, an annual stipend of around £22,000, and a research budget for conference attendance and equipment.",
-    eligibility:
-      "Open to applicants of any nationality who are applying for a full-time doctoral programme at Imperial. No nationality restrictions.",
-    summary:
-      "The President's PhD Scholarships at Imperial College London fund around 25 outstanding doctoral students per year across all departments. International applicants are eligible.",
-    criteria: [
-      "Open to applicants of any nationality.",
-      "Must hold or expect to obtain a first-class undergraduate degree or equivalent.",
-      "A compelling research proposal is required.",
-      "Candidates must be applying to an eligible full-time PhD programme at Imperial.",
-    ],
-    applicationCycle: { opensMonth: 11, closesMonth: 1, closesDay: 25 },
-  },
-
-  "ucl-phd": {
-    title: "UCL Overseas Research Scholarship",
-    institution: "University College London",
-    degreeLevel: "PhD",
-    benefits:
-      "Covers the overseas fee differential (the difference between UK and overseas tuition) for the full duration of a doctoral programme at UCL.",
-    eligibility:
-      "Open to international (overseas-fee-paying) doctoral students who hold an outstanding academic record and are applying to a full-time PhD at UCL.",
-    summary:
-      "UCL Overseas Research Scholarships reduce the financial barrier for international students by covering the overseas fee supplement for PhD study at UCL.",
-    applicationCycle: { opensMonth: 11, closesMonth: 3, closesDay: 28 },
-  },
-
-  "manchester-phd": {
-    title: "President's Doctoral Scholar Award — University of Manchester",
-    institution: "University of Manchester",
-    degreeLevel: "PhD",
-    benefits:
-      "Annual stipend above the standard UKRI rate, full home/international tuition fee waiver, £1,000 annual research fund, and a bespoke leadership development programme.",
-    eligibility:
-      "Open to outstanding domestic and international applicants applying for a full-time PhD at the University of Manchester.",
-    summary:
-      "The President's Doctoral Scholar Award is a prestigious fully funded PhD award at the University of Manchester combining a competitive stipend with a leadership development programme.",
-    applicationCycle: { opensMonth: 11, closesMonth: 2, closesDay: 14 },
-  },
-
-  "edinburgh-phd": {
-    title: "Edinburgh Global Research Scholarships",
-    institution: "University of Edinburgh",
-    degreeLevel: "PhD",
-    benefits:
-      "Full overseas tuition fee waiver for the duration of study. Combined with EPSRC/ESRC/Wellcome DTP studentships that also cover stipend, the package is fully funded.",
-    eligibility:
-      "Open to applicants from outside the UK (international applicants). Must be applying for full-time PhD study at the University of Edinburgh.",
-    summary:
-      "Edinburgh Global Research Scholarships support international doctoral candidates by waiving the overseas fee differential, making Edinburgh PhDs fully affordable in combination with stipend-paying studentships.",
-    applicationCycle: { opensMonth: 11, closesMonth: 3, closesDay: 1 },
-  },
-
-  "bristol-phd": {
-    title: "Bristol University Postgraduate Research Scholarships",
-    institution: "University of Bristol",
-    degreeLevel: "PhD",
-    benefits:
-      "Full tuition fee waiver and annual living stipend at the UKRI rate (currently ~£19,000/year) for up to three and a half years of full-time doctoral study.",
-    eligibility:
-      "Open to candidates of any nationality applying for a full-time PhD at the University of Bristol.",
-    summary:
-      "Bristol Postgraduate Research Scholarships offer competitive fully-funded PhD positions across all departments to outstanding applicants worldwide.",
-    applicationCycle: { opensMonth: 11, closesMonth: 2, closesDay: 28 },
-  },
-
-  "mit-graduate": {
-    title: "MIT Graduate Research and Teaching Fellowships",
-    institution: "Massachusetts Institute of Technology",
-    degreeLevel: "Master's & PhD",
-    benefits:
-      "Full research funding: tuition covered by research assistantship, annual stipend of approximately USD 43,000–50,000 depending on department, and student health insurance.",
-    eligibility:
-      "Open to applicants of any nationality worldwide. MIT doctoral students in STEM programs are typically fully funded through RAs, TAs, or named fellowships from admission.",
-    summary:
-      "MIT PhD students in science and engineering programs receive full financial support — no tuition charge and a competitive stipend — through research assistantships or named fellowships. International applicants are welcome.",
-    criteria: [
-      "Open to applicants of any nationality.",
-      "Funding is awarded as part of admission to a doctoral programme.",
-      "Strong research background and academic excellence are essential.",
-    ],
-    applicationCycle: { opensMonth: 9, closesMonth: 12, closesDay: 15 },
-  },
-
-  "yale-graduate": {
-    title: "Yale University Doctoral Fellowship",
-    institution: "Yale Graduate School of Arts & Sciences",
-    degreeLevel: "PhD",
-    benefits:
-      "Five-year fully funded package: full tuition waiver, annual stipend of approximately USD 40,000, and student health insurance for the duration of doctoral study.",
-    eligibility:
-      "Open to all doctoral applicants regardless of nationality. Funding is included as part of admission to a doctoral programme at Yale GSAS.",
-    summary:
-      "All students admitted to PhD programs at Yale's Graduate School of Arts & Sciences receive a multi-year fully funded fellowship package covering tuition and stipend. International students are fully eligible.",
-    criteria: [
-      "Funding is part of every doctoral admissions offer — no separate application required.",
-      "Open to international applicants from all countries.",
-    ],
-    applicationCycle: { opensMonth: 9, closesMonth: 12, closesDay: 15 },
-  },
-
-  "princeton-graduate": {
-    title: "Princeton University Graduate Fellowship",
-    institution: "Princeton University",
-    degreeLevel: "PhD",
-    benefits:
-      "Full tuition waiver and annual stipend of approximately USD 40,000 for up to five years. Health insurance and subsidised housing are also included.",
-    eligibility:
-      "Open to applicants of all nationalities. Doctoral students admitted to Princeton receive full funding as part of their admissions offer.",
-    summary:
-      "Princeton University guarantees full funding to all admitted doctoral students, covering tuition, fees, and a living stipend for the expected duration of the PhD program.",
-    applicationCycle: { opensMonth: 9, closesMonth: 12, closesDay: 15 },
-  },
-
-  "ubc-graduate": {
-    title: "UBC Four Year Doctoral Fellowship",
-    institution: "University of British Columbia",
-    degreeLevel: "PhD",
-    benefits:
-      "Four years of guaranteed funding: annual stipend of at least CAD 22,000 plus full tuition coverage, making UBC PhDs accessible to international students.",
-    eligibility:
-      "Open to applicants of any nationality who are admitted to a doctoral programme at UBC. International applicants are eligible for the full four-year package.",
-    summary:
-      "The UBC Four Year Doctoral Fellowship guarantees four years of tuition and stipend support to all admitted PhD students, with no restrictions on nationality.",
-    applicationCycle: { opensMonth: 9, closesMonth: 12, closesDay: 1 },
-  },
-
-  "leiden-phd": {
-    title: "Leiden University PhD Positions",
-    institution: "Leiden University",
-    degreeLevel: "PhD",
-    benefits:
-      "Salaried employment: PhD candidates at Leiden are paid employees earning around EUR 2,770–3,530/month gross depending on year of appointment, with full Dutch social benefits.",
-    eligibility:
-      "Open to applicants of any nationality. Individual PhD positions are advertised by research groups and faculties across Leiden.",
-    summary:
-      "Leiden University PhD candidates are employed on standard Dutch academic contracts. Individual fully funded positions are advertised throughout the year and are open to international applicants.",
-    applicationCycle: { opensMonth: 1, closesMonth: 12, closesDay: 31 },
-  },
-
-  "ku-leuven-phd": {
-    title: "KU Leuven Doctoral Fellowships",
-    institution: "KU Leuven",
-    degreeLevel: "PhD",
-    benefits:
-      "Monthly fellowship or employment contract (typically EUR 2,300–2,600 net) covering full living costs in Belgium. No tuition fees for enrolled PhD candidates.",
-    eligibility:
-      "Open to applicants of any nationality. Individual positions are advertised by research groups across KU Leuven's 14 faculties.",
-    summary:
-      "KU Leuven doctoral fellowships provide full financial support through employment contracts or research fellowships. Positions are advertised continuously and are open worldwide.",
-    applicationCycle: { opensMonth: 1, closesMonth: 12, closesDay: 31 },
-  },
-
-  "delft-phd": {
-    title: "TU Delft PhD Position (Fully Employed)",
-    institution: "Delft University of Technology",
-    degreeLevel: "PhD",
-    benefits:
-      "Fully employed: PhD candidates receive a gross salary starting at around EUR 2,770/month in year 1 rising to EUR 3,539 in year 4, plus holiday allowance, pension, and full Dutch social security.",
-    eligibility:
-      "Open to applicants of any nationality with an excellent MSc degree in a relevant technical or scientific field. Individual positions are advertised by departments.",
-    summary:
-      "TU Delft PhD candidates are full employees of the university, receiving a competitive Dutch academic salary with benefits. International applicants are welcome and the research community is globally diverse.",
-    applicationCycle: { opensMonth: 1, closesMonth: 12, closesDay: 31 },
-  },
-
-  "nus-phd": {
-    title: "NUS Research Scholarship",
-    institution: "National University of Singapore",
-    degreeLevel: "Master's & PhD",
-    benefits:
-      "Full tuition fee subsidy and a monthly stipend of SGD 2,000 (Master's) or SGD 2,500 (PhD). Research allowance for conferences and equipment also provided.",
-    eligibility:
-      "Open to applicants of any nationality. Awarded competitively based on academic merit and research potential during the admissions process.",
-    summary:
-      "The NUS Research Scholarship supports outstanding international graduate students in Singapore by covering full tuition and a living stipend for the duration of the program.",
-    criteria: [
-      "Open to applicants from any country.",
-      "Strong academic record and research potential required.",
-      "Scholarship is awarded as part of the admissions offer.",
-    ],
-    applicationCycle: { opensMonth: 8, closesMonth: 11, closesDay: 30 },
-  },
-
-  "ntu-phd": {
-    title: "NTU Research Scholarship",
-    institution: "Nanyang Technological University",
-    degreeLevel: "PhD",
-    benefits:
-      "Full tuition fee subsidy and a monthly stipend of SGD 2,000–2,500 for the duration of doctoral study. Additional allowances for research and conferences.",
-    eligibility:
-      "Open to applicants from any country with an outstanding academic record. Selection is based on research potential and academic excellence.",
-    summary:
-      "NTU Research Scholarships fund outstanding PhD candidates from around the world, covering full tuition and providing a monthly living stipend at one of Asia's top-ranked universities.",
-    applicationCycle: { opensMonth: 8, closesMonth: 11, closesDay: 30 },
-  },
-
-  "monash-scholarships": {
-    title: "Monash Graduate Scholarship",
-    institution: "Monash University",
-    degreeLevel: "PhD",
-    benefits:
-      "Full tuition fee waiver for domestic and international students (Monash International Tuition Scholarship), plus an annual living stipend of approximately AUD 32,000 (Monash Graduate Scholarship).",
-    eligibility:
-      "Open to applicants of any nationality applying for a full-time PhD at Monash. The MITS covers overseas tuition fees, making the package fully funded for international candidates.",
-    summary:
-      "The Monash Graduate Scholarship (MGS) and Monash International Tuition Scholarship (MITS) combine to fully fund international PhD students at Monash University in Melbourne.",
-    applicationCycle: { opensMonth: 3, closesMonth: 10, closesDay: 31 },
-  },
-
-  "anu-scholarships": {
-    title: "ANU University Research Scholarship",
-    institution: "Australian National University",
-    degreeLevel: "Master's & PhD",
-    benefits:
-      "Full tuition fee offset and annual stipend of approximately AUD 32,000 for doctoral students, plus a thesis-writing allowance and relocation support.",
-    eligibility:
-      "Open to domestic and international candidates applying for full-time higher degree by research (HDR) programs at ANU.",
-    summary:
-      "ANU University Research Scholarships (ANURS) cover full tuition and provide a competitive living stipend for PhD and Master's by Research candidates, with no restrictions on nationality.",
-    applicationCycle: { opensMonth: 4, closesMonth: 10, closesDay: 31 },
-  },
-};
-
-main().catch((error) => {
-  console.error(error);
-  process.exitCode = 1;
-});
-
 async function main() {
+  const offline = process.argv.includes("--offline");
   const runTimestamp = new Date().toISOString();
+  const now = new Date(runTimestamp);
   const manual = await readJson(MANUAL_PATH, {
     include: [],
+    directories: [],
     excludeUrls: [],
     excludeDomains: [],
   });
   const previous = await readJson(OUTPUT_PATH, null);
+  const previousItems = previous && Array.isArray(previous.items) ? previous.items : [];
+  const previousCrawled = previousItems
+    .filter((item) => !["manual", "curated"].includes(item.sourceType))
+    .map(restorePreviousItem);
+
+  if (offline) {
+    console.log("Offline mode: re-normalising the existing dataset without network access.");
+    const payload = buildCatalogue({
+      manual,
+      crawledItems: previousCrawled.filter((item) => shouldRetainScholarship(item, runTimestamp, { offline })),
+      freshCount: 0,
+      now,
+      stats: previous && previous.meta && previous.meta.stats ? previous.meta.stats : null,
+      mode: "offline",
+    });
+    await writeJson(OUTPUT_PATH, payload);
+    console.log(`Wrote ${payload.items.length} scholarships to ${OUTPUT_PATH}`);
+    return;
+  }
+
   const universityState = await readJson(UNIVERSITY_STATE_PATH, { directories: {} });
   const nextUniversityState = {
     directories: {
@@ -1128,11 +360,12 @@ async function main() {
     discoveredUrls: 0,
     discoveredUniversities: 0,
     fetchedPages: 0,
+    failedPages: 0,
     sources: [],
   };
   const discoveredCandidates = [];
 
-  for (const source of SOURCE_SITES) {
+  await mapWithConcurrency(SOURCE_SITES, CRAWL_SETTINGS.concurrentSourceDiscovery, async (source) => {
     console.log(`Discovering candidates from ${source.label}...`);
     try {
       const candidateUrls = await discoverSourceCandidates(source, manual);
@@ -1157,8 +390,8 @@ async function main() {
       console.warn(`Source discovery failed for ${source.label}: ${error.message}`);
     }
 
-    await sleep(250);
-  }
+    await sleep(150);
+  });
 
   for (const directorySource of UNIVERSITY_DIRECTORY_SOURCES) {
     if (CRAWL_SETTINGS.maxUniversitiesPerDirectory === 0) {
@@ -1199,6 +432,8 @@ async function main() {
     await sleep(250);
   }
 
+  crawlStats.sources.sort((left, right) => left.id.localeCompare(right.id));
+
   const uniqueCandidates = selectCandidateBatch(
     discoveredCandidates,
     CRAWL_SETTINGS.maxScholarshipPages
@@ -1221,6 +456,7 @@ async function main() {
           liveItems.push(scholarship);
         }
       } catch (error) {
+        crawlStats.failedPages += 1;
         console.warn(`Candidate fetch failed for ${candidate.url}: ${error.message}`);
       }
 
@@ -1232,39 +468,97 @@ async function main() {
     liveItems,
     (item) => `${normalizeText(item.title)}::${normalizeText(item.institution)}`
   ).sort(sortScholarships);
-  const persistedLiveItems = mergeAutomatedItems(
-    previous && Array.isArray(previous.items) ? previous.items : [],
-    normalizedLiveItems,
-    runTimestamp
-  );
-  const manualItems = normalizeManualItems(manual.include);
-  const mergedItems = dedupeBy(
-    [...manualItems, ...persistedLiveItems],
-    (item) => (item.sourceType === "manual" ? item.id : createScholarshipMergeKey(item))
-  ).sort(sortScholarships);
+  const persistedLiveItems = mergeAutomatedItems(previousCrawled, normalizedLiveItems, runTimestamp);
 
-  if (!mergedItems.length && previous && Array.isArray(previous.items) && previous.items.length) {
+  if (!normalizedLiveItems.length && previousItems.length && crawlStats.fetchedPages === 0) {
     await writeJson(UNIVERSITY_STATE_PATH, nextUniversityState);
-    console.warn("The free crawler found no fresh matches. Keeping the previous dataset.");
+    console.warn("The crawler could not fetch any pages. Keeping the previous dataset.");
     return;
   }
 
-  const payload = buildPayload({
-    items: mergedItems,
-    liveCount: normalizedLiveItems.length,
-    trackedCount: persistedLiveItems.length,
-    notice: buildNotice({
-      liveItems: normalizedLiveItems,
-      trackedCount: persistedLiveItems.length,
-      failedSources: crawlStats.failedSources,
-      manualCount: manualItems.length,
-    }),
+  const payload = buildCatalogue({
+    manual,
+    crawledItems: persistedLiveItems,
+    freshCount: normalizedLiveItems.length,
+    now,
     stats: crawlStats,
+    mode: "live",
   });
 
   await writeJson(UNIVERSITY_STATE_PATH, nextUniversityState);
   await writeJson(OUTPUT_PATH, payload);
-  console.log(`Wrote ${mergedItems.length} scholarships to ${OUTPUT_PATH}`);
+  console.log(
+    `Wrote ${payload.items.length} scholarships (${normalizedLiveItems.length} fresh pages) to ${OUTPUT_PATH}`
+  );
+}
+
+const SOURCE_BY_ID = new Map(VERIFIED_SOURCE_REGISTRY.map((source) => [source.id, source]));
+const SOURCE_BY_LABEL = new Map(
+  VERIFIED_SOURCE_REGISTRY.map((source) => [normalizeText(source.label), source])
+);
+
+function findSourceForItem(item) {
+  if (item.sourceId && SOURCE_BY_ID.has(item.sourceId)) {
+    return SOURCE_BY_ID.get(item.sourceId);
+  }
+
+  const label = String(item.sourceName || "").split(" via ")[0];
+  return SOURCE_BY_LABEL.get(normalizeText(label)) || null;
+}
+
+// Items written by older versions of the crawler stored enrichment-inferred
+// deadlines as if they were confirmed. Restore them to the current shape.
+function restorePreviousItem(item) {
+  const source = findSourceForItem(item);
+  const restored = { ...item, sourceId: item.sourceId || (source ? source.id : "") };
+
+  if (!restored.rawTitle) {
+    restored.rawTitle = item.title;
+  }
+
+  if (item.deadlineIso && !item.deadlineType) {
+    restored.deadlineType = "estimated";
+  }
+
+  return restored;
+}
+
+function buildCatalogue({ manual, crawledItems, freshCount, now, stats, mode }) {
+  const curated = (Array.isArray(manual.include) ? manual.include : []).map((entry) =>
+    catalogue.normalizeCuratedEntry(entry, now)
+  );
+  const crawled = crawledItems.map((item) => {
+    const source = findSourceForItem(item);
+    const sourceId = source ? source.id : item.sourceId || "";
+    const enriched = applySourceEnrichments({ ...item, sourceId }, sourceId);
+    return catalogue.finalizeCrawledItem(enriched, {
+      now,
+      source,
+      enrichment: SOURCE_SCHOLARSHIP_ENRICHMENTS[sourceId],
+    });
+  });
+  const merged = catalogue.mergeCatalogue({ curated, crawled, now });
+  const counts = catalogue.summarizeStatuses(merged.items);
+  const crawledCount = merged.items.filter((item) => !item.verified).length;
+
+  return {
+    meta: {
+      generatedAt: now.toISOString(),
+      runMode: mode,
+      cadence: "Every 12 hours",
+      total: merged.items.length,
+      curatedCount: curated.length,
+      crawledCount,
+      freshCount,
+      absorbedCount: merged.absorbed,
+      counts,
+      verifiedSourceCount: VERIFIED_SOURCE_REGISTRY.filter((source) => source.crawlerEnabled).length,
+      notice: buildNotice({ freshCount, mode, stats }),
+      stats,
+    },
+    directories: Array.isArray(manual.directories) ? manual.directories : [],
+    items: merged.items,
+  };
 }
 
 async function discoverSourceCandidates(source, manual) {
@@ -2109,14 +1403,16 @@ function extractScholarship(candidate, html) {
     `${title} ${candidate.url} ${metaDescription} ${relevantText.slice(0, 1600)}`
   );
   const combinedText = [title, metaDescription, evidenceText, analysisText].join(" ");
-  const primaryRegion = detectRegion(`${title} ${metaDescription}`, candidate.url);
-  const region =
-    primaryRegion ||
-    (candidate.source.sourceType === "directory" ? null : detectRegion(evidenceText, candidate.url)) ||
-    regionFromHint(candidate.source.regionHint);
+  const geography = catalogue.resolveGeography({
+    regionHint: candidate.source.regionHint,
+    url: candidate.url,
+    text: `${title} ${metaDescription} ${evidenceText.slice(0, 2000)}`,
+    preferText: candidate.source.sourceType === "directory",
+  });
+  const region = geography.region ? { label: geography.country || geography.region } : null;
   const sourceId = candidate.source && candidate.source.id ? candidate.source.id : "";
   const deadline = extractDeadline(analysisText);
-  const applicationStatus = extractApplicationStatus(analysisText, deadline.iso, sourceId);
+  const applicationStatus = extractApplicationStatus(analysisText, deadline.iso);
   const eligibility = extractEligibility(analysisText, sourceId);
   const benefits = extractBenefits(analysisText, metaDescription, sourceId);
   const sourceSpecificSignals = getSourceSpecificSignalOverrides(sourceId, analysisText);
@@ -2175,15 +1471,22 @@ function extractScholarship(candidate, html) {
 
   const rawResult = {
     id: createId(candidate.url, title),
+    sourceId,
     title,
+    rawTitle: title,
+    siteName,
     institution,
     location,
-    region: region ? region.label : "Unclear",
+    region: geography.region || "Worldwide",
+    country: geography.country,
     url: candidate.url,
     applyUrl,
     degreeLevel,
+    degreeLevelFromTitle: detectDegreeLevelFromText(`${title} ${candidate.url}`),
     deadline: deadline.label || "Not found",
     deadlineIso: deadline.iso || "",
+    deadlineType: deadline.iso ? (deadline.score >= 8 ? "confirmed" : "estimated") : "",
+    statusHint: deadline.iso ? "" : applicationStatus.code === "needs-review" ? "" : applicationStatus.code,
     applicationStatus: applicationStatus.label,
     applicationStatusCode: applicationStatus.code,
     benefits: benefits || "Benefits found, but the exact tuition and stipend package still needs review.",
@@ -2220,136 +1523,70 @@ function extractScholarship(candidate, html) {
 }
 
 function applySourceEnrichments(item, sourceId) {
-  const enrichment = SOURCE_SCHOLARSHIP_ENRICHMENTS[sourceId];
-  const defaultLevel = DEFAULT_DEGREE_LEVEL_BY_SOURCE_ID[sourceId];
-
-  if (!enrichment) {
-    // Even if we have no curated enrichment, still apply a registered
-    // default degree level so the UI can filter by Master's / PhD.
-    if (defaultLevel && !item.degreeLevel) {
-      return { ...item, degreeLevel: defaultLevel };
-    }
-    return item;
-  }
-
+  const enrichment = SOURCE_SCHOLARSHIP_ENRICHMENTS[sourceId] || {};
   const enriched = { ...item };
 
-  // Fill in title only if the crawler produced a generic one
-  if (enrichment.title && isGenericTitle(enriched.title)) {
-    enriched.title = enrichment.title;
-  }
+  // Degree level: what the page title/URL says wins, then the source's curated
+  // level, then the body-text guess, then the registry default.
+  enriched.degreeLevel =
+    item.degreeLevelFromTitle ||
+    enrichment.degreeLevel ||
+    item.degreeLevel ||
+    DEFAULT_DEGREE_LEVEL_BY_SOURCE_ID[sourceId] ||
+    "";
 
-  // Upgrade institution if the crawler returned a hostname or generic label
-  if (
-    enrichment.institution &&
-    (!enriched.institution ||
-      enriched.institution.includes(".") ||
-      enriched.institution === "Unknown institution")
-  ) {
-    enriched.institution = enrichment.institution;
-  }
-
-  // Fill benefits when the crawler returned the generic placeholder
   if (
     enrichment.benefits &&
-    (!enriched.benefits ||
-      /still needs review|Benefits found, but/i.test(enriched.benefits))
+    (!enriched.benefits || /still needs review|Benefits found, but/i.test(enriched.benefits))
   ) {
     enriched.benefits = enrichment.benefits;
     enriched.funding = enrichment.benefits;
   }
 
-  // Fill eligibility when the crawler could not extract it
   if (
     enrichment.eligibility &&
-    (!enriched.eligibility ||
-      /still needs manual confirmation/i.test(enriched.eligibility))
+    (!enriched.eligibility || /still needs manual confirmation/i.test(enriched.eligibility))
   ) {
     enriched.eligibility = enrichment.eligibility;
   }
 
-  // Fill summary when the crawler used the generic fallback
   if (
     enrichment.summary &&
-    (!enriched.summary ||
-      /matched against the free crawler rules/i.test(enriched.summary))
+    (!enriched.summary || /matched against the free crawler rules/i.test(enriched.summary))
   ) {
     enriched.summary = enrichment.summary;
   }
 
-  // Fill criteria when the crawler found none or only generic ones
-  if (
-    enrichment.criteria &&
-    enrichment.criteria.length &&
-    (!enriched.criteria || enriched.criteria.length === 0)
-  ) {
+  if (enrichment.criteria && enrichment.criteria.length && !(enriched.criteria || []).length) {
     enriched.criteria = enrichment.criteria;
   }
 
-  // Fill requirements when the crawler found none
-  if (
-    enrichment.requirements &&
-    enrichment.requirements.length &&
-    (!enriched.requirements || enriched.requirements.length === 0)
-  ) {
+  if (enrichment.requirements && enrichment.requirements.length && !(enriched.requirements || []).length) {
     enriched.requirements = enrichment.requirements;
   }
 
-  // Overwrite degree level when the enrichment specifies one explicitly,
-  // otherwise fall back to a curated default for the known source id.
-  const fallbackDegreeLevel =
-    enrichment.degreeLevel || DEFAULT_DEGREE_LEVEL_BY_SOURCE_ID[sourceId] || enriched.degreeLevel;
-
-  if (fallbackDegreeLevel) {
-    enriched.degreeLevel = fallbackDegreeLevel;
+  // A recurring cycle never becomes a "confirmed" deadline: the dashboard
+  // shows it as an estimate and rolls it forward each year.
+  if (enrichment.cycle && !enriched.cycle) {
+    enriched.cycle = enrichment.cycle;
   }
 
-  // Infer deadline from the application cycle when the crawler missed it
-  if (enrichment.applicationCycle && !enriched.deadlineIso) {
-    const inferred = inferDeadlineFromCycle(enrichment.applicationCycle);
-
-    if (inferred) {
-      enriched.deadline = inferred.label;
-      enriched.deadlineIso = inferred.iso;
-    }
-  }
-
-  // Re-derive application status after enrichment may have provided a deadline
-  if (enriched.deadlineIso && enriched.applicationStatusCode === "needs-review") {
-    const deadline = new Date(`${enriched.deadlineIso}T23:59:59Z`);
-    const now = new Date();
-
-    if (!Number.isNaN(deadline.getTime())) {
-      if (deadline.getTime() < now.getTime()) {
-        enriched.applicationStatus = "Closed";
-        enriched.applicationStatusCode = "closed";
-      } else {
-        enriched.applicationStatus = "Open";
-        enriched.applicationStatusCode = "open";
-      }
-    }
-  }
-
-  // With enriched data, reassess whether review is still needed
-  const hasGoodBenefits =
-    enriched.benefits && !/still needs review/i.test(enriched.benefits);
-  const hasGoodEligibility =
-    enriched.eligibility && !/still needs manual confirmation/i.test(enriched.eligibility);
-
-  if (
-    hasGoodBenefits &&
-    hasGoodEligibility &&
-    enriched.criteria.length > 0 &&
-    enriched.sourceType === "official" &&
-    enriched.applicationStatusCode !== "needs-review"
-  ) {
-    enriched.reviewNeeded = false;
-    enriched.matchTier = "best-fit";
-    enriched.matchNote =
-      "Best fit: this page matched the funding, stipend, location, and Iraq eligibility checks.";
+  if (enrichment.rolling && !enriched.deadlineIso) {
+    enriched.deadlineType = "rolling";
   }
 
   return enriched;
+}
+
+function detectDegreeLevelFromText(value) {
+  const text = String(value || "");
+  const hasPhd = matchesAny(text, PHD_PATTERNS);
+  const hasMasters = /\bmaster'?s?\b|master['’]s|\bmsc\b|\bma\b|\bmba\b|\bllm\b|taught/i.test(text);
+
+  if (hasMasters && hasPhd) return "Master's & PhD";
+  if (hasPhd) return "PhD";
+  if (hasMasters) return "Master's";
+  return "";
 }
 
 function inferDegreeLevelForRetainedItem(item) {
@@ -2443,54 +1680,6 @@ function detectDegreeLevel({ title, metaDescription, evidenceText, url, source }
   return "";
 }
 
-function inferDeadlineFromCycle(cycle) {
-  if (!cycle || !cycle.closesMonth || !cycle.closesDay) {
-    return null;
-  }
-
-  const now = new Date();
-  const currentYear = now.getFullYear();
-
-  // Build candidate deadline for the current academic cycle
-  // If the closes month is before the opens month, the deadline is in the next year
-  // relative to when the cycle opens
-  let deadlineYear = currentYear;
-  const closesMonth = cycle.closesMonth;
-  const opensMonth = cycle.opensMonth || closesMonth;
-
-  // If close month < open month, the cycle crosses a year boundary
-  if (closesMonth < opensMonth) {
-    // If we're past the close date this year, the next cycle closes next year
-    const thisYearDeadline = new Date(currentYear, closesMonth - 1, cycle.closesDay, 23, 59, 59);
-    if (now > thisYearDeadline) {
-      deadlineYear = currentYear + 1;
-    }
-  } else {
-    // Same-year cycle: if we're past this year's close, use next year
-    const thisYearDeadline = new Date(currentYear, closesMonth - 1, cycle.closesDay, 23, 59, 59);
-    if (now > thisYearDeadline) {
-      deadlineYear = currentYear + 1;
-    }
-  }
-
-  const month = String(closesMonth).padStart(2, "0");
-  const day = String(cycle.closesDay).padStart(2, "0");
-  const iso = `${deadlineYear}-${month}-${day}`;
-  const dateObj = new Date(`${iso}T00:00:00Z`);
-
-  if (Number.isNaN(dateObj.getTime())) {
-    return null;
-  }
-
-  const monthNames = [
-    "January", "February", "March", "April", "May", "June",
-    "July", "August", "September", "October", "November", "December",
-  ];
-  const label = `${cycle.closesDay} ${monthNames[closesMonth - 1]} ${deadlineYear}`;
-
-  return { label, iso };
-}
-
 function scoreSignals(signals, sourceType, hasDeadline, applicationStatusCode) {
   let score = 0;
 
@@ -2571,55 +1760,6 @@ function buildMatchNote(matchTier, missingChecks) {
   return "Possible fit: this is a strong official lead, but one strict criterion still needs manual confirmation.";
 }
 
-function detectRegion(text, url) {
-  try {
-    const hostname = new URL(url).hostname.toLowerCase();
-
-    if (hostname.endsWith(".ac.kr") || hostname.includes(".ac.kr") || hostname.endsWith(".go.kr")) {
-      return regionFromHint("South Korea");
-    }
-
-    if (hostname.endsWith(".edu.cn") || hostname.includes(".edu.cn")) {
-      return regionFromHint("China");
-    }
-
-    if (hostname.endsWith(".ac.jp") || hostname.includes(".go.jp")) {
-      return regionFromHint("Japan");
-    }
-
-    if (hostname.endsWith(".edu.tr") || hostname.includes(".gov.tr")) {
-      return regionFromHint("Turkey");
-    }
-
-    if (hostname.endsWith(".edu.au") || hostname.includes(".edu.au")) {
-      return regionFromHint("Australia");
-    }
-
-    if (hostname.endsWith(".ac.uk") || hostname.includes(".ac.uk")) {
-      return regionFromHint("UK");
-    }
-
-    if (hostname.endsWith(".edu")) {
-      return regionFromHint("US");
-    }
-  } catch (error) {
-    // Fall through to text-based detection.
-  }
-
-  const haystack = `${text} ${url}`.toLowerCase();
-  return REGION_CONFIG.find((region) =>
-    region.detectionTerms.some((term) => haystack.includes(term.toLowerCase()))
-  );
-}
-
-function regionFromHint(label) {
-  if (!label) {
-    return null;
-  }
-
-  return REGION_CONFIG.find((region) => region.id === label || region.label === label) || null;
-}
-
 function extractDeadline(text) {
   const candidates = collectDeadlineCandidates(text);
 
@@ -2634,12 +1774,12 @@ function extractDeadline(text) {
       const { label, iso } = normalizeDeadlineLabel(match[1]);
 
       if (iso) {
-        return { label, iso };
+        return { label, iso, score: 8 };
       }
     }
   }
 
-  return { label: "", iso: "" };
+  return { label: "", iso: "", score: 0 };
 }
 
 function collectDeadlineCandidates(text) {
@@ -2663,8 +1803,12 @@ function collectDeadlineCandidates(text) {
       const context = normalized.slice(windowStart, windowEnd);
       let score = 0;
 
-      if (matchesAny(context, STRONG_DEADLINE_CONTEXT_PATTERNS)) {
+      const nearContext = normalized.slice(Math.max(0, index - 70), index + rawLabel.length + 30);
+
+      if (matchesAny(nearContext, STRONG_DEADLINE_CONTEXT_PATTERNS)) {
         score += 8;
+      } else if (matchesAny(context, STRONG_DEADLINE_CONTEXT_PATTERNS)) {
+        score += 2;
       }
 
       if (matchesAny(context, WEAK_DEADLINE_CONTEXT_PATTERNS)) {
@@ -2675,8 +1819,20 @@ function collectDeadlineCandidates(text) {
         score -= 6;
       }
 
-      if (/open|close|deadline|apply|application/i.test(context)) {
+      if (/close|deadline|apply|application/i.test(context)) {
         score += 2;
+      }
+
+      // "Applications open on 20 August 2026" is an opening date, not a
+      // deadline: penalise dates introduced by opening language unless a
+      // closing word sits right next to them.
+      const lead = normalized.slice(Math.max(0, index - 45), index);
+      if (
+        (/\b(?:open(?:s|ed|ing)?|launch(?:es|ed)?|start(?:s|ed|ing)?|begin(?:s|ning)?)\b[^.]{0,30}$/i.test(lead) ||
+          /\bfrom\s*$/i.test(lead)) &&
+        !/\b(?:deadline|clos(?:e|es|ed|ing)|until|by|before|due)\b[^.]{0,40}$/i.test(lead)
+      ) {
+        score -= 10;
       }
 
       collected.push({ label, iso, score });
@@ -2699,8 +1855,7 @@ function collectDeadlineCandidates(text) {
 
 function chooseDeadlineCandidate(candidates) {
   const now = new Date();
-  const shortlisted = candidates.filter((candidate) => candidate.score > 0);
-  const pool = shortlisted.length ? shortlisted : candidates;
+  const pool = candidates.filter((candidate) => candidate.score > 0);
   const futureCandidates = pool.filter((candidate) => !isPastDate(candidate.iso, now));
   const preferredPool = futureCandidates.length ? futureCandidates : pool;
 
@@ -2719,7 +1874,7 @@ function chooseDeadlineCandidate(candidates) {
     return rightTime - leftTime;
   });
 
-  return preferredPool[0] || { label: "", iso: "" };
+  return preferredPool[0] || { label: "", iso: "", score: 0 };
 }
 
 function normalizeDeadlineLabel(value) {
@@ -2803,38 +1958,30 @@ function isPastDate(isoDate, now = new Date()) {
   return !Number.isNaN(deadline.getTime()) && deadline.getTime() < now.getTime();
 }
 
-function extractApplicationStatus(text, deadlineIso, sourceId = "") {
+// Status from page text. "Apply now" buttons and generic "call for
+// applications" headings are ignored: they stay on pages long after a round
+// closes. A dated deadline always wins over wording.
+const STRONG_OPEN_PATTERN =
+  /applications? (?:are|is) (?:now )?open|(?:is|are) now open|currently open|now accepting applications|application portal (?:is )?(?:now )?open/i;
+
+function extractApplicationStatus(text, deadlineIso) {
   const normalized = cleanText(text);
 
-  if (matchesAny(normalized, APPLICATION_CLOSED_PATTERNS)) {
-    return { code: "closed", label: "Closed", isOpen: false };
+  if (deadlineIso) {
+    return isPastDate(deadlineIso)
+      ? { code: "closed", label: "Closed", isOpen: false }
+      : { code: "open", label: "Open", isOpen: true };
   }
 
   if (matchesAny(normalized, APPLICATION_ROLLING_PATTERNS)) {
     return { code: "rolling", label: "Rolling", isOpen: true };
   }
 
-  if (matchesAny(normalized, APPLICATION_OPEN_PATTERNS)) {
-    return { code: "open", label: "Open", isOpen: true };
+  if (matchesAny(normalized, APPLICATION_CLOSED_PATTERNS)) {
+    return { code: "closed", label: "Closed", isOpen: false };
   }
 
-  if (deadlineIso) {
-    const deadline = new Date(`${deadlineIso}T23:59:59Z`);
-    const now = new Date();
-
-    if (!Number.isNaN(deadline.getTime())) {
-      if (deadline.getTime() < now.getTime()) {
-        return { code: "closed", label: "Closed", isOpen: false };
-      }
-
-      return { code: "open", label: "Open", isOpen: true };
-    }
-  }
-
-  if (
-    sourceId === "master-mind" &&
-    /the call for the academic year .* is now open/i.test(normalized)
-  ) {
+  if (STRONG_OPEN_PATTERN.test(normalized)) {
     return { code: "open", label: "Open", isOpen: true };
   }
 
@@ -3693,44 +2840,6 @@ function containsExcludedDiscoveryKeyword(value) {
   return DISCOVERY_EXCLUDE_KEYWORDS.some((keyword) => value.includes(keyword));
 }
 
-function normalizeManualItems(items) {
-  return Array.isArray(items)
-    ? items.map((item) => ({
-        id: item.id || createId(item.url || item.applyUrl || item.title || "", item.title || ""),
-        title: item.title || "Manual scholarship entry",
-        institution: item.institution || "Manual source",
-        location: item.location || item.region || "Location needs review",
-        region: item.region || "Unclear",
-        url: item.url || item.applyUrl || "#",
-        applyUrl: item.applyUrl || item.url || "#",
-        deadline: item.deadline || "Manual entry",
-        deadlineIso: item.deadlineIso || "",
-        applicationStatus: item.applicationStatus || "Check source",
-        applicationStatusCode: item.applicationStatusCode || "needs-review",
-        benefits: item.benefits || item.funding || "Added manually",
-        funding: item.funding || item.benefits || "Added manually",
-        requirements: Array.isArray(item.requirements) ? item.requirements : [],
-        criteria: Array.isArray(item.criteria)
-          ? item.criteria
-          : Array.isArray(item.requirements)
-            ? item.requirements
-            : [],
-        eligibility: item.eligibility || "Added manually",
-        topics: Array.isArray(item.topics) ? item.topics : [],
-        summary: item.summary || "Pinned manually by the project owner.",
-        degreeLevel: item.degreeLevel || "",
-        sourceType: "manual",
-        sourceName: "Manual",
-        matchTier: item.matchTier || "best-fit",
-        matchNote:
-          item.matchNote ||
-          "Best fit: this scholarship was pinned manually because it matches the target profile.",
-        reviewNeeded: Boolean(item.reviewNeeded),
-        score: Number(item.score || 99),
-      }))
-    : [];
-}
-
 function mergeAutomatedItems(previousItems, currentItems, runTimestamp) {
   const previousAutomatedItems = Array.isArray(previousItems)
     ? previousItems.filter((item) => item.sourceType !== "manual")
@@ -3865,51 +2974,20 @@ function isExpiredDeadline(deadlineIso, runTimestamp) {
   return deadline.getTime() < now.getTime();
 }
 
-function buildNotice({ liveItems, trackedCount, failedSources, manualCount }) {
-  if (!liveItems.length && manualCount) {
-    return "Only manual scholarship entries are visible right now. The crawler did not confirm fresh scholarship facts in this run.";
+function buildNotice({ freshCount, mode, stats }) {
+  if (mode === "offline") {
+    return "";
   }
 
-  if (!liveItems.length && trackedCount > 0) {
-    return "No fresh scholarship pages were confirmed in this run, so the dashboard is keeping recently verified entries from earlier crawls.";
+  if (!freshCount) {
+    return "The latest crawl could not confirm fresh pages, so automatically found entries come from earlier runs.";
   }
 
-  if (!liveItems.length) {
-    return "The crawler ran, but it did not find any pages that passed the current fully funded and Iraq-eligibility checks.";
-  }
-
-  if (failedSources > 0) {
-    return "Some free sources failed during discovery, so the dashboard may be missing a few opportunities.";
+  if (stats && stats.failedSources > 0) {
+    return `${stats.failedSources} sources could not be reached in the latest crawl, so a few opportunities may be missing.`;
   }
 
   return "";
-}
-
-function buildPayload({ items, liveCount, trackedCount, notice, stats }) {
-  const automatedItems = items.filter((item) => item.sourceType !== "manual");
-  const openCount = automatedItems.filter((item) => item.applicationStatusCode === "open").length;
-  const closedCount = automatedItems.filter((item) => item.applicationStatusCode === "closed").length;
-  const rollingCount = automatedItems.filter((item) => item.applicationStatusCode === "rolling").length;
-  const reviewCount = automatedItems.filter((item) => item.reviewNeeded).length;
-
-  return {
-    meta: {
-      generatedAt: new Date().toISOString(),
-      provider: "Free verified-source crawler",
-      runMode: "live",
-      liveCount,
-      trackedCount,
-      openCount,
-      closedCount,
-      rollingCount,
-      reviewCount,
-      notice,
-      cadence: "Every 12 hours",
-      verifiedSourceCount: VERIFIED_SOURCE_REGISTRY.length,
-      stats,
-    },
-    items,
-  };
 }
 
 function sortScholarships(left, right) {
@@ -4053,14 +3131,15 @@ function normalizeBaseUrl(url) {
   }
 }
 
-async function fetchMarkup(url, mode) {
+async function fetchMarkup(url, mode, attempt = 1) {
   const controller = new AbortController();
-  const timeoutId = setTimeout(() => controller.abort(), 12000);
+  const timeoutId = setTimeout(() => controller.abort(), CRAWL_SETTINGS.requestTimeoutMs);
 
   try {
     const response = await fetch(url, {
       headers: {
         "User-Agent": USER_AGENT,
+        "Accept-Language": "en-GB,en;q=0.9",
         Accept:
           mode === "xml"
             ? "application/xml,text/xml,text/plain,*/*"
@@ -4071,16 +3150,22 @@ async function fetchMarkup(url, mode) {
     });
 
     if (!response.ok) {
-      throw new Error(`Request returned ${response.status}`);
+      const error = new Error(`Request returned ${response.status}`);
+      error.retryable = response.status === 429 || response.status >= 500;
+      throw error;
     }
 
-    return response.text();
+    return await response.text();
   } catch (error) {
-    if (error && error.name === "AbortError") {
-      throw new Error("Request timed out");
+    const timedOut = error && error.name === "AbortError";
+    const retryable = timedOut || error.retryable || /ECONNRESET|ETIMEDOUT|EAI_AGAIN|socket hang up/i.test(error.message || "");
+
+    if (retryable && attempt < CRAWL_SETTINGS.fetchAttempts) {
+      await sleep(800 * attempt);
+      return fetchMarkup(url, mode, attempt + 1);
     }
 
-    throw error;
+    throw timedOut ? new Error("Request timed out") : error;
   } finally {
     clearTimeout(timeoutId);
   }
@@ -4103,3 +3188,19 @@ async function writeJson(filePath, payload) {
 function sleep(milliseconds) {
   return new Promise((resolve) => setTimeout(resolve, milliseconds));
 }
+
+if (require.main === module) {
+  main().catch((error) => {
+    console.error(error);
+    process.exitCode = 1;
+  });
+}
+
+module.exports = {
+  applySourceEnrichments,
+  collectDeadlineCandidates,
+  detectDegreeLevelFromText,
+  extractApplicationStatus,
+  extractDeadline,
+  extractScholarship,
+};
