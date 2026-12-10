@@ -16,7 +16,9 @@ async function main() {
   await copyFile("index.html");
   await copyFile("styles.css");
   await copyFile("script.js");
+  await copyFile("favicon.svg");
   await copyFile(".nojekyll");
+  await copyFile("shared/scholarship-core.js");
   await copyDirectory("data");
 
   console.log(`Built static site in ${DIST_DIR}`);

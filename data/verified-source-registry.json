@@ -198,11 +198,11 @@
     "broadFieldFriendly": true,
     "baseUrl": "https://www.kaust.edu.sa",
     "seedUrls": [
-      "https://www.kaust.edu.sa/en/study",
-      "https://www.kaust.edu.sa/en"
+      "https://admissions.kaust.edu.sa/how-to-apply/admission-timelines",
+      "https://www.kaust.edu.sa/en/study"
     ],
-    "verificationUrl": "https://www.kaust.edu.sa/en/study",
-    "verifiedAt": "2026-03-14",
+    "verificationUrl": "https://admissions.kaust.edu.sa/how-to-apply/admission-timelines",
+    "verifiedAt": "2026-12-10",
     "notes": "Official KAUST study portal with graduate funding language.",
     "crawlerEnabled": true
   },
@@ -423,7 +423,10 @@
     "verifiedAt": "2026-04-19",
     "notes": "Official Rhodes Scholarships page at Oxford. Fully funded postgraduate (Master's/DPhil) study open to citizens of 20+ Rhodes constituencies plus a new Global scholarship for the rest of the world.",
     "crawlerEnabled": true,
-    "degreeLevels": ["Master's", "PhD"]
+    "degreeLevels": [
+      "Master's",
+      "PhD"
+    ]
   },
   {
     "id": "vanier",
@@ -439,10 +442,12 @@
       "https://www.sshrc-crsh.gc.ca/funding-financement/programs-programmes/fellowship-bourses/vanier-eng.aspx"
     ],
     "verificationUrl": "https://vanier.gc.ca/en/home-accueil.html",
-    "verifiedAt": "2026-04-19",
-    "notes": "Official Government of Canada doctoral scholarship awarding CAD 50,000/year for three years. Open to Canadian and international students pursuing a PhD at a participating Canadian institution.",
+    "verifiedAt": "2026-12-10",
+    "notes": "Discontinued: the tri-agencies replaced Vanier with the Canada Graduate Research Scholarships (CGRS) in 2025. Kept disabled for reference.",
     "crawlerEnabled": false,
-    "degreeLevels": ["PhD"]
+    "degreeLevels": [
+      "PhD"
+    ]
   },
   {
     "id": "csc",
@@ -461,7 +466,10 @@
     "verifiedAt": "2026-04-19",
     "notes": "Official China Scholarship Council portal listing fully funded Chinese Government Scholarships for Master's and PhD study at Chinese universities.",
     "crawlerEnabled": true,
-    "degreeLevels": ["Master's", "PhD"]
+    "degreeLevels": [
+      "Master's",
+      "PhD"
+    ]
   },
   {
     "id": "australia-awards",
@@ -480,7 +488,10 @@
     "verifiedAt": "2026-04-19",
     "notes": "Australia Awards Scholarships are long-term awards from the Australian Government covering Master's and PhD study for applicants from participating partner countries.",
     "crawlerEnabled": true,
-    "degreeLevels": ["Master's", "PhD"]
+    "degreeLevels": [
+      "Master's",
+      "PhD"
+    ]
   },
   {
     "id": "msca",
@@ -499,7 +510,9 @@
     "verifiedAt": "2026-04-19",
     "notes": "Official EU MSCA Doctoral Networks providing fully funded PhD positions across Europe with salary, mobility allowance, and family allowance. Open to researchers of any nationality.",
     "crawlerEnabled": true,
-    "degreeLevels": ["PhD"]
+    "degreeLevels": [
+      "PhD"
+    ]
   },
   {
     "id": "epfl-edoc",
@@ -518,7 +531,9 @@
     "verifiedAt": "2026-04-19",
     "notes": "Swiss Federal Institute of Technology Lausanne PhD admissions. Every admitted PhD student receives a salaried research assistantship covering full living costs.",
     "crawlerEnabled": true,
-    "degreeLevels": ["PhD"]
+    "degreeLevels": [
+      "PhD"
+    ]
   },
   {
     "id": "eth-zurich-phd",
@@ -536,7 +551,9 @@
     "verifiedAt": "2026-04-19",
     "notes": "Swiss Federal Institute of Technology Zurich doctoral studies portal. Doctoral candidates are employed as research / teaching assistants with full salaries.",
     "crawlerEnabled": true,
-    "degreeLevels": ["PhD"]
+    "degreeLevels": [
+      "PhD"
+    ]
   },
   {
     "id": "mpi-imprs",
@@ -555,7 +572,9 @@
     "verifiedAt": "2026-04-19",
     "notes": "Max Planck Society portal for the International Max Planck Research Schools (IMPRS). Fully funded PhD positions across natural sciences, humanities, and social sciences in Germany, open to international applicants.",
     "crawlerEnabled": true,
-    "degreeLevels": ["PhD"]
+    "degreeLevels": [
+      "PhD"
+    ]
   },
   {
     "id": "findaphd",
@@ -574,7 +593,9 @@
     "verifiedAt": "2026-04-19",
     "notes": "FindAPhD search filtered to fully funded opportunities open to non-European / international students. The largest searchable directory of individual PhD opportunities worldwide.",
     "crawlerEnabled": true,
-    "degreeLevels": ["PhD"],
+    "degreeLevels": [
+      "PhD"
+    ],
     "maxCandidateUrlsPerSource": 24
   },
   {
@@ -594,7 +615,9 @@
     "verifiedAt": "2026-04-19",
     "notes": "Official European Commission EURAXESS portal listing thousands of funded PhD and early-stage researcher positions across Europe, open to researchers of any nationality.",
     "crawlerEnabled": true,
-    "degreeLevels": ["PhD"],
+    "degreeLevels": [
+      "PhD"
+    ],
     "maxCandidateUrlsPerSource": 24
   },
   {
@@ -613,7 +636,9 @@
     "verifiedAt": "2026-04-19",
     "notes": "Nature Careers PhD job board listing individual funded PhD openings in the natural sciences and biomedical research, sourced from universities and research institutes worldwide.",
     "crawlerEnabled": true,
-    "degreeLevels": ["PhD"],
+    "degreeLevels": [
+      "PhD"
+    ],
     "maxCandidateUrlsPerSource": 18
   },
   {
@@ -632,7 +657,9 @@
     "verifiedAt": "2026-04-19",
     "notes": "Free PhD scholarship search engine aggregating funded individual opportunities around the world with clear eligibility and deadline snippets.",
     "crawlerEnabled": true,
-    "degreeLevels": ["PhD"],
+    "degreeLevels": [
+      "PhD"
+    ],
     "maxCandidateUrlsPerSource": 18
   },
   {
@@ -645,14 +672,16 @@
     "broadFieldFriendly": true,
     "baseUrl": "https://www.imperial.ac.uk",
     "seedUrls": [
-      "https://www.imperial.ac.uk/fees-and-funding/scholarships/",
-      "https://www.imperial.ac.uk/fees-and-funding/"
+      "https://www.imperial.ac.uk/study/fees-and-funding/postgraduate-doctoral/grants-scholarships/presidents-phd/",
+      "https://www.imperial.ac.uk/study/fees-and-funding/postgraduate-doctoral/"
     ],
-    "verificationUrl": "https://www.imperial.ac.uk/study/fees-and-funding/postgraduate-doctoral/scholarships/",
-    "verifiedAt": "2026-04-20",
+    "verificationUrl": "https://www.imperial.ac.uk/study/fees-and-funding/postgraduate-doctoral/grants-scholarships/presidents-phd/",
+    "verifiedAt": "2026-12-10",
     "notes": "Imperial College London's President's PhD Scholarships and other departmental studentships. Competitive, fully funded for home and international students.",
     "crawlerEnabled": true,
-    "degreeLevels": ["PhD"],
+    "degreeLevels": [
+      "PhD"
+    ],
     "maxCandidateUrlsPerSource": 12
   },
   {
@@ -665,14 +694,17 @@
     "broadFieldFriendly": true,
     "baseUrl": "https://www.ucl.ac.uk",
     "seedUrls": [
-      "https://www.ucl.ac.uk/scholarships/",
-      "https://www.ucl.ac.uk/scholarships/funding-doctoral-research-ucl"
+      "https://www.ucl.ac.uk/scholarships/research-excellence-scholarship",
+      "https://www.ucl.ac.uk/scholarships/"
     ],
-    "verificationUrl": "https://www.ucl.ac.uk/scholarships/funding-students-doctoral-research",
-    "verifiedAt": "2026-04-20",
-    "notes": "UCL fully funded doctoral research scholarships including Overseas Research Scholarship and departmental studentships.",
+    "verificationUrl": "https://www.ucl.ac.uk/scholarships/research-excellence-scholarship",
+    "verifiedAt": "2026-12-10",
+    "notes": "UCL Research Excellence Scholarships (replacing the Overseas Research Scholarship) and departmental studentships.",
     "crawlerEnabled": true,
-    "degreeLevels": ["Master's", "PhD"],
+    "degreeLevels": [
+      "Master's",
+      "PhD"
+    ],
     "maxCandidateUrlsPerSource": 12
   },
   {
@@ -692,7 +724,9 @@
     "verifiedAt": "2026-04-20",
     "notes": "Manchester's President's Doctoral Scholar Award, President's Award for Outstanding Overseas Candidates, and Research Council Studentships.",
     "crawlerEnabled": true,
-    "degreeLevels": ["PhD"],
+    "degreeLevels": [
+      "PhD"
+    ],
     "maxCandidateUrlsPerSource": 12
   },
   {
@@ -705,14 +739,16 @@
     "broadFieldFriendly": true,
     "baseUrl": "https://www.ed.ac.uk",
     "seedUrls": [
-      "https://www.ed.ac.uk/student-funding/postgraduate",
-      "https://www.ed.ac.uk/student-funding"
+      "https://registryservices.ed.ac.uk/student-funding/postgraduate/international/other-funding/doctoral-college",
+      "https://www.ed.ac.uk/student-funding/postgraduate"
     ],
-    "verificationUrl": "https://www.ed.ac.uk/student-funding/postgraduate/phd",
-    "verifiedAt": "2026-04-20",
-    "notes": "Edinburgh Global Research Scholarships, Principal's Career Development PhD Scholarships, and ESRC / EPSRC studentships.",
+    "verificationUrl": "https://registryservices.ed.ac.uk/student-funding/postgraduate/international/other-funding/doctoral-college",
+    "verifiedAt": "2026-12-10",
+    "notes": "Edinburgh Doctoral College Scholarships (replacing the Global Research Scholarships) and other PhD funding.",
     "crawlerEnabled": true,
-    "degreeLevels": ["PhD"],
+    "degreeLevels": [
+      "PhD"
+    ],
     "maxCandidateUrlsPerSource": 12
   },
   {
@@ -732,7 +768,9 @@
     "verifiedAt": "2026-04-20",
     "notes": "Bristol's Vice-Chancellor's PhD Scholarship and departmental research studentships for international students.",
     "crawlerEnabled": true,
-    "degreeLevels": ["PhD"],
+    "degreeLevels": [
+      "PhD"
+    ],
     "maxCandidateUrlsPerSource": 12
   },
   {
@@ -752,7 +790,9 @@
     "verifiedAt": "2026-04-20",
     "notes": "Warwick Chancellor's International Scholarships and Warwick Postgraduate Research Scholarships for fully funded PhD study.",
     "crawlerEnabled": true,
-    "degreeLevels": ["PhD"],
+    "degreeLevels": [
+      "PhD"
+    ],
     "maxCandidateUrlsPerSource": 10
   },
   {
@@ -772,7 +812,9 @@
     "verifiedAt": "2026-04-20",
     "notes": "Durham Doctoral Studentships, Durham ESRC Doctoral Training Partnership, and departmental fully-funded positions for international students.",
     "crawlerEnabled": true,
-    "degreeLevels": ["PhD"],
+    "degreeLevels": [
+      "PhD"
+    ],
     "maxCandidateUrlsPerSource": 10
   },
   {
@@ -792,7 +834,10 @@
     "verifiedAt": "2026-04-20",
     "notes": "King's-China Scholarship Council PhD Fellowship, King's GTA positions, and departmental doctoral awards.",
     "crawlerEnabled": true,
-    "degreeLevels": ["Master's", "PhD"],
+    "degreeLevels": [
+      "Master's",
+      "PhD"
+    ],
     "maxCandidateUrlsPerSource": 10
   },
   {
@@ -812,7 +857,10 @@
     "verifiedAt": "2026-04-20",
     "notes": "MIT graduate students in research programs are fully supported through research assistantships, teaching assistantships, or fellowships. No tuition; stipend provided.",
     "crawlerEnabled": true,
-    "degreeLevels": ["Master's", "PhD"],
+    "degreeLevels": [
+      "Master's",
+      "PhD"
+    ],
     "maxCandidateUrlsPerSource": 10
   },
   {
@@ -832,7 +880,9 @@
     "verifiedAt": "2026-04-20",
     "notes": "All doctoral students admitted to Yale GSAS programs receive a five-year funding package covering tuition, fees, and a living stipend.",
     "crawlerEnabled": true,
-    "degreeLevels": ["PhD"],
+    "degreeLevels": [
+      "PhD"
+    ],
     "maxCandidateUrlsPerSource": 10
   },
   {
@@ -852,7 +902,9 @@
     "verifiedAt": "2026-04-20",
     "notes": "Princeton PhD students receive full fellowship support including tuition, stipend, and health insurance for the full duration of study.",
     "crawlerEnabled": true,
-    "degreeLevels": ["PhD"],
+    "degreeLevels": [
+      "PhD"
+    ],
     "maxCandidateUrlsPerSource": 10
   },
   {
@@ -872,7 +924,9 @@
     "verifiedAt": "2026-04-20",
     "notes": "Columbia GSAS doctoral fellowships covering full tuition and stipend for admitted PhD students across all disciplines.",
     "crawlerEnabled": true,
-    "degreeLevels": ["PhD"],
+    "degreeLevels": [
+      "PhD"
+    ],
     "maxCandidateUrlsPerSource": 10
   },
   {
@@ -892,7 +946,9 @@
     "verifiedAt": "2026-04-20",
     "notes": "Cornell PhD students typically receive full fellowships including tuition waiver, stipend, and health insurance from their graduate field.",
     "crawlerEnabled": true,
-    "degreeLevels": ["PhD"],
+    "degreeLevels": [
+      "PhD"
+    ],
     "maxCandidateUrlsPerSource": 10
   },
   {
@@ -912,7 +968,9 @@
     "verifiedAt": "2026-04-20",
     "notes": "CMU PhD programs typically offer full funding through research or teaching assistantships; named graduate fellowships available.",
     "crawlerEnabled": true,
-    "degreeLevels": ["PhD"],
+    "degreeLevels": [
+      "PhD"
+    ],
     "maxCandidateUrlsPerSource": 10
   },
   {
@@ -932,7 +990,10 @@
     "verifiedAt": "2026-04-20",
     "notes": "University of Toronto graduate fellowships and doctoral completion awards for domestic and international PhD students.",
     "crawlerEnabled": true,
-    "degreeLevels": ["Master's", "PhD"],
+    "degreeLevels": [
+      "Master's",
+      "PhD"
+    ],
     "maxCandidateUrlsPerSource": 12
   },
   {
@@ -952,7 +1013,9 @@
     "verifiedAt": "2026-04-20",
     "notes": "UBC Four Year Doctoral Fellowship and International Tuition Award providing full funding to top doctoral students from any country.",
     "crawlerEnabled": true,
-    "degreeLevels": ["PhD"],
+    "degreeLevels": [
+      "PhD"
+    ],
     "maxCandidateUrlsPerSource": 12
   },
   {
@@ -972,7 +1035,10 @@
     "verifiedAt": "2026-04-20",
     "notes": "Leiden Excellence Scholarship (LExS), Leiden PhD positions advertised as salaried research jobs open to international applicants.",
     "crawlerEnabled": true,
-    "degreeLevels": ["Master's", "PhD"],
+    "degreeLevels": [
+      "Master's",
+      "PhD"
+    ],
     "maxCandidateUrlsPerSource": 12
   },
   {
@@ -992,7 +1058,9 @@
     "verifiedAt": "2026-04-20",
     "notes": "KU Leuven doctoral scholarships and junior researcher positions open to international applicants across all faculties.",
     "crawlerEnabled": true,
-    "degreeLevels": ["PhD"],
+    "degreeLevels": [
+      "PhD"
+    ],
     "maxCandidateUrlsPerSource": 12
   },
   {
@@ -1011,7 +1079,9 @@
     "verifiedAt": "2026-04-20",
     "notes": "TU Delft fully employed salaried PhD positions open to international graduates. PhD candidates are employees with a salary and benefits.",
     "crawlerEnabled": true,
-    "degreeLevels": ["PhD"],
+    "degreeLevels": [
+      "PhD"
+    ],
     "maxCandidateUrlsPerSource": 12
   },
   {
@@ -1031,7 +1101,9 @@
     "verifiedAt": "2026-04-20",
     "notes": "University of Copenhagen PhD candidates are employed as PhD Research Fellows with a full salary under the Danish collective agreement.",
     "crawlerEnabled": true,
-    "degreeLevels": ["PhD"],
+    "degreeLevels": [
+      "PhD"
+    ],
     "maxCandidateUrlsPerSource": 12
   },
   {
@@ -1051,7 +1123,9 @@
     "verifiedAt": "2026-04-20",
     "notes": "University of Oslo PhD positions are salaried employment contracts (NOK ~500,000/year) open to international applicants.",
     "crawlerEnabled": true,
-    "degreeLevels": ["PhD"],
+    "degreeLevels": [
+      "PhD"
+    ],
     "maxCandidateUrlsPerSource": 10
   },
   {
@@ -1071,7 +1145,9 @@
     "verifiedAt": "2026-04-20",
     "notes": "TUM doctoral candidates are employed via research contracts. TUM Graduate School supports structured international PhD programmes.",
     "crawlerEnabled": true,
-    "degreeLevels": ["PhD"],
+    "degreeLevels": [
+      "PhD"
+    ],
     "maxCandidateUrlsPerSource": 12
   },
   {
@@ -1091,7 +1167,9 @@
     "verifiedAt": "2026-04-20",
     "notes": "Heidelberg Graduate Academy scholarships and HGSFP doctoral fellowships for international researchers.",
     "crawlerEnabled": true,
-    "degreeLevels": ["PhD"],
+    "degreeLevels": [
+      "PhD"
+    ],
     "maxCandidateUrlsPerSource": 10
   },
   {
@@ -1111,7 +1189,10 @@
     "verifiedAt": "2026-04-20",
     "notes": "ANU University Research Scholarships (ANURS), HDR Fee Remission Merit Scholarships, and ANU Chancellor's International Scholarships.",
     "crawlerEnabled": true,
-    "degreeLevels": ["Master's", "PhD"],
+    "degreeLevels": [
+      "Master's",
+      "PhD"
+    ],
     "maxCandidateUrlsPerSource": 12
   },
   {
@@ -1131,7 +1212,9 @@
     "verifiedAt": "2026-04-20",
     "notes": "Monash Graduate Scholarship (MGS) and Monash International Tuition Scholarship (MITS), covering tuition and living stipend.",
     "crawlerEnabled": true,
-    "degreeLevels": ["PhD"],
+    "degreeLevels": [
+      "PhD"
+    ],
     "maxCandidateUrlsPerSource": 12
   },
   {
@@ -1151,7 +1234,10 @@
     "verifiedAt": "2026-04-20",
     "notes": "NUS Research Scholarship covers full tuition and a monthly stipend for full-time PhD students from any country.",
     "crawlerEnabled": true,
-    "degreeLevels": ["Master's", "PhD"],
+    "degreeLevels": [
+      "Master's",
+      "PhD"
+    ],
     "maxCandidateUrlsPerSource": 10
   },
   {
@@ -1171,7 +1257,9 @@
     "verifiedAt": "2026-04-20",
     "notes": "NTU Research Scholarships and the Nanyang President's Graduate Scholarship (NPGS) covering full tuition and a monthly stipend for international PhD students.",
     "crawlerEnabled": true,
-    "degreeLevels": ["PhD"],
+    "degreeLevels": [
+      "PhD"
+    ],
     "maxCandidateUrlsPerSource": 10
   },
   {
@@ -1191,7 +1279,10 @@
     "verifiedAt": "2026-04-20",
     "notes": "KAIST provides full tuition waivers and monthly stipends to all graduate students including international applicants.",
     "crawlerEnabled": true,
-    "degreeLevels": ["Master's", "PhD"],
+    "degreeLevels": [
+      "Master's",
+      "PhD"
+    ],
     "maxCandidateUrlsPerSource": 10
   },
   {
@@ -1211,7 +1302,9 @@
     "verifiedAt": "2026-04-20",
     "notes": "The UK's largest academic job board. The studentships section lists individual funded PhD opportunities from across UK and international universities.",
     "crawlerEnabled": true,
-    "degreeLevels": ["PhD"],
+    "degreeLevels": [
+      "PhD"
+    ],
     "maxCandidateUrlsPerSource": 28
   },
   {
@@ -1231,7 +1324,9 @@
     "verifiedAt": "2026-04-20",
     "notes": "PhDportal.eu aggregates funded PhD positions from European universities, filterable by scholarship and international eligibility.",
     "crawlerEnabled": true,
-    "degreeLevels": ["PhD"],
+    "degreeLevels": [
+      "PhD"
+    ],
     "maxCandidateUrlsPerSource": 20
   },
   {
@@ -1251,7 +1346,9 @@
     "verifiedAt": "2026-04-20",
     "notes": "Academic Positions lists individual funded PhD and postdoc vacancies from European and international universities.",
     "crawlerEnabled": true,
-    "degreeLevels": ["PhD"],
+    "degreeLevels": [
+      "PhD"
+    ],
     "maxCandidateUrlsPerSource": 20
   },
   {
@@ -1270,7 +1367,9 @@
     "verifiedAt": "2026-04-20",
     "notes": "Free European PhD scholarship aggregator listing individual fully funded positions from MSCA, universities, and research institutes.",
     "crawlerEnabled": false,
-    "degreeLevels": ["PhD"],
+    "degreeLevels": [
+      "PhD"
+    ],
     "maxCandidateUrlsPerSource": 18
   },
   {
@@ -1289,7 +1388,9 @@
     "verifiedAt": "2026-04-20",
     "notes": "FindAPostDoc also lists individual PhD studentships from UK and international universities alongside postdoctoral positions.",
     "crawlerEnabled": false,
-    "degreeLevels": ["PhD"],
+    "degreeLevels": [
+      "PhD"
+    ],
     "maxCandidateUrlsPerSource": 16
   },
   {
@@ -1309,7 +1410,9 @@
     "verifiedAt": "2026-04-20",
     "notes": "UK Research and Innovation (UKRI) publishes fully funded PhD studentships from EPSRC, ESRC, Wellcome Trust, and other research councils. Many are open to international applicants.",
     "crawlerEnabled": true,
-    "degreeLevels": ["PhD"],
+    "degreeLevels": [
+      "PhD"
+    ],
     "maxCandidateUrlsPerSource": 18
   },
   {
@@ -1329,7 +1432,9 @@
     "verifiedAt": "2026-04-20",
     "notes": "Scholarships.eu lists PhD scholarships open to international students across Europe and beyond.",
     "crawlerEnabled": true,
-    "degreeLevels": ["PhD"],
+    "degreeLevels": [
+      "PhD"
+    ],
     "maxCandidateUrlsPerSource": 18
   },
   {
@@ -1497,12 +1602,17 @@
     "regionHint": "EU",
     "broadFieldFriendly": true,
     "baseUrl": "https://www.campusfrance.org",
-    "seedUrls": ["https://www.campusfrance.org/en/eiffel-scholarship-program-of-excellence"],
+    "seedUrls": [
+      "https://www.campusfrance.org/en/eiffel-scholarship-program-of-excellence"
+    ],
     "verificationUrl": "https://www.campusfrance.org/en/eiffel-scholarship-program-of-excellence",
     "verifiedAt": "2026-04-22",
     "notes": "French government Eiffel Excellence Scholarship for international Master's and PhD students at French grandes écoles and universities. Covers tuition, living allowance, and travel.",
     "crawlerEnabled": true,
-    "degreeLevels": ["Master's", "PhD"],
+    "degreeLevels": [
+      "Master's",
+      "PhD"
+    ],
     "maxCandidateUrlsPerSource": 8
   },
   {
@@ -1514,12 +1624,18 @@
     "regionHint": "Japan",
     "broadFieldFriendly": true,
     "baseUrl": "https://www.studyinjapan.go.jp",
-    "seedUrls": ["https://www.studyinjapan.go.jp/en/smap-stopj-applications-scholarship.html", "https://www.mext.go.jp/en/policy/education/highered/title02/detail02/1374098.htm"],
+    "seedUrls": [
+      "https://www.studyinjapan.go.jp/en/smap-stopj-applications-scholarship.html",
+      "https://www.mext.go.jp/en/policy/education/highered/title02/detail02/1374098.htm"
+    ],
     "verificationUrl": "https://www.studyinjapan.go.jp/en/smap-stopj-applications-scholarship.html",
     "verifiedAt": "2026-04-22",
     "notes": "Japanese Ministry of Education (MEXT) Scholarship covering full tuition, living allowance, and airfare for international research students and degree candidates. Available for Master's and PhD.",
     "crawlerEnabled": true,
-    "degreeLevels": ["Master's", "PhD"],
+    "degreeLevels": [
+      "Master's",
+      "PhD"
+    ],
     "maxCandidateUrlsPerSource": 10
   },
   {
@@ -1531,12 +1647,16 @@
     "regionHint": "EU",
     "broadFieldFriendly": true,
     "baseUrl": "https://www.nuffic.nl",
-    "seedUrls": ["https://www.nuffic.nl/en/subjects/orange-tulip-scholarship"],
+    "seedUrls": [
+      "https://www.nuffic.nl/en/subjects/orange-tulip-scholarship"
+    ],
     "verificationUrl": "https://www.nuffic.nl/en/subjects/orange-tulip-scholarship",
     "verifiedAt": "2026-04-22",
     "notes": "Dutch government scholarship programme for international students from selected countries to study Master's programmes in the Netherlands.",
     "crawlerEnabled": true,
-    "degreeLevels": ["Master's"],
+    "degreeLevels": [
+      "Master's"
+    ],
     "maxCandidateUrlsPerSource": 8
   },
   {
@@ -1548,12 +1668,17 @@
     "regionHint": "EU",
     "broadFieldFriendly": true,
     "baseUrl": "https://www.vliruos.be",
-    "seedUrls": ["https://www.vliruos.be/en/scholarships/our-scholarships", "https://www.vliruos.be/en/scholarships"],
+    "seedUrls": [
+      "https://www.vliruos.be/en/scholarships/our-scholarships",
+      "https://www.vliruos.be/en/scholarships"
+    ],
     "verificationUrl": "https://www.vliruos.be/en/scholarships/our-scholarships",
     "verifiedAt": "2026-04-22",
     "notes": "Belgian VLIR-UOS fully funded scholarships for students from developing countries to study Master's or joint programmes at Belgian universities. Covers tuition, living, and travel.",
     "crawlerEnabled": true,
-    "degreeLevels": ["Master's"],
+    "degreeLevels": [
+      "Master's"
+    ],
     "maxCandidateUrlsPerSource": 10
   },
   {
@@ -1565,12 +1690,18 @@
     "regionHint": "EU",
     "broadFieldFriendly": true,
     "baseUrl": "https://oead.at",
-    "seedUrls": ["https://oead.at/en/to-austria/grants-scholarships/", "https://oead.at/en/to-austria/grants-scholarships/ernst-mach-grant-worldwide/"],
+    "seedUrls": [
+      "https://oead.at/en/to-austria/grants-scholarships/",
+      "https://oead.at/en/to-austria/grants-scholarships/ernst-mach-grant-worldwide/"
+    ],
     "verificationUrl": "https://oead.at/en/to-austria/grants-scholarships/",
     "verifiedAt": "2026-04-22",
     "notes": "Austrian government OeAD agency offering Ernst Mach Grants and other fully funded scholarships for international Master's and PhD students at Austrian universities.",
     "crawlerEnabled": true,
-    "degreeLevels": ["Master's", "PhD"],
+    "degreeLevels": [
+      "Master's",
+      "PhD"
+    ],
     "maxCandidateUrlsPerSource": 10
   },
   {
@@ -1582,12 +1713,18 @@
     "regionHint": "EU",
     "broadFieldFriendly": true,
     "baseUrl": "https://nawa.gov.pl",
-    "seedUrls": ["https://nawa.gov.pl/en/students/incoming-to-poland/scholarships-and-fellowships", "https://nawa.gov.pl/en/students/incoming-to-poland"],
+    "seedUrls": [
+      "https://nawa.gov.pl/en/students/incoming-to-poland/scholarships-and-fellowships",
+      "https://nawa.gov.pl/en/students/incoming-to-poland"
+    ],
     "verificationUrl": "https://nawa.gov.pl/en/students/incoming-to-poland/scholarships-and-fellowships",
     "verifiedAt": "2026-04-22",
     "notes": "Polish National Agency for Academic Exchange offering fully funded scholarships for international students pursuing Master's or PhD degrees at Polish universities.",
     "crawlerEnabled": true,
-    "degreeLevels": ["Master's", "PhD"],
+    "degreeLevels": [
+      "Master's",
+      "PhD"
+    ],
     "maxCandidateUrlsPerSource": 8
   },
   {
@@ -1599,12 +1736,18 @@
     "regionHint": "Asia",
     "broadFieldFriendly": true,
     "baseUrl": "https://www.studyintaiwan.org",
-    "seedUrls": ["https://www.studyintaiwan.org/scholarship", "https://www.studyintaiwan.org/scholarship_detail/35"],
+    "seedUrls": [
+      "https://www.studyintaiwan.org/scholarship",
+      "https://www.studyintaiwan.org/scholarship_detail/35"
+    ],
     "verificationUrl": "https://www.studyintaiwan.org/scholarship",
     "verifiedAt": "2026-04-22",
     "notes": "Taiwanese government scholarship covering tuition, monthly stipend, and language training for international students pursuing Master's or PhD degrees at Taiwanese universities.",
     "crawlerEnabled": true,
-    "degreeLevels": ["Master's", "PhD"],
+    "degreeLevels": [
+      "Master's",
+      "PhD"
+    ],
     "maxCandidateUrlsPerSource": 8
   },
   {
@@ -1616,12 +1759,18 @@
     "regionHint": "EU",
     "broadFieldFriendly": true,
     "baseUrl": "https://www.esteri.it",
-    "seedUrls": ["https://www.esteri.it/en/opportunita/borse-di-studio/per-stranieri/", "https://studyinitaly.esteri.it/en/"],
+    "seedUrls": [
+      "https://www.esteri.it/en/opportunita/borse-di-studio/per-stranieri/",
+      "https://studyinitaly.esteri.it/en/"
+    ],
     "verificationUrl": "https://www.esteri.it/en/opportunita/borse-di-studio/per-stranieri/",
     "verifiedAt": "2026-04-22",
     "notes": "Italian Ministry of Foreign Affairs grants for international students to pursue postgraduate studies and research at Italian universities. Covers tuition, accommodation, and monthly allowance.",
     "crawlerEnabled": true,
-    "degreeLevels": ["Master's", "PhD"],
+    "degreeLevels": [
+      "Master's",
+      "PhD"
+    ],
     "maxCandidateUrlsPerSource": 8
   },
   {
@@ -1633,12 +1782,18 @@
     "regionHint": "Australia",
     "broadFieldFriendly": true,
     "baseUrl": "https://www.mfat.govt.nz",
-    "seedUrls": ["https://www.mfat.govt.nz/en/aid-and-development/new-zealand-scholarships/", "https://www.mfat.govt.nz/en/aid-and-development/new-zealand-scholarships/new-zealand-commonwealth-scholarships/"],
+    "seedUrls": [
+      "https://www.mfat.govt.nz/en/aid-and-development/new-zealand-scholarships/",
+      "https://www.mfat.govt.nz/en/aid-and-development/new-zealand-scholarships/new-zealand-commonwealth-scholarships/"
+    ],
     "verificationUrl": "https://www.mfat.govt.nz/en/aid-and-development/new-zealand-scholarships/",
     "verifiedAt": "2026-04-22",
     "notes": "New Zealand government scholarships for international students from eligible countries to pursue Master's and PhD programmes at New Zealand universities.",
     "crawlerEnabled": true,
-    "degreeLevels": ["Master's", "PhD"],
+    "degreeLevels": [
+      "Master's",
+      "PhD"
+    ],
     "maxCandidateUrlsPerSource": 8
   },
   {
@@ -1650,12 +1805,18 @@
     "regionHint": "EU",
     "broadFieldFriendly": true,
     "baseUrl": "https://www.auf.org",
-    "seedUrls": ["https://www.auf.org/nouvelles_auf/appels-a-candidatures/", "https://www.auf.org/appels/"],
+    "seedUrls": [
+      "https://www.auf.org/nouvelles_auf/appels-a-candidatures/",
+      "https://www.auf.org/appels/"
+    ],
     "verificationUrl": "https://www.auf.org/nouvelles_auf/appels-a-candidatures/",
     "verifiedAt": "2026-04-22",
     "notes": "Agence Universitaire de la Francophonie offers doctoral fellowships and research scholarships for students from French-speaking countries. Open to citizens of AUF member institutions worldwide.",
     "crawlerEnabled": true,
-    "degreeLevels": ["Master's", "PhD"],
+    "degreeLevels": [
+      "Master's",
+      "PhD"
+    ],
     "maxCandidateUrlsPerSource": 10
   },
   {
@@ -1667,12 +1828,18 @@
     "regionHint": "UK",
     "broadFieldFriendly": true,
     "baseUrl": "https://www.ox.ac.uk",
-    "seedUrls": ["https://www.ox.ac.uk/admissions/graduate/fees-and-funding/graduate-scholarships", "https://www.ox.ac.uk/admissions/graduate/fees-and-funding"],
+    "seedUrls": [
+      "https://www.ox.ac.uk/admissions/graduate/fees-and-funding/graduate-scholarships",
+      "https://www.ox.ac.uk/admissions/graduate/fees-and-funding"
+    ],
     "verificationUrl": "https://www.ox.ac.uk/admissions/graduate/fees-and-funding/graduate-scholarships",
     "verifiedAt": "2026-04-22",
     "notes": "University of Oxford fully funded graduate scholarships including Clarendon, Rhodes, Weidenfeld-Hoffmann, Hill, and departmental awards covering fees and living costs for DPhil and Master's.",
     "crawlerEnabled": true,
-    "degreeLevels": ["Master's", "PhD"],
+    "degreeLevels": [
+      "Master's",
+      "PhD"
+    ],
     "maxCandidateUrlsPerSource": 18
   },
   {
@@ -1684,12 +1851,18 @@
     "regionHint": "UK",
     "broadFieldFriendly": true,
     "baseUrl": "https://www.cambridgetrust.org",
-    "seedUrls": ["https://www.cambridgetrust.org/scholarships/", "https://www.cambridgetrust.org/"],
+    "seedUrls": [
+      "https://www.cambridgetrust.org/scholarships/",
+      "https://www.cambridgetrust.org/"
+    ],
     "verificationUrl": "https://www.cambridgetrust.org/scholarships/",
     "verifiedAt": "2026-04-22",
     "notes": "Cambridge Trust funds over 300 international scholars each year for Master's and PhD study at Cambridge. Covers full fees and maintenance for eligible nationalities.",
     "crawlerEnabled": true,
-    "degreeLevels": ["Master's", "PhD"],
+    "degreeLevels": [
+      "Master's",
+      "PhD"
+    ],
     "maxCandidateUrlsPerSource": 14
   },
   {
@@ -1701,12 +1874,18 @@
     "regionHint": "UK",
     "broadFieldFriendly": true,
     "baseUrl": "https://www.lse.ac.uk",
-    "seedUrls": ["https://www.lse.ac.uk/study-at-lse/Graduate/fees-and-funding/postgraduate-scholarships-and-funding", "https://www.lse.ac.uk/study-at-lse/Graduate/fees-and-funding"],
+    "seedUrls": [
+      "https://www.lse.ac.uk/study-at-lse/Graduate/fees-and-funding/postgraduate-scholarships-and-funding",
+      "https://www.lse.ac.uk/study-at-lse/Graduate/fees-and-funding"
+    ],
     "verificationUrl": "https://www.lse.ac.uk/study-at-lse/Graduate/fees-and-funding/postgraduate-scholarships-and-funding",
     "verifiedAt": "2026-04-22",
     "notes": "LSE PhD Studentships and MSc bursaries including LSE PhD Studentships (full fees + stipend), the LSE-PKU scholarship, and various departmental awards open to international students.",
     "crawlerEnabled": true,
-    "degreeLevels": ["Master's", "PhD"],
+    "degreeLevels": [
+      "Master's",
+      "PhD"
+    ],
     "maxCandidateUrlsPerSource": 12
   },
   {
@@ -1718,12 +1897,18 @@
     "regionHint": "UK",
     "broadFieldFriendly": true,
     "baseUrl": "https://www.gla.ac.uk",
-    "seedUrls": ["https://www.gla.ac.uk/postgraduate/scholarships/", "https://www.gla.ac.uk/postgraduate/research/scholarships/"],
+    "seedUrls": [
+      "https://www.gla.ac.uk/postgraduate/scholarships/",
+      "https://www.gla.ac.uk/postgraduate/research/scholarships/"
+    ],
     "verificationUrl": "https://www.gla.ac.uk/postgraduate/scholarships/",
     "verifiedAt": "2026-04-22",
     "notes": "University of Glasgow College of Science and Engineering PhD scholarships, Lord Kelvin/Adam Smith PhD Scholarships, and Principal's Scholarships open to international students.",
     "crawlerEnabled": true,
-    "degreeLevels": ["Master's", "PhD"],
+    "degreeLevels": [
+      "Master's",
+      "PhD"
+    ],
     "maxCandidateUrlsPerSource": 12
   },
   {
@@ -1735,12 +1920,18 @@
     "regionHint": "UK",
     "broadFieldFriendly": true,
     "baseUrl": "https://scholarships.leeds.ac.uk",
-    "seedUrls": ["https://scholarships.leeds.ac.uk/", "https://www.leeds.ac.uk/info/130550/scholarships"],
+    "seedUrls": [
+      "https://scholarships.leeds.ac.uk/",
+      "https://www.leeds.ac.uk/info/130550/scholarships"
+    ],
     "verificationUrl": "https://scholarships.leeds.ac.uk/",
     "verifiedAt": "2026-04-22",
     "notes": "University of Leeds scholarships portal listing fully funded PhD opportunities including the Leeds Doctoral Scholarship and international research studentships.",
     "crawlerEnabled": true,
-    "degreeLevels": ["Master's", "PhD"],
+    "degreeLevels": [
+      "Master's",
+      "PhD"
+    ],
     "maxCandidateUrlsPerSource": 14
   },
   {
@@ -1752,12 +1943,18 @@
     "regionHint": "UK",
     "broadFieldFriendly": true,
     "baseUrl": "https://www.sheffield.ac.uk",
-    "seedUrls": ["https://www.sheffield.ac.uk/postgraduate/research/scholarships", "https://www.sheffield.ac.uk/fees-and-funding/postgraduate-taught/scholarships"],
+    "seedUrls": [
+      "https://www.sheffield.ac.uk/postgraduate/research/scholarships",
+      "https://www.sheffield.ac.uk/fees-and-funding/postgraduate-taught/scholarships"
+    ],
     "verificationUrl": "https://www.sheffield.ac.uk/postgraduate/research/scholarships",
     "verifiedAt": "2026-04-22",
     "notes": "University of Sheffield fully funded PhD studentships and Faculty of Engineering scholarships including Vice-Chancellor's Scholarship for Researchers and departmental doctoral awards.",
     "crawlerEnabled": true,
-    "degreeLevels": ["Master's", "PhD"],
+    "degreeLevels": [
+      "Master's",
+      "PhD"
+    ],
     "maxCandidateUrlsPerSource": 12
   },
   {
@@ -1769,12 +1966,18 @@
     "regionHint": "UK",
     "broadFieldFriendly": true,
     "baseUrl": "https://www.southampton.ac.uk",
-    "seedUrls": ["https://www.southampton.ac.uk/student-finance/scholarships", "https://www.southampton.ac.uk/study/postgraduate/research/scholarships/"],
+    "seedUrls": [
+      "https://www.southampton.ac.uk/student-finance/scholarships",
+      "https://www.southampton.ac.uk/study/postgraduate/research/scholarships/"
+    ],
     "verificationUrl": "https://www.southampton.ac.uk/student-finance/scholarships",
     "verifiedAt": "2026-04-22",
     "notes": "University of Southampton Vice-Chancellor's PhD Scholarships and departmental research studentships. The VC scholarship is open to international students and covers full tuition and stipend.",
     "crawlerEnabled": true,
-    "degreeLevels": ["Master's", "PhD"],
+    "degreeLevels": [
+      "Master's",
+      "PhD"
+    ],
     "maxCandidateUrlsPerSource": 12
   },
   {
@@ -1786,12 +1989,18 @@
     "regionHint": "UK",
     "broadFieldFriendly": true,
     "baseUrl": "https://www.nottingham.ac.uk",
-    "seedUrls": ["https://www.nottingham.ac.uk/pgstudy/funding/", "https://www.nottingham.ac.uk/pgstudy/funding/scholarships-and-bursaries.aspx"],
+    "seedUrls": [
+      "https://www.nottingham.ac.uk/pgstudy/funding/",
+      "https://www.nottingham.ac.uk/pgstudy/funding/scholarships-and-bursaries.aspx"
+    ],
     "verificationUrl": "https://www.nottingham.ac.uk/pgstudy/funding/",
     "verifiedAt": "2026-04-22",
     "notes": "University of Nottingham Research Excellence PhD Scholarships, Vice-Chancellor's Scholarship, and DTP studentships open to international students.",
     "crawlerEnabled": true,
-    "degreeLevels": ["Master's", "PhD"],
+    "degreeLevels": [
+      "Master's",
+      "PhD"
+    ],
     "maxCandidateUrlsPerSource": 12
   },
   {
@@ -1803,12 +2012,18 @@
     "regionHint": "UK",
     "broadFieldFriendly": true,
     "baseUrl": "https://www.bath.ac.uk",
-    "seedUrls": ["https://www.bath.ac.uk/guides/funding-your-postgraduate-studies/", "https://www.bath.ac.uk/topics/scholarships-and-funding/"],
+    "seedUrls": [
+      "https://www.bath.ac.uk/guides/funding-your-postgraduate-studies/",
+      "https://www.bath.ac.uk/topics/scholarships-and-funding/"
+    ],
     "verificationUrl": "https://www.bath.ac.uk/guides/funding-your-postgraduate-studies/",
     "verifiedAt": "2026-04-22",
     "notes": "University of Bath full and partial doctoral scholarships including Engineering and Physical Sciences DTP and international research studentships.",
     "crawlerEnabled": true,
-    "degreeLevels": ["Master's", "PhD"],
+    "degreeLevels": [
+      "Master's",
+      "PhD"
+    ],
     "maxCandidateUrlsPerSource": 10
   },
   {
@@ -1820,12 +2035,18 @@
     "regionHint": "EU",
     "broadFieldFriendly": true,
     "baseUrl": "https://www.lu.se",
-    "seedUrls": ["https://www.lu.se/study-in-sweden/why-lund-university/scholarships-and-funding", "https://www.lu.se/study-in-sweden/why-lund-university/scholarships-and-funding/doctoral-education"],
+    "seedUrls": [
+      "https://www.lu.se/study-in-sweden/why-lund-university/scholarships-and-funding",
+      "https://www.lu.se/study-in-sweden/why-lund-university/scholarships-and-funding/doctoral-education"
+    ],
     "verificationUrl": "https://www.lu.se/study-in-sweden/why-lund-university/scholarships-and-funding",
     "verifiedAt": "2026-04-22",
     "notes": "Lund University global scholarships (LUS) and fully funded PhD positions for international students in Sweden. All PhD students are employed with a full salary.",
     "crawlerEnabled": true,
-    "degreeLevels": ["Master's", "PhD"],
+    "degreeLevels": [
+      "Master's",
+      "PhD"
+    ],
     "maxCandidateUrlsPerSource": 12
   },
   {
@@ -1837,12 +2058,17 @@
     "regionHint": "EU",
     "broadFieldFriendly": true,
     "baseUrl": "https://www.su.se",
-    "seedUrls": ["https://www.su.se/english/education/phd-programmes", "https://www.su.se/english/education/phd-programmes/apply-to-phd-programmes"],
+    "seedUrls": [
+      "https://www.su.se/english/education/phd-programmes",
+      "https://www.su.se/english/education/phd-programmes/apply-to-phd-programmes"
+    ],
     "verificationUrl": "https://www.su.se/english/education/phd-programmes",
     "verifiedAt": "2026-04-22",
     "notes": "Stockholm University PhD candidates are employed at the university with a full salary and benefits. Positions are open to international applicants.",
     "crawlerEnabled": true,
-    "degreeLevels": ["PhD"],
+    "degreeLevels": [
+      "PhD"
+    ],
     "maxCandidateUrlsPerSource": 10
   },
   {
@@ -1854,12 +2080,17 @@
     "regionHint": "EU",
     "broadFieldFriendly": true,
     "baseUrl": "https://www.rug.nl",
-    "seedUrls": ["https://www.rug.nl/education/phd-programmes/", "https://www.rug.nl/research/phd/"],
+    "seedUrls": [
+      "https://www.rug.nl/education/phd-programmes/",
+      "https://www.rug.nl/research/phd/"
+    ],
     "verificationUrl": "https://www.rug.nl/education/phd-programmes/",
     "verifiedAt": "2026-04-22",
     "notes": "University of Groningen PhD candidates are employed as PhD researchers with a full Dutch salary. Positions are internationally advertised and open to all nationalities.",
     "crawlerEnabled": true,
-    "degreeLevels": ["PhD"],
+    "degreeLevels": [
+      "PhD"
+    ],
     "maxCandidateUrlsPerSource": 12
   },
   {
@@ -1871,12 +2102,17 @@
     "regionHint": "EU",
     "broadFieldFriendly": true,
     "baseUrl": "https://www.ugent.be",
-    "seedUrls": ["https://www.ugent.be/en/research/phd/prospective-students/scholarships", "https://www.ugent.be/en/research/phd/prospective-students"],
+    "seedUrls": [
+      "https://www.ugent.be/en/research/phd/prospective-students/scholarships",
+      "https://www.ugent.be/en/research/phd/prospective-students"
+    ],
     "verificationUrl": "https://www.ugent.be/en/research/phd/prospective-students/scholarships",
     "verifiedAt": "2026-04-22",
     "notes": "Ghent University doctoral scholarships and BOF PhD fellowships for international researchers. Competitive awards covering full stipend and research costs.",
     "crawlerEnabled": true,
-    "degreeLevels": ["PhD"],
+    "degreeLevels": [
+      "PhD"
+    ],
     "maxCandidateUrlsPerSource": 12
   },
   {
@@ -1888,12 +2124,17 @@
     "regionHint": "EU",
     "broadFieldFriendly": true,
     "baseUrl": "https://www.wur.nl",
-    "seedUrls": ["https://www.wur.nl/en/education-programmes/phd-programme.htm", "https://www.wur.nl/en/education-programmes/phd-programme/funding-phd-research.htm"],
+    "seedUrls": [
+      "https://www.wur.nl/en/education-programmes/phd-programme.htm",
+      "https://www.wur.nl/en/education-programmes/phd-programme/funding-phd-research.htm"
+    ],
     "verificationUrl": "https://www.wur.nl/en/education-programmes/phd-programme.htm",
     "verifiedAt": "2026-04-22",
     "notes": "Wageningen University PhD candidates are employed as AiO (PhD students) with a Dutch salary. Leading global university in life sciences, food, agriculture, and sustainability.",
     "crawlerEnabled": true,
-    "degreeLevels": ["PhD"],
+    "degreeLevels": [
+      "PhD"
+    ],
     "maxCandidateUrlsPerSource": 10
   },
   {
@@ -1905,12 +2146,17 @@
     "regionHint": "EU",
     "broadFieldFriendly": true,
     "baseUrl": "https://www.tue.nl",
-    "seedUrls": ["https://www.tue.nl/en/education/phd-program/", "https://jobs.tue.nl/en/vacancies.html"],
+    "seedUrls": [
+      "https://www.tue.nl/en/education/phd-program/",
+      "https://jobs.tue.nl/en/vacancies.html"
+    ],
     "verificationUrl": "https://www.tue.nl/en/education/phd-program/",
     "verifiedAt": "2026-04-22",
     "notes": "Eindhoven University of Technology PhD candidates are employed with full Dutch salary and benefits. World-leading in engineering and technology research.",
     "crawlerEnabled": true,
-    "degreeLevels": ["PhD"],
+    "degreeLevels": [
+      "PhD"
+    ],
     "maxCandidateUrlsPerSource": 10
   },
   {
@@ -1922,12 +2168,17 @@
     "regionHint": "EU",
     "broadFieldFriendly": true,
     "baseUrl": "https://www.kth.se",
-    "seedUrls": ["https://www.kth.se/en/studies/phd", "https://www.kth.se/en/studies/phd/scholarship"],
+    "seedUrls": [
+      "https://www.kth.se/en/studies/phd",
+      "https://www.kth.se/en/studies/phd/scholarship"
+    ],
     "verificationUrl": "https://www.kth.se/en/studies/phd",
     "verifiedAt": "2026-04-22",
     "notes": "KTH Royal Institute of Technology PhD students are employed with a full Swedish salary. Some international stipend scholarships also available. Open to international applicants.",
     "crawlerEnabled": true,
-    "degreeLevels": ["PhD"],
+    "degreeLevels": [
+      "PhD"
+    ],
     "maxCandidateUrlsPerSource": 10
   },
   {
@@ -1939,12 +2190,18 @@
     "regionHint": "South Korea",
     "broadFieldFriendly": true,
     "baseUrl": "https://international.postech.ac.kr",
-    "seedUrls": ["https://international.postech.ac.kr/admissions/scholarship/", "https://international.postech.ac.kr/admissions/"],
+    "seedUrls": [
+      "https://international.postech.ac.kr/admissions/scholarship/",
+      "https://international.postech.ac.kr/admissions/"
+    ],
     "verificationUrl": "https://international.postech.ac.kr/admissions/scholarship/",
     "verifiedAt": "2026-04-22",
     "notes": "POSTECH (Pohang University of Science and Technology) provides full scholarships covering tuition and living expenses for international Master's and PhD students in STEM fields.",
     "crawlerEnabled": true,
-    "degreeLevels": ["Master's", "PhD"],
+    "degreeLevels": [
+      "Master's",
+      "PhD"
+    ],
     "maxCandidateUrlsPerSource": 10
   },
   {
@@ -1956,12 +2213,17 @@
     "regionHint": "Asia",
     "broadFieldFriendly": true,
     "baseUrl": "https://gradsch.hku.hk",
-    "seedUrls": ["https://gradsch.hku.hk/gradsch/prospective-students/scholarship-grants-fellowships", "https://gradsch.hku.hk/gradsch/prospective-students/"],
+    "seedUrls": [
+      "https://gradsch.hku.hk/gradsch/prospective-students/scholarship-grants-fellowships",
+      "https://gradsch.hku.hk/gradsch/prospective-students/"
+    ],
     "verificationUrl": "https://gradsch.hku.hk/gradsch/prospective-students/scholarship-grants-fellowships",
     "verifiedAt": "2026-04-22",
     "notes": "HKU Presidential PhD Scholar Programme (HKPFS), HKU Postgraduate Scholarships, and departmental fellowships for international students. All cover tuition and provide a living allowance.",
     "crawlerEnabled": true,
-    "degreeLevels": ["PhD"],
+    "degreeLevels": [
+      "PhD"
+    ],
     "maxCandidateUrlsPerSource": 10
   },
   {
@@ -1973,12 +2235,17 @@
     "regionHint": "Asia",
     "broadFieldFriendly": true,
     "baseUrl": "https://pg.ust.hk",
-    "seedUrls": ["https://pg.ust.hk/prospective-students/fellowship-and-awards/", "https://pg.ust.hk/prospective-students/"],
+    "seedUrls": [
+      "https://pg.ust.hk/prospective-students/fellowship-and-awards/",
+      "https://pg.ust.hk/prospective-students/"
+    ],
     "verificationUrl": "https://pg.ust.hk/prospective-students/fellowship-and-awards/",
     "verifiedAt": "2026-04-22",
     "notes": "Hong Kong University of Science and Technology PhD fellowships including HKPFS and HKUST RedBird PhD Award covering full tuition and a monthly stipend for international researchers.",
     "crawlerEnabled": true,
-    "degreeLevels": ["PhD"],
+    "degreeLevels": [
+      "PhD"
+    ],
     "maxCandidateUrlsPerSource": 10
   },
   {
@@ -1990,12 +2257,17 @@
     "regionHint": "Australia",
     "broadFieldFriendly": true,
     "baseUrl": "https://research.unsw.edu.au",
-    "seedUrls": ["https://research.unsw.edu.au/research-scholarships", "https://research.unsw.edu.au/postgraduate-research"],
+    "seedUrls": [
+      "https://research.unsw.edu.au/research-scholarships",
+      "https://research.unsw.edu.au/postgraduate-research"
+    ],
     "verificationUrl": "https://research.unsw.edu.au/research-scholarships",
     "verifiedAt": "2026-04-22",
     "notes": "UNSW University International Postgraduate Award (UIPA) and Scientia PhD Scholarship (covering tuition, stipend, and career development) open to international applicants.",
     "crawlerEnabled": true,
-    "degreeLevels": ["PhD"],
+    "degreeLevels": [
+      "PhD"
+    ],
     "maxCandidateUrlsPerSource": 12
   },
   {
@@ -2007,12 +2279,18 @@
     "regionHint": "Australia",
     "broadFieldFriendly": true,
     "baseUrl": "https://scholarships.unimelb.edu.au",
-    "seedUrls": ["https://scholarships.unimelb.edu.au/", "https://scholarships.unimelb.edu.au/awards/graduate-research-scholarships"],
+    "seedUrls": [
+      "https://scholarships.unimelb.edu.au/",
+      "https://scholarships.unimelb.edu.au/awards/graduate-research-scholarships"
+    ],
     "verificationUrl": "https://scholarships.unimelb.edu.au/",
     "verifiedAt": "2026-04-22",
     "notes": "University of Melbourne Graduate Research Scholarships (MIRS) and Melbourne Research Scholarship (MRS) covering tuition and providing a living allowance for international PhD students.",
     "crawlerEnabled": true,
-    "degreeLevels": ["Master's", "PhD"],
+    "degreeLevels": [
+      "Master's",
+      "PhD"
+    ],
     "maxCandidateUrlsPerSource": 12
   },
   {
@@ -2024,12 +2302,17 @@
     "regionHint": "Australia",
     "broadFieldFriendly": true,
     "baseUrl": "https://scholarships.uq.edu.au",
-    "seedUrls": ["https://scholarships.uq.edu.au/graduate-school", "https://scholarships.uq.edu.au/"],
+    "seedUrls": [
+      "https://scholarships.uq.edu.au/graduate-school",
+      "https://scholarships.uq.edu.au/"
+    ],
     "verificationUrl": "https://scholarships.uq.edu.au/graduate-school",
     "verifiedAt": "2026-04-22",
     "notes": "UQ International Research Scholarship and University of Queensland Centennial Scholarship (UQCent) covering full tuition and a living stipend for international PhD students.",
     "crawlerEnabled": true,
-    "degreeLevels": ["PhD"],
+    "degreeLevels": [
+      "PhD"
+    ],
     "maxCandidateUrlsPerSource": 12
   },
   {
@@ -2041,12 +2324,18 @@
     "regionHint": "",
     "broadFieldFriendly": true,
     "baseUrl": "https://scholarshippositions.com",
-    "seedUrls": ["https://scholarshippositions.com/", "https://scholarshippositions.com/category/fully-funded/"],
+    "seedUrls": [
+      "https://scholarshippositions.com/",
+      "https://scholarshippositions.com/category/fully-funded/"
+    ],
     "verificationUrl": "https://scholarshippositions.com/",
     "verifiedAt": "2026-04-22",
     "notes": "One of the largest scholarship aggregator blogs covering fully funded international scholarships for Master's and PhD across all regions. Updated daily.",
     "crawlerEnabled": true,
-    "degreeLevels": ["Master's", "PhD"],
+    "degreeLevels": [
+      "Master's",
+      "PhD"
+    ],
     "maxCandidateUrlsPerSource": 20
   },
   {
@@ -2058,12 +2347,18 @@
     "regionHint": "",
     "broadFieldFriendly": true,
     "baseUrl": "https://opportunitydesk.org",
-    "seedUrls": ["https://opportunitydesk.org/category/scholarships/", "https://opportunitydesk.org/category/scholarships/fully-funded-scholarships/"],
+    "seedUrls": [
+      "https://opportunitydesk.org/category/scholarships/",
+      "https://opportunitydesk.org/category/scholarships/fully-funded-scholarships/"
+    ],
     "verificationUrl": "https://opportunitydesk.org/category/scholarships/",
     "verifiedAt": "2026-04-22",
     "notes": "Opportunity Desk aggregates international scholarships, fellowships, and funding opportunities for students from developing countries. Fully funded focus.",
     "crawlerEnabled": true,
-    "degreeLevels": ["Master's", "PhD"],
+    "degreeLevels": [
+      "Master's",
+      "PhD"
+    ],
     "maxCandidateUrlsPerSource": 18
   },
   {
@@ -2075,12 +2370,17 @@
     "regionHint": "EU",
     "broadFieldFriendly": true,
     "baseUrl": "https://www.academictransfer.com",
-    "seedUrls": ["https://www.academictransfer.com/en/jobs/?sector=universities&type=phd", "https://www.academictransfer.com/en/jobs/"],
+    "seedUrls": [
+      "https://www.academictransfer.com/en/jobs/?sector=universities&type=phd",
+      "https://www.academictransfer.com/en/jobs/"
+    ],
     "verificationUrl": "https://www.academictransfer.com/en/jobs/?sector=universities&type=phd",
     "verifiedAt": "2026-04-22",
     "notes": "Academic Transfer is the main Dutch university job board listing salaried PhD positions at all 14 Dutch research universities. All positions are fully funded employment contracts.",
     "crawlerEnabled": true,
-    "degreeLevels": ["PhD"],
+    "degreeLevels": [
+      "PhD"
+    ],
     "maxCandidateUrlsPerSource": 22
   },
   {
@@ -2092,12 +2392,17 @@
     "regionHint": "",
     "broadFieldFriendly": true,
     "baseUrl": "https://inomics.com",
-    "seedUrls": ["https://inomics.com/opportunity/phd-positions", "https://inomics.com/opportunity/scholarships"],
+    "seedUrls": [
+      "https://inomics.com/opportunity/phd-positions",
+      "https://inomics.com/opportunity/scholarships"
+    ],
     "verificationUrl": "https://inomics.com/opportunity/phd-positions",
     "verifiedAt": "2026-04-22",
     "notes": "Inomics is a leading job board for economics, business, and social science researchers listing individual PhD positions and scholarships from international universities.",
     "crawlerEnabled": true,
-    "degreeLevels": ["PhD"],
+    "degreeLevels": [
+      "PhD"
+    ],
     "maxCandidateUrlsPerSource": 16
   },
   {
@@ -2109,12 +2414,124 @@
     "regionHint": "Asia",
     "broadFieldFriendly": true,
     "baseUrl": "https://cerg1.ugc.edu.hk",
-    "seedUrls": ["https://cerg1.ugc.edu.hk/hkpfs/index.html"],
+    "seedUrls": [
+      "https://cerg1.ugc.edu.hk/hkpfs/index.html"
+    ],
     "verificationUrl": "https://cerg1.ugc.edu.hk/hkpfs/index.html",
     "verifiedAt": "2026-04-22",
     "notes": "The Hong Kong PhD Fellowship Scheme (HKPFS) awards 300 fellowships per year to international PhD students at any of the 8 UGC-funded universities in Hong Kong. Covers full tuition, HKD 27,600/month stipend, and a travel allowance.",
     "crawlerEnabled": true,
-    "degreeLevels": ["PhD"],
+    "degreeLevels": [
+      "PhD"
+    ],
     "maxCandidateUrlsPerSource": 8
+  },
+  {
+    "id": "isdb",
+    "label": "Islamic Development Bank Scholarships",
+    "category": "official-scholarship-hub",
+    "sourceType": "official",
+    "crawlStrategy": "site",
+    "regionHint": "",
+    "broadFieldFriendly": true,
+    "baseUrl": "https://www.isdb.org",
+    "seedUrls": [
+      "https://www.isdb.org/scholarships"
+    ],
+    "verificationUrl": "https://www.isdb.org/scholarships",
+    "verifiedAt": "2026-12-10",
+    "notes": "Master's, PhD and postdoctoral scholarships for nationals of IsDB member countries (including Iraq).",
+    "crawlerEnabled": true,
+    "degreeLevels": [
+      "Master's",
+      "PhD"
+    ],
+    "maxCandidateUrlsPerSource": 6
+  },
+  {
+    "id": "jj-wbgsp",
+    "label": "Joint Japan/World Bank Graduate Scholarship Program",
+    "category": "official-scholarship-hub",
+    "sourceType": "official",
+    "crawlStrategy": "site",
+    "regionHint": "",
+    "broadFieldFriendly": true,
+    "baseUrl": "https://www.worldbank.org",
+    "seedUrls": [
+      "https://www.worldbank.org/en/programs/scholarships/jj-wbgsp"
+    ],
+    "verificationUrl": "https://www.worldbank.org/en/programs/scholarships/jj-wbgsp",
+    "verifiedAt": "2026-12-10",
+    "notes": "Funds development professionals from World Bank member developing countries for participating master's programmes.",
+    "crawlerEnabled": true,
+    "degreeLevels": [
+      "Master's"
+    ],
+    "maxCandidateUrlsPerSource": 4
+  },
+  {
+    "id": "mbzuai",
+    "label": "MBZUAI Admissions",
+    "category": "university-scholarship",
+    "sourceType": "official",
+    "crawlStrategy": "site",
+    "regionHint": "Gulf",
+    "broadFieldFriendly": false,
+    "baseUrl": "https://mbzuai.ac.ae",
+    "seedUrls": [
+      "https://mbzuai.ac.ae/study/admission-process",
+      "https://mbzuai.ac.ae/study/scholarships/"
+    ],
+    "verificationUrl": "https://mbzuai.ac.ae/study/admission-process",
+    "verifiedAt": "2026-12-10",
+    "notes": "Graduate AI university in Abu Dhabi; admitted research MSc and PhD students receive full scholarships.",
+    "crawlerEnabled": true,
+    "degreeLevels": [
+      "Master's",
+      "PhD"
+    ],
+    "maxCandidateUrlsPerSource": 6
+  },
+  {
+    "id": "a-star-singa",
+    "label": "A*STAR – Singapore International Graduate Award",
+    "category": "official-scholarship-hub",
+    "sourceType": "official",
+    "crawlStrategy": "site",
+    "regionHint": "Asia",
+    "broadFieldFriendly": false,
+    "baseUrl": "https://www.a-star.edu.sg",
+    "seedUrls": [
+      "https://www.a-star.edu.sg/Scholarships/for-graduate-studies/singapore-international-graduate-award-singa"
+    ],
+    "verificationUrl": "https://www.a-star.edu.sg/Scholarships/for-graduate-studies/singapore-international-graduate-award-singa",
+    "verifiedAt": "2026-12-10",
+    "notes": "Fully funded science and engineering PhDs in Singapore with two intakes a year.",
+    "crawlerEnabled": true,
+    "degreeLevels": [
+      "PhD"
+    ],
+    "maxCandidateUrlsPerSource": 4
+  },
+  {
+    "id": "rotary-peace",
+    "label": "Rotary Peace Fellowships",
+    "category": "official-scholarship-hub",
+    "sourceType": "official",
+    "crawlStrategy": "site",
+    "regionHint": "",
+    "broadFieldFriendly": false,
+    "baseUrl": "https://www.rotary.org",
+    "seedUrls": [
+      "https://www.rotary.org/en/our-programs/peace-fellowships"
+    ],
+    "verificationUrl": "https://www.rotary.org/en/our-programs/peace-fellowships",
+    "verifiedAt": "2026-12-10",
+    "notes": "Fully funded master's degrees in peace and development studies at Rotary Peace Centers.",
+    "crawlerEnabled": true,
+    "degreeLevels": [
+      "Master's"
+    ],
+    "maxCandidateUrlsPerSource": 4
   }
 ]
