@@ -9,9 +9,8 @@
       content="Fully funded master's and PhD scholarships for international students, checked against official pages and refreshed twice a day."
     />
     <meta name="color-scheme" content="light dark" />
-    <meta name="theme-color" content="#f7f6f2" media="(prefers-color-scheme: light)" />
-    <meta name="theme-color" content="#101112" media="(prefers-color-scheme: dark)" />
-    <link rel="icon" href="favicon.svg?v=2" type="image/svg+xml" />
+    <meta name="theme-color" content="#0a2f2a" />
+    <link rel="icon" href="favicon.svg?v=3" type="image/svg+xml" />
     <script>
       (function () {
         try {
@@ -23,133 +22,126 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="styles.css?v=2" />
-    <script defer src="shared/scholarship-core.js?v=2"></script>
-    <script defer src="script.js?v=2"></script>
+    <link rel="stylesheet" href="styles.css?v=3" />
+    <script defer src="shared/scholarship-core.js?v=3"></script>
+    <script defer src="script.js?v=3"></script>
   </head>
   <body>
     <a class="skip-link" href="#results">Skip to results</a>
 
-    <header class="site-header">
-      <div class="wrap header-inner">
+    <header class="hero">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <nav class="nav wrap" aria-label="Site">
         <a class="brand" href="./" aria-label="Scholarship Radar home">
-          <svg class="brand-mark" width="26" height="26" viewBox="0 0 32 32" aria-hidden="true">
-            <rect width="32" height="32" rx="8" />
+          <svg class="brand-mark" width="34" height="34" viewBox="0 0 32 32" aria-hidden="true">
+            <rect width="32" height="32" rx="10" />
             <circle cx="16" cy="16" r="9" class="ring" />
             <circle cx="16" cy="16" r="4.5" class="ring strong" />
-            <circle cx="16" cy="16" r="1.6" class="dot" />
+            <circle cx="16" cy="16" r="1.8" class="dot" />
             <path d="M16 16 23 9" class="sweep" />
           </svg>
           <span>Scholarship Radar</span>
         </a>
-        <div class="header-actions">
+        <div class="nav-actions">
           <span class="updated" id="updated-at" hidden></span>
-          <a class="icon-link" href="https://github.com/Abdullah-alfakhrey/scholarship-radar" rel="noopener" aria-label="Source code on GitHub">
-            <svg width="18" height="18" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8a8 8 0 0 0 5.47 7.59c.4.07.55-.17.55-.38v-1.33c-2.23.48-2.7-1.07-2.7-1.07-.36-.92-.89-1.17-.89-1.17-.73-.5.06-.49.06-.49.8.06 1.23.83 1.23.83.72 1.22 1.87.87 2.33.67.07-.52.28-.87.5-1.07-1.78-.2-3.65-.89-3.65-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48v2.2c0 .21.15.46.55.38A8 8 0 0 0 16 8c0-4.42-3.58-8-8-8Z" fill="currentColor"/></svg>
+          <a class="nav-icon" href="https://github.com/Abdullah-alfakhrey/scholarship-radar" rel="noopener" aria-label="Source code on GitHub">
+            <svg width="18" height="18" viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8a8 8 0 0 0 5.47 7.59c.4.07.55-.17.55-.38v-1.33c-2.23.48-2.7-1.07-2.7-1.07-.36-.92-.89-1.17-.89-1.17-.73-.5.06-.49.06-.49.8.06 1.23.83 1.23.83.72 1.22 1.87.87 2.33.67.07-.52.28-.87.5-1.07-1.78-.2-3.65-.89-3.65-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48v2.2c0 .21.15.46.55.38A8 8 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
           </a>
-          <button class="icon-link" type="button" id="theme-toggle" aria-label="Switch colour theme">
+          <button class="nav-icon" type="button" id="theme-toggle" aria-label="Switch between light and dark mode">
             <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
             <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79Z"/></svg>
           </button>
         </div>
+      </nav>
+
+      <div class="hero-inner wrap">
+        <p class="kicker"><span class="kicker-dot" aria-hidden="true"></span>Master's &amp; PhD · fully funded · open to international students</p>
+        <h1>Find your <span class="hl">fully funded</span> master's or PhD.</h1>
+        <p class="lede" id="hero-lede">Hand-checked programmes from official pages, plus new finds from a crawler that reads official sources twice a day.</p>
+
+        <form class="search" role="search" id="search-form">
+          <svg class="search-icon" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <label class="visually-hidden" for="search">Search scholarships</label>
+          <input id="search" type="search" autocomplete="off" spellcheck="false" placeholder="Search a name, country or field…" />
+          <button class="search-button" type="submit">Search</button>
+        </form>
+        <p class="suggestions" id="suggestions" aria-label="Popular searches">
+          <span>Popular:</span>
+          <button type="button" data-query="architecture">Architecture</button>
+          <button type="button" data-query="climate">Climate</button>
+          <button type="button" data-query="AI">AI</button>
+          <button type="button" data-query="UK">UK</button>
+          <button type="button" data-query="Germany">Germany</button>
+          <button type="button" data-query="Gulf">Gulf</button>
+        </p>
+
+        <ul class="stats" id="stats" aria-live="polite"></ul>
       </div>
     </header>
 
-    <main>
-      <section class="hero wrap">
-        <div class="hero-text">
-          <p class="eyebrow">Master's &amp; PhD · fully funded · international students</p>
-          <h1>Scholarships that pay for <em>everything</em>, in one quiet list.</h1>
-          <p class="lede" id="hero-lede">
-            Hand-checked programmes from official pages, plus new finds from a crawler that reads official sources twice a day.
-          </p>
-
-          <form class="search" role="search" id="search-form">
-            <svg class="search-icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-            <label class="visually-hidden" for="search">Search scholarships</label>
-            <input
-              id="search"
-              type="search"
-              autocomplete="off"
-              spellcheck="false"
-              placeholder="Search by name, country or field"
-            />
-            <kbd class="search-hint" aria-hidden="true">/</kbd>
-          </form>
-          <p class="suggestions" id="suggestions" aria-label="Example searches">
-            Try
-            <button type="button" data-query="architecture">architecture</button>
-            <button type="button" data-query="climate">climate</button>
-            <button type="button" data-query="AI">AI</button>
-            <button type="button" data-query="Germany">Germany</button>
-            <button type="button" data-query="Gulf">Gulf</button>
-          </p>
-
-          <dl class="pulse" id="pulse" aria-live="polite"></dl>
-        </div>
-
-        <aside class="soon" id="soon" aria-labelledby="soon-title" hidden>
-          <h2 id="soon-title">Closing soon</h2>
-          <ol id="soon-list"></ol>
-          <button type="button" class="link-button soon-foot" id="soon-all">See everything open now →</button>
-        </aside>
-      </section>
-
-      <div class="toolbar" id="filters">
-        <div class="wrap toolbar-inner">
-          <div class="segmented" role="radiogroup" aria-label="Degree level" id="level-filter">
-            <button type="button" role="radio" data-value="all" aria-checked="true">All levels</button>
-            <button type="button" role="radio" data-value="masters" aria-checked="false">Master's</button>
-            <button type="button" role="radio" data-value="phd" aria-checked="false">PhD</button>
+    <div class="filterbar" id="filters">
+      <div class="wrap">
+        <div class="filter-card">
+          <div class="filter-row">
+            <div class="segmented" role="radiogroup" aria-label="Degree level" id="level-filter">
+              <button type="button" role="radio" data-value="all" aria-checked="true">All levels</button>
+              <button type="button" role="radio" data-value="masters" aria-checked="false">Master's</button>
+              <button type="button" role="radio" data-value="phd" aria-checked="false">PhD</button>
+            </div>
+            <div class="chips" role="radiogroup" aria-label="Application status" id="status-filter"></div>
           </div>
-
-          <div class="chips" role="radiogroup" aria-label="Application status" id="status-filter"></div>
-
-          <span class="toolbar-break" aria-hidden="true"></span>
-
-          <div class="toggles">
-            <label class="toggle"><input type="checkbox" id="full-filter" /><span>Fully funded only</span></label>
-            <label class="toggle"><input type="checkbox" id="iraq-filter" /><span>Open to Iraqi applicants</span></label>
-          </div>
-
-          <div class="toolbar-end">
-            <label class="select">
-              <span class="visually-hidden">Destination</span>
-              <select id="destination-filter"></select>
-            </label>
-            <label class="select">
-              <span class="visually-hidden">Sort by</span>
-              <select id="sort-filter">
-                <option value="deadline">Deadline first</option>
-                <option value="az">A–Z</option>
-                <option value="recent">Recently checked</option>
-              </select>
-            </label>
+          <div class="filter-row">
+            <div class="toggles">
+              <label class="toggle"><input type="checkbox" id="full-filter" /><span>Fully funded only</span></label>
+              <label class="toggle"><input type="checkbox" id="iraq-filter" /><span>Open to Iraqi applicants</span></label>
+            </div>
+            <div class="selects">
+              <label class="select">
+                <span class="visually-hidden">Destination</span>
+                <select id="destination-filter"></select>
+              </label>
+              <label class="select">
+                <span class="visually-hidden">Sort by</span>
+                <select id="sort-filter">
+                  <option value="deadline">Deadline first</option>
+                  <option value="az">A–Z</option>
+                  <option value="recent">Recently checked</option>
+                </select>
+              </label>
+            </div>
           </div>
         </div>
       </div>
+    </div>
 
+    <main>
       <section class="wrap results" id="results" aria-labelledby="results-title">
         <div class="results-head">
           <h2 id="results-title" class="results-count">Loading scholarships…</h2>
+          <div class="legend" aria-label="Colour key">
+            <span class="legend-item tone-urgent">Closing in 2 weeks</span>
+            <span class="legend-item tone-open">Open</span>
+            <span class="legend-item tone-upcoming">Opening soon</span>
+            <span class="legend-item tone-rolling">Rolling</span>
+          </div>
           <button type="button" class="link-button" id="clear-filters" hidden>Clear filters</button>
         </div>
         <p class="notice" id="notice" hidden></p>
-        <ol class="list" id="list" aria-busy="true"></ol>
+        <ul class="grid" id="grid" aria-busy="true"></ul>
         <div class="empty" id="empty" hidden>
-          <p class="empty-title">Nothing matches yet.</p>
-          <p>Try a broader search, or look in the directories below. They list thousands of funded positions.</p>
-          <button type="button" class="button" id="empty-reset">Show everything</button>
+          <p class="empty-title">No scholarships match these filters.</p>
+          <p>Try a broader search, or check the databases below. They list thousands of funded places.</p>
+          <button type="button" class="button primary" id="empty-reset">Show all scholarships</button>
         </div>
       </section>
 
       <section class="wrap section" id="directories" aria-labelledby="directories-title">
         <div class="section-head">
           <h2 id="directories-title">Keep searching</h2>
-          <p>Databases worth checking every week for funded places that are not listed above.</p>
+          <p>Big databases worth checking every week for funded places not listed here.</p>
         </div>
         <ul class="directory-grid" id="directory-list"></ul>
       </section>
@@ -160,19 +152,19 @@
         </div>
         <ol class="how-grid">
           <li>
-            <span class="how-step">01</span>
+            <span class="how-icon tone-open" aria-hidden="true">1</span>
             <h3>Checked by hand</h3>
-            <p>Major programmes are checked against their official pages. Each one shows the date it was checked and whether its deadline is confirmed, estimated, or set per course.</p>
+            <p>Major programmes are checked against their official pages. Each card shows when it was checked and whether the deadline is confirmed, estimated or set per course.</p>
           </li>
           <li>
-            <span class="how-step">02</span>
+            <span class="how-icon tone-rolling" aria-hidden="true">2</span>
             <h3>Crawled twice a day</h3>
-            <p>A crawler reads the official sources every 12 hours. It picks up new deadlines and adds funded pages it finds, marked “auto-detected” until someone checks them.</p>
+            <p>A crawler reads the official sources every 12 hours, picks up new deadlines and adds funded pages it finds, marked “auto-detected”.</p>
           </li>
           <li>
-            <span class="how-step">03</span>
+            <span class="how-icon tone-upcoming" aria-hidden="true">3</span>
             <h3>Dates roll forward</h3>
-            <p>When a round closes, the next one is estimated from its usual cycle. Estimated dates have a dashed outline and a “~” until the official dates are published.</p>
+            <p>When a round closes, the next one is estimated from its usual cycle and marked “estimated” until the official dates are out.</p>
           </li>
         </ol>
       </section>
@@ -188,5 +180,9 @@
         </p>
       </div>
     </footer>
+
+    <dialog class="sheet" id="detail" aria-labelledby="detail-title">
+      <div id="detail-content"></div>
+    </dialog>
   </body>
 </html>
