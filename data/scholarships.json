@@ -1,153 +1,54 @@
 {
   "meta": {
-    "generatedAt": "2026-12-10T10:48:00.923Z",
-    "runMode": "offline",
+    "generatedAt": "2026-12-10T18:27:02.918Z",
+    "runMode": "live",
     "cadence": "Every 12 hours",
-    "total": 51,
+    "total": 70,
     "curatedCount": 50,
-    "crawledCount": 1,
-    "freshCount": 0,
-    "absorbedCount": 0,
+    "crawledCount": 20,
+    "freshCount": 53,
+    "absorbedCount": 33,
     "counts": {
-      "open": 22,
+      "open": 28,
       "upcoming": 19,
       "rolling": 3,
-      "closed": 0,
-      "unknown": 7
+      "closed": 3,
+      "unknown": 17
     },
     "verifiedSourceCount": 116,
     "notice": "",
     "stats": {
-      "totalSources": 111,
+      "totalSources": 116,
       "failedSources": 0,
-      "discoveredUrls": 180,
+      "discoveredUrls": 450,
       "discoveredUniversities": 0,
-      "fetchedPages": 96,
+      "fetchedPages": 331,
+      "failedPages": 119,
       "sources": [
         {
-          "id": "commonwealth",
-          "label": "Commonwealth Scholarship Commission",
-          "candidateUrls": 8
+          "id": "a-star-singa",
+          "label": "A*STAR – Singapore International Graduate Award",
+          "candidateUrls": 4
         },
         {
-          "id": "gates-cambridge",
-          "label": "Gates Cambridge",
-          "candidateUrls": 6
-        },
-        {
-          "id": "clarendon",
-          "label": "Clarendon Scholarships",
-          "candidateUrls": 1
-        },
-        {
-          "id": "fulbright",
-          "label": "Fulbright Foreign Student Program",
-          "candidateUrls": 8
-        },
-        {
-          "id": "knight-hennessy",
-          "label": "Knight-Hennessy Scholars",
-          "candidateUrls": 8
-        },
-        {
-          "id": "daad",
-          "label": "DAAD Scholarships",
-          "candidateUrls": 1
-        },
-        {
-          "id": "erasmus-mundus",
-          "label": "Erasmus Mundus Catalogue",
-          "candidateUrls": 8
-        },
-        {
-          "id": "swedish-institute",
-          "label": "Swedish Institute Scholarships",
-          "candidateUrls": 8
-        },
-        {
-          "id": "sydney",
-          "label": "University of Sydney Scholarships",
-          "candidateUrls": 6
-        },
-        {
-          "id": "hbku",
-          "label": "HBKU Admissions",
-          "candidateUrls": 8
-        },
-        {
-          "id": "khalifa",
-          "label": "Khalifa University Admissions",
-          "candidateUrls": 8
-        },
-        {
-          "id": "kaust",
-          "label": "KAUST Study",
-          "candidateUrls": 8
-        },
-        {
-          "id": "qatar-university",
-          "label": "Qatar University Graduate Admissions",
-          "candidateUrls": 1
-        },
-        {
-          "id": "chevening",
-          "label": "Chevening Scholarships",
-          "candidateUrls": 8
-        },
-        {
-          "id": "stipendium-hungaricum",
-          "label": "Stipendium Hungaricum",
-          "candidateUrls": 8
-        },
-        {
-          "id": "goi-ies",
-          "label": "Government of Ireland International Education Scholarships",
-          "candidateUrls": 8
-        },
-        {
-          "id": "turkiye-scholarships",
-          "label": "Türkiye Scholarships",
-          "candidateUrls": 15
-        },
-        {
-          "id": "schwarzman-scholars",
-          "label": "Schwarzman Scholars",
-          "candidateUrls": 8
-        },
-        {
-          "id": "swiss-government-excellence",
-          "label": "Swiss Government Excellence Scholarships",
-          "candidateUrls": 3
-        },
-        {
-          "id": "gks",
-          "label": "Global Korea Scholarship",
-          "candidateUrls": 10
-        },
-        {
-          "id": "mccall-macbain",
-          "label": "McCall MacBain Scholars",
-          "candidateUrls": 10
-        },
-        {
-          "id": "yenching-academy",
-          "label": "Yenching Academy",
-          "candidateUrls": 5
-        },
-        {
-          "id": "master-mind",
-          "label": "Master Mind Scholarship",
-          "candidateUrls": 6
-        },
-        {
-          "id": "rhodes",
-          "label": "Rhodes Scholarships",
-          "candidateUrls": 8
-        },
-        {
-          "id": "csc",
-          "label": "Chinese Government Scholarship (CSC)",
+          "id": "academic-positions",
+          "label": "Academic Positions – PhD Vacancies",
           "candidateUrls": 2
+        },
+        {
+          "id": "academic-transfer",
+          "label": "Academic Transfer – PhD Positions (Netherlands)",
+          "candidateUrls": 22
+        },
+        {
+          "id": "agence-universitaire-francophonie",
+          "label": "AUF – Bourses de la Francophonie",
+          "candidateUrls": 2
+        },
+        {
+          "id": "anu-scholarships",
+          "label": "Australian National University – Scholarships",
+          "candidateUrls": 12
         },
         {
           "id": "australia-awards",
@@ -155,64 +56,9 @@
           "candidateUrls": 2
         },
         {
-          "id": "msca",
-          "label": "Marie Skłodowska-Curie Actions (MSCA)",
-          "candidateUrls": 7
-        },
-        {
-          "id": "epfl-edoc",
-          "label": "EPFL Doctoral School",
-          "candidateUrls": 8
-        },
-        {
-          "id": "eth-zurich-phd",
-          "label": "ETH Zurich Doctoral Studies",
-          "candidateUrls": 5
-        },
-        {
-          "id": "mpi-imprs",
-          "label": "Max Planck IMPRS PhD Programs",
-          "candidateUrls": 8
-        },
-        {
-          "id": "findaphd",
-          "label": "FindAPhD (fully funded international)",
-          "candidateUrls": 2
-        },
-        {
-          "id": "euraxess",
-          "label": "EURAXESS Jobs (PhD)",
-          "candidateUrls": 17
-        },
-        {
-          "id": "nature-careers",
-          "label": "Nature Careers PhD positions",
-          "candidateUrls": 18
-        },
-        {
-          "id": "scholarshipdb",
-          "label": "ScholarshipDB PhD fellowships",
-          "candidateUrls": 1
-        },
-        {
-          "id": "imperial-phd",
-          "label": "Imperial College London – Graduate Scholarships",
-          "candidateUrls": 12
-        },
-        {
-          "id": "ucl-phd",
-          "label": "UCL Graduate Scholarships",
-          "candidateUrls": 3
-        },
-        {
-          "id": "manchester-phd",
-          "label": "University of Manchester – Doctoral Scholarships",
-          "candidateUrls": 12
-        },
-        {
-          "id": "edinburgh-phd",
-          "label": "University of Edinburgh – Research Scholarships",
-          "candidateUrls": 12
+          "id": "bath-phd",
+          "label": "University of Bath – Postgraduate Scholarships",
+          "candidateUrls": 10
         },
         {
           "id": "bristol-phd",
@@ -220,33 +66,23 @@
           "candidateUrls": 12
         },
         {
-          "id": "warwick-phd",
-          "label": "University of Warwick – Postgraduate Funding",
-          "candidateUrls": 10
+          "id": "cambridge-trust",
+          "label": "Cambridge Trust – Scholarships",
+          "candidateUrls": 14
         },
         {
-          "id": "durham-phd",
-          "label": "Durham University – Research Studentships",
-          "candidateUrls": 3
+          "id": "chevening",
+          "label": "Chevening Scholarships",
+          "candidateUrls": 2
         },
         {
-          "id": "kcl-phd",
-          "label": "King's College London – Graduate Scholarships",
-          "candidateUrls": 10
+          "id": "clarendon",
+          "label": "Clarendon Scholarships",
+          "candidateUrls": 1
         },
         {
-          "id": "mit-graduate",
-          "label": "MIT – Graduate Fellowships and Funding",
-          "candidateUrls": 8
-        },
-        {
-          "id": "yale-graduate",
-          "label": "Yale Graduate School of Arts & Sciences – Funding",
-          "candidateUrls": 10
-        },
-        {
-          "id": "princeton-graduate",
-          "label": "Princeton Graduate School – Fellowships",
+          "id": "cmu-graduate",
+          "label": "Carnegie Mellon University – Graduate Fellowships",
           "candidateUrls": 10
         },
         {
@@ -255,39 +91,9 @@
           "candidateUrls": 3
         },
         {
-          "id": "cornell-graduate",
-          "label": "Cornell Graduate School – Funding",
-          "candidateUrls": 2
-        },
-        {
-          "id": "cmu-graduate",
-          "label": "Carnegie Mellon University – Graduate Fellowships",
+          "id": "commonwealth",
+          "label": "Commonwealth Scholarship Commission",
           "candidateUrls": 10
-        },
-        {
-          "id": "toronto-graduate",
-          "label": "University of Toronto – Graduate Funding",
-          "candidateUrls": 12
-        },
-        {
-          "id": "ubc-graduate",
-          "label": "University of British Columbia – Graduate Scholarships",
-          "candidateUrls": 12
-        },
-        {
-          "id": "leiden-phd",
-          "label": "Leiden University – PhD Scholarships",
-          "candidateUrls": 2
-        },
-        {
-          "id": "ku-leuven-phd",
-          "label": "KU Leuven – Doctoral Fellowships",
-          "candidateUrls": 12
-        },
-        {
-          "id": "delft-phd",
-          "label": "TU Delft – PhD Positions",
-          "candidateUrls": 12
         },
         {
           "id": "copenhagen-phd",
@@ -295,89 +101,34 @@
           "candidateUrls": 2
         },
         {
-          "id": "oslo-phd",
-          "label": "University of Oslo – PhD Positions",
-          "candidateUrls": 3
+          "id": "cornell-graduate",
+          "label": "Cornell Graduate School – Funding",
+          "candidateUrls": 2
         },
         {
-          "id": "tum-phd",
-          "label": "Technical University of Munich – Doctoral Positions",
+          "id": "csc",
+          "label": "Chinese Government Scholarship (CSC)",
+          "candidateUrls": 2
+        },
+        {
+          "id": "daad",
+          "label": "DAAD Scholarships",
+          "candidateUrls": 1
+        },
+        {
+          "id": "delft-phd",
+          "label": "TU Delft – PhD Positions",
           "candidateUrls": 12
         },
         {
-          "id": "heidelberg-phd",
-          "label": "Heidelberg University – International Scholars",
-          "candidateUrls": 10
-        },
-        {
-          "id": "anu-scholarships",
-          "label": "Australian National University – Scholarships",
-          "candidateUrls": 12
-        },
-        {
-          "id": "monash-scholarships",
-          "label": "Monash University – Graduate Research Scholarships",
-          "candidateUrls": 2
-        },
-        {
-          "id": "nus-phd",
-          "label": "National University of Singapore – Research Scholarships",
-          "candidateUrls": 10
-        },
-        {
-          "id": "ntu-phd",
-          "label": "Nanyang Technological University – Research Scholarships",
-          "candidateUrls": 10
-        },
-        {
-          "id": "kaist-phd",
-          "label": "KAIST – Graduate Scholarships",
-          "candidateUrls": 10
-        },
-        {
-          "id": "jobs-ac-uk",
-          "label": "jobs.ac.uk – Funded PhD Studentships",
-          "candidateUrls": 28
-        },
-        {
-          "id": "phdportal",
-          "label": "PhDportal.eu – Funded International PhDs",
+          "id": "durham-phd",
+          "label": "Durham University – Research Studentships",
           "candidateUrls": 3
         },
         {
-          "id": "academic-positions",
-          "label": "Academic Positions – PhD Vacancies",
-          "candidateUrls": 2
-        },
-        {
-          "id": "ukri-funding",
-          "label": "UKRI Funding Finder – PhD Studentships",
-          "candidateUrls": 18
-        },
-        {
-          "id": "research-professional",
-          "label": "Scholarships.eu – PhD Scholarships",
-          "candidateUrls": 2
-        },
-        {
-          "id": "opportunities-corners",
-          "label": "Opportunities Corners",
-          "candidateUrls": 8
-        },
-        {
-          "id": "scholarship-roar",
-          "label": "Scholarship Roar",
-          "candidateUrls": 8
-        },
-        {
-          "id": "scholars4dev",
-          "label": "Scholars4Dev",
-          "candidateUrls": 8
-        },
-        {
-          "id": "wemakescholars",
-          "label": "WeMakeScholars",
-          "candidateUrls": 8
+          "id": "edinburgh-phd",
+          "label": "University of Edinburgh – Research Scholarships",
+          "candidateUrls": 12
         },
         {
           "id": "eiffel-scholarship",
@@ -385,109 +136,39 @@
           "candidateUrls": 8
         },
         {
-          "id": "mext-scholarship",
-          "label": "Japanese Government MEXT Scholarship",
-          "candidateUrls": 2
-        },
-        {
-          "id": "orange-tulip",
-          "label": "Orange Tulip Scholarship (Netherlands)",
-          "candidateUrls": 8
-        },
-        {
-          "id": "vlir-uos",
-          "label": "VLIR-UOS Scholarships (Belgium)",
+          "id": "epfl-edoc",
+          "label": "EPFL Doctoral School",
           "candidateUrls": 10
         },
         {
-          "id": "oead-austria",
-          "label": "OeAD Austria – Scholarships",
+          "id": "erasmus-mundus",
+          "label": "Erasmus Mundus Catalogue",
           "candidateUrls": 10
         },
         {
-          "id": "nawa-poland",
-          "label": "NAWA Poland – Scholarships for Foreigners",
-          "candidateUrls": 8
+          "id": "eth-zurich-phd",
+          "label": "ETH Zurich Doctoral Studies",
+          "candidateUrls": 5
         },
         {
-          "id": "taiwan-scholarship",
-          "label": "Taiwan Scholarship Program",
-          "candidateUrls": 8
+          "id": "euraxess",
+          "label": "EURAXESS Jobs (PhD)",
+          "candidateUrls": 19
         },
         {
-          "id": "italian-government-scholarship",
-          "label": "Italian Government Scholarships for Foreigners",
-          "candidateUrls": 8
-        },
-        {
-          "id": "new-zealand-scholarships",
-          "label": "New Zealand International Scholarships",
-          "candidateUrls": 8
-        },
-        {
-          "id": "agence-universitaire-francophonie",
-          "label": "AUF – Bourses de la Francophonie",
+          "id": "findaphd",
+          "label": "FindAPhD (fully funded international)",
           "candidateUrls": 2
         },
         {
-          "id": "oxford-graduate",
-          "label": "University of Oxford – Graduate Scholarships",
-          "candidateUrls": 2
-        },
-        {
-          "id": "cambridge-trust",
-          "label": "Cambridge Trust – Scholarships",
-          "candidateUrls": 14
-        },
-        {
-          "id": "lse-phd",
-          "label": "LSE – Graduate Scholarships and Funding",
-          "candidateUrls": 12
-        },
-        {
-          "id": "glasgow-phd",
-          "label": "University of Glasgow – Postgraduate Scholarships",
-          "candidateUrls": 2
-        },
-        {
-          "id": "leeds-phd",
-          "label": "University of Leeds – PhD Scholarships",
-          "candidateUrls": 2
-        },
-        {
-          "id": "sheffield-phd",
-          "label": "University of Sheffield – Postgraduate Research Funding",
-          "candidateUrls": 12
-        },
-        {
-          "id": "southampton-phd",
-          "label": "University of Southampton – Postgraduate Funding",
-          "candidateUrls": 2
-        },
-        {
-          "id": "nottingham-phd",
-          "label": "University of Nottingham – Postgraduate Funding",
-          "candidateUrls": 12
-        },
-        {
-          "id": "bath-phd",
-          "label": "University of Bath – Postgraduate Scholarships",
+          "id": "fulbright",
+          "label": "Fulbright Foreign Student Program",
           "candidateUrls": 10
         },
         {
-          "id": "lund-phd",
-          "label": "Lund University – Scholarships and PhD",
-          "candidateUrls": 12
-        },
-        {
-          "id": "stockholm-phd",
-          "label": "Stockholm University – PhD Programmes",
-          "candidateUrls": 2
-        },
-        {
-          "id": "groningen-phd",
-          "label": "University of Groningen – PhD Programmes",
-          "candidateUrls": 12
+          "id": "gates-cambridge",
+          "label": "Gates Cambridge",
+          "candidateUrls": 6
         },
         {
           "id": "ghent-phd",
@@ -495,23 +176,38 @@
           "candidateUrls": 2
         },
         {
-          "id": "wageningen-phd",
-          "label": "Wageningen University – PhD Programme",
+          "id": "gks",
+          "label": "Global Korea Scholarship",
           "candidateUrls": 10
         },
         {
-          "id": "tu-eindhoven-phd",
-          "label": "TU Eindhoven – PhD Positions",
+          "id": "glasgow-phd",
+          "label": "University of Glasgow – Postgraduate Scholarships",
+          "candidateUrls": 2
+        },
+        {
+          "id": "goi-ies",
+          "label": "Government of Ireland International Education Scholarships",
           "candidateUrls": 10
         },
         {
-          "id": "kth-phd",
-          "label": "KTH Royal Institute of Technology – PhD",
+          "id": "groningen-phd",
+          "label": "University of Groningen – PhD Programmes",
+          "candidateUrls": 12
+        },
+        {
+          "id": "hbku",
+          "label": "HBKU Admissions",
           "candidateUrls": 10
         },
         {
-          "id": "postech-phd",
-          "label": "POSTECH – International Graduate Scholarships",
+          "id": "heidelberg-phd",
+          "label": "Heidelberg University – International Scholars",
+          "candidateUrls": 10
+        },
+        {
+          "id": "hkpfs",
+          "label": "Hong Kong PhD Fellowship Scheme (HKPFS)",
           "candidateUrls": 2
         },
         {
@@ -525,13 +221,338 @@
           "candidateUrls": 2
         },
         {
-          "id": "unsw-scholarships",
-          "label": "UNSW Sydney – Research Scholarships",
+          "id": "imperial-phd",
+          "label": "Imperial College London – Graduate Scholarships",
+          "candidateUrls": 12
+        },
+        {
+          "id": "inomics-phd",
+          "label": "Inomics – PhD Positions and Scholarships",
           "candidateUrls": 2
+        },
+        {
+          "id": "isdb",
+          "label": "Islamic Development Bank Scholarships",
+          "candidateUrls": 6
+        },
+        {
+          "id": "italian-government-scholarship",
+          "label": "Italian Government Scholarships for Foreigners",
+          "candidateUrls": 8
+        },
+        {
+          "id": "jj-wbgsp",
+          "label": "Joint Japan/World Bank Graduate Scholarship Program",
+          "candidateUrls": 4
+        },
+        {
+          "id": "jobs-ac-uk",
+          "label": "jobs.ac.uk – Funded PhD Studentships",
+          "candidateUrls": 28
+        },
+        {
+          "id": "kaist-phd",
+          "label": "KAIST – Graduate Scholarships",
+          "candidateUrls": 10
+        },
+        {
+          "id": "kaust",
+          "label": "KAUST Study",
+          "candidateUrls": 10
+        },
+        {
+          "id": "kcl-phd",
+          "label": "King's College London – Graduate Scholarships",
+          "candidateUrls": 10
+        },
+        {
+          "id": "khalifa",
+          "label": "Khalifa University Admissions",
+          "candidateUrls": 10
+        },
+        {
+          "id": "knight-hennessy",
+          "label": "Knight-Hennessy Scholars",
+          "candidateUrls": 10
+        },
+        {
+          "id": "kth-phd",
+          "label": "KTH Royal Institute of Technology – PhD",
+          "candidateUrls": 10
+        },
+        {
+          "id": "ku-leuven-phd",
+          "label": "KU Leuven – Doctoral Fellowships",
+          "candidateUrls": 2
+        },
+        {
+          "id": "leeds-phd",
+          "label": "University of Leeds – PhD Scholarships",
+          "candidateUrls": 2
+        },
+        {
+          "id": "leiden-phd",
+          "label": "Leiden University – PhD Scholarships",
+          "candidateUrls": 2
+        },
+        {
+          "id": "lse-phd",
+          "label": "LSE – Graduate Scholarships and Funding",
+          "candidateUrls": 12
+        },
+        {
+          "id": "lund-phd",
+          "label": "Lund University – Scholarships and PhD",
+          "candidateUrls": 12
+        },
+        {
+          "id": "manchester-phd",
+          "label": "University of Manchester – Doctoral Scholarships",
+          "candidateUrls": 12
+        },
+        {
+          "id": "master-mind",
+          "label": "Master Mind Scholarship",
+          "candidateUrls": 6
+        },
+        {
+          "id": "mbzuai",
+          "label": "MBZUAI Admissions",
+          "candidateUrls": 2
+        },
+        {
+          "id": "mccall-macbain",
+          "label": "McCall MacBain Scholars",
+          "candidateUrls": 10
         },
         {
           "id": "melbourne-scholarships",
           "label": "University of Melbourne – Scholarships",
+          "candidateUrls": 2
+        },
+        {
+          "id": "mext-scholarship",
+          "label": "Japanese Government MEXT Scholarship",
+          "candidateUrls": 2
+        },
+        {
+          "id": "mit-graduate",
+          "label": "MIT – Graduate Fellowships and Funding",
+          "candidateUrls": 8
+        },
+        {
+          "id": "monash-scholarships",
+          "label": "Monash University – Graduate Research Scholarships",
+          "candidateUrls": 2
+        },
+        {
+          "id": "mpi-imprs",
+          "label": "Max Planck IMPRS PhD Programs",
+          "candidateUrls": 10
+        },
+        {
+          "id": "msca",
+          "label": "Marie Skłodowska-Curie Actions (MSCA)",
+          "candidateUrls": 7
+        },
+        {
+          "id": "nature-careers",
+          "label": "Nature Careers PhD positions",
+          "candidateUrls": 18
+        },
+        {
+          "id": "nawa-poland",
+          "label": "NAWA Poland – Scholarships for Foreigners",
+          "candidateUrls": 8
+        },
+        {
+          "id": "new-zealand-scholarships",
+          "label": "New Zealand International Scholarships",
+          "candidateUrls": 8
+        },
+        {
+          "id": "nottingham-phd",
+          "label": "University of Nottingham – Postgraduate Funding",
+          "candidateUrls": 12
+        },
+        {
+          "id": "ntu-phd",
+          "label": "Nanyang Technological University – Research Scholarships",
+          "candidateUrls": 10
+        },
+        {
+          "id": "nus-phd",
+          "label": "National University of Singapore – Research Scholarships",
+          "candidateUrls": 10
+        },
+        {
+          "id": "oead-austria",
+          "label": "OeAD Austria – Scholarships",
+          "candidateUrls": 10
+        },
+        {
+          "id": "opportunities-corners",
+          "label": "Opportunities Corners",
+          "candidateUrls": 10
+        },
+        {
+          "id": "opportunitydesk",
+          "label": "Opportunity Desk – Scholarships",
+          "candidateUrls": 2
+        },
+        {
+          "id": "orange-tulip",
+          "label": "Orange Tulip Scholarship (Netherlands)",
+          "candidateUrls": 8
+        },
+        {
+          "id": "oslo-phd",
+          "label": "University of Oslo – PhD Positions",
+          "candidateUrls": 3
+        },
+        {
+          "id": "oxford-graduate",
+          "label": "University of Oxford – Graduate Scholarships",
+          "candidateUrls": 2
+        },
+        {
+          "id": "phdportal",
+          "label": "PhDportal.eu – Funded International PhDs",
+          "candidateUrls": 3
+        },
+        {
+          "id": "postech-phd",
+          "label": "POSTECH – International Graduate Scholarships",
+          "candidateUrls": 2
+        },
+        {
+          "id": "princeton-graduate",
+          "label": "Princeton Graduate School – Fellowships",
+          "candidateUrls": 10
+        },
+        {
+          "id": "qatar-university",
+          "label": "Qatar University Graduate Admissions",
+          "candidateUrls": 10
+        },
+        {
+          "id": "research-professional",
+          "label": "Scholarships.eu – PhD Scholarships",
+          "candidateUrls": 2
+        },
+        {
+          "id": "rhodes",
+          "label": "Rhodes Scholarships",
+          "candidateUrls": 10
+        },
+        {
+          "id": "rotary-peace",
+          "label": "Rotary Peace Fellowships",
+          "candidateUrls": 4
+        },
+        {
+          "id": "scholars4dev",
+          "label": "Scholars4Dev",
+          "candidateUrls": 10
+        },
+        {
+          "id": "scholarship-positions",
+          "label": "ScholarshipPositions – Fully Funded",
+          "candidateUrls": 2
+        },
+        {
+          "id": "scholarship-roar",
+          "label": "Scholarship Roar",
+          "candidateUrls": 10
+        },
+        {
+          "id": "scholarshipdb",
+          "label": "ScholarshipDB PhD fellowships",
+          "candidateUrls": 1
+        },
+        {
+          "id": "schwarzman-scholars",
+          "label": "Schwarzman Scholars",
+          "candidateUrls": 8
+        },
+        {
+          "id": "sheffield-phd",
+          "label": "University of Sheffield – Postgraduate Research Funding",
+          "candidateUrls": 12
+        },
+        {
+          "id": "southampton-phd",
+          "label": "University of Southampton – Postgraduate Funding",
+          "candidateUrls": 2
+        },
+        {
+          "id": "stipendium-hungaricum",
+          "label": "Stipendium Hungaricum",
+          "candidateUrls": 10
+        },
+        {
+          "id": "stockholm-phd",
+          "label": "Stockholm University – PhD Programmes",
+          "candidateUrls": 2
+        },
+        {
+          "id": "swedish-institute",
+          "label": "Swedish Institute Scholarships",
+          "candidateUrls": 10
+        },
+        {
+          "id": "swiss-government-excellence",
+          "label": "Swiss Government Excellence Scholarships",
+          "candidateUrls": 3
+        },
+        {
+          "id": "sydney",
+          "label": "University of Sydney Scholarships",
+          "candidateUrls": 6
+        },
+        {
+          "id": "taiwan-scholarship",
+          "label": "Taiwan Scholarship Program",
+          "candidateUrls": 8
+        },
+        {
+          "id": "toronto-graduate",
+          "label": "University of Toronto – Graduate Funding",
+          "candidateUrls": 12
+        },
+        {
+          "id": "tu-eindhoven-phd",
+          "label": "TU Eindhoven – PhD Positions",
+          "candidateUrls": 10
+        },
+        {
+          "id": "tum-phd",
+          "label": "Technical University of Munich – Doctoral Positions",
+          "candidateUrls": 3
+        },
+        {
+          "id": "turkiye-scholarships",
+          "label": "Türkiye Scholarships",
+          "candidateUrls": 15
+        },
+        {
+          "id": "ubc-graduate",
+          "label": "University of British Columbia – Graduate Scholarships",
+          "candidateUrls": 12
+        },
+        {
+          "id": "ucl-phd",
+          "label": "UCL Graduate Scholarships",
+          "candidateUrls": 2
+        },
+        {
+          "id": "ukri-funding",
+          "label": "UKRI Funding Finder – PhD Studentships",
+          "candidateUrls": 18
+        },
+        {
+          "id": "unsw-scholarships",
+          "label": "UNSW Sydney – Research Scholarships",
           "candidateUrls": 2
         },
         {
@@ -540,29 +561,34 @@
           "candidateUrls": 12
         },
         {
-          "id": "scholarship-positions",
-          "label": "ScholarshipPositions – Fully Funded",
-          "candidateUrls": 2
+          "id": "vlir-uos",
+          "label": "VLIR-UOS Scholarships (Belgium)",
+          "candidateUrls": 10
         },
         {
-          "id": "opportunitydesk",
-          "label": "Opportunity Desk – Scholarships",
-          "candidateUrls": 2
+          "id": "wageningen-phd",
+          "label": "Wageningen University – PhD Programme",
+          "candidateUrls": 10
         },
         {
-          "id": "academic-transfer",
-          "label": "Academic Transfer – PhD Positions (Netherlands)",
-          "candidateUrls": 22
+          "id": "warwick-phd",
+          "label": "University of Warwick – Postgraduate Funding",
+          "candidateUrls": 10
         },
         {
-          "id": "inomics-phd",
-          "label": "Inomics – PhD Positions and Scholarships",
-          "candidateUrls": 2
+          "id": "wemakescholars",
+          "label": "WeMakeScholars",
+          "candidateUrls": 10
         },
         {
-          "id": "hkpfs",
-          "label": "Hong Kong PhD Fellowship Scheme (HKPFS)",
-          "candidateUrls": 2
+          "id": "yale-graduate",
+          "label": "Yale Graduate School of Arts & Sciences – Funding",
+          "candidateUrls": 10
+        },
+        {
+          "id": "yenching-academy",
+          "label": "Yenching Academy",
+          "candidateUrls": 5
         }
       ]
     }
@@ -794,6 +820,60 @@
       "rolledOver": false
     },
     {
+      "id": "8f5546b4fbc4",
+      "sourceId": "ntu-phd",
+      "title": "Nanyang President's Graduate Scholarship – NTU Singapore",
+      "institution": "Nanyang Technological University",
+      "country": "Singapore",
+      "region": "Asia",
+      "location": "Singapore",
+      "degreeLevel": "PhD",
+      "fields": "",
+      "funding": "full",
+      "coverage": [
+        "tuition",
+        "stipend"
+      ],
+      "benefits": "*Revised overseas conference allowance with effect from April 2026 This award also covers the annual tuition fee.",
+      "eligibility": "All nationalities are eligible for the scholarship.",
+      "iraqEligible": true,
+      "summary": "The Nanyang President's Graduate Scholarship (NPGS) is your entry to a leading research career through a full-time PhD programme at NTU. Find out how to apply.",
+      "criteria": [
+        "All nationalities are eligible for the scholarship.",
+        "2International Students must perform teaching/ laboratory supervision duties to fulfil the requirements of the Graduate Assistantship Programme (GAP)."
+      ],
+      "requirements": [
+        "All nationalities are eligible for the scholarship.",
+        "2International Students must perform teaching/ laboratory supervision duties to fulfil the requirements of the Graduate Assistantship Programme (GAP)."
+      ],
+      "url": "https://www.ntu.edu.sg/admissions/graduate/financialmatters/scholarships/npgs",
+      "applyUrl": "https://gradadmissions.ntu.edu.sg/apply/",
+      "opensIso": "",
+      "deadlineIso": "2026-12-30",
+      "deadlineType": "estimated",
+      "deadlineLabel": "",
+      "deadlineNote": "",
+      "cycle": {
+        "opens": "08-01",
+        "closes": "11-30"
+      },
+      "statusHint": "",
+      "sourceType": "official",
+      "sourceName": "Nanyang Technological University – Research Scholarships",
+      "verified": false,
+      "firstSeenAt": "2026-12-10T18:27:02.918Z",
+      "lastSeenAt": "2026-12-10T18:27:02.918Z",
+      "score": 21,
+      "status": "open",
+      "applicationStatus": "Open",
+      "applicationStatusCode": "open",
+      "deadline": "Closes ~30 Dec 2026",
+      "nextDeadlineIso": "2026-12-30",
+      "nextOpensIso": "",
+      "estimated": true,
+      "rolledOver": false
+    },
+    {
       "id": "kaust-fellowship",
       "sourceId": "kaust",
       "title": "KAUST Fellowship",
@@ -841,7 +921,8 @@
       "nextDeadlineIso": "2027-01-03",
       "nextOpensIso": "2026-09-28",
       "estimated": false,
-      "rolledOver": false
+      "rolledOver": false,
+      "lastCrawledAt": "2026-12-10T18:27:02.918Z"
     },
     {
       "id": "cambridge-international",
@@ -889,7 +970,8 @@
       "nextDeadlineIso": "2027-01-06",
       "nextOpensIso": "",
       "estimated": false,
-      "rolledOver": false
+      "rolledOver": false,
+      "lastCrawledAt": "2026-12-10T18:27:02.918Z"
     },
     {
       "id": "gates-cambridge",
@@ -940,7 +1022,8 @@
       "nextDeadlineIso": "2027-01-06",
       "nextOpensIso": "",
       "estimated": false,
-      "rolledOver": false
+      "rolledOver": false,
+      "lastCrawledAt": "2026-12-10T18:27:02.918Z"
     },
     {
       "id": "isdb-scholarships",
@@ -1041,6 +1124,105 @@
       "rolledOver": false
     },
     {
+      "id": "yenching-academy",
+      "sourceId": "yenching-academy",
+      "title": "Yenching Academy Fellowship",
+      "institution": "Peking University",
+      "country": "China",
+      "region": "Asia",
+      "location": "Beijing, China",
+      "degreeLevel": "Master's",
+      "fields": "China Studies (interdisciplinary)",
+      "funding": "full",
+      "coverage": [
+        "tuition",
+        "stipend",
+        "travel",
+        "housing",
+        "insurance"
+      ],
+      "benefits": "Tuition fees, on-campus accommodation, a monthly living stipend, medical insurance and one round-trip international airfare.",
+      "eligibility": "Outstanding graduates from all countries; around three-quarters of each cohort are international students.",
+      "iraqEligible": true,
+      "summary": "A fully funded interdisciplinary master's in China Studies at Peking University.",
+      "criteria": [
+        "A bachelor's degree by the start of the programme.",
+        "Interviews are held after the deadline."
+      ],
+      "requirements": [],
+      "url": "https://yenchingacademy.pku.edu.cn/ADMISSIONS.htm",
+      "applyUrl": "https://yenchingacademy.pku.edu.cn/ADMISSIONS.htm",
+      "opensIso": "2026-09-01",
+      "deadlineIso": "2027-01-08",
+      "deadlineType": "confirmed",
+      "deadlineLabel": "",
+      "deadlineNote": "Deadline auto-detected on the official page (2026-12-10). Double-check before applying.",
+      "cycle": {
+        "opens": "09-01",
+        "closes": "11-30"
+      },
+      "sourceType": "curated",
+      "sourceName": "Curated and verified",
+      "verified": true,
+      "verifiedAt": "2026-12-10",
+      "status": "open",
+      "applicationStatus": "Open",
+      "applicationStatusCode": "open",
+      "deadline": "Closes 8 Jan 2027",
+      "nextDeadlineIso": "2027-01-08",
+      "nextOpensIso": "2026-09-01",
+      "estimated": false,
+      "rolledOver": false,
+      "lastCrawledAt": "2026-12-10T18:27:02.918Z",
+      "deadlineSource": "crawler"
+    },
+    {
+      "id": "cc48371be308",
+      "sourceId": "jobs-ac-uk",
+      "title": "50 fully funded 4-year EPSRC PhD Studentships in Engineering and Physical Sciences at UCL",
+      "institution": "jobs.ac.uk",
+      "country": "United Kingdom",
+      "region": "United Kingdom",
+      "location": "United Kingdom",
+      "degreeLevel": "PhD",
+      "fields": "",
+      "funding": "partial",
+      "coverage": [
+        "stipend"
+      ],
+      "benefits": "Approximately 50 fully funded, 4-year studentships starting in October 2027 Part-time study at a minimum of 50% full-time equivalent, with the studentship duration and stipend adjusted pro-rata UELA studentships are open to both Home and International students.",
+      "eligibility": "Approximately 50 fully funded, 4-year studentships starting in October 2027 Part-time study at a minimum of 50% full-time equivalent, with the studentship duration and stipend adjusted pro-rata UELA studentships are open to both Home and International students.",
+      "iraqEligible": null,
+      "summary": "Start your UK &amp; international job search for academic jobs, research jobs, science jobs and managerial jobs in leading universities and top global employers.",
+      "criteria": [
+        "Approximately 50 fully funded, 4-year studentships starting in October 2027 Part-time study at a minimum of 50% full-time equivalent, with the studentship duration and stipend adjusted pro-rata UELA studentships are open to both Home and International students."
+      ],
+      "requirements": [],
+      "url": "https://www.jobs.ac.uk/job/DTA190/50-fully-funded-4-year-epsrc-phd-studentships-in-engineering-and-physical-sciences",
+      "applyUrl": "https://www.jobs.ac.uk/job/DTA190/50-fully-funded-4-year-epsrc-phd-studentships-in-engineering-and-physical-sciences",
+      "opensIso": "",
+      "deadlineIso": "2027-01-08",
+      "deadlineType": "confirmed",
+      "deadlineLabel": "",
+      "deadlineNote": "",
+      "cycle": null,
+      "statusHint": "",
+      "sourceType": "directory",
+      "sourceName": "jobs.ac.uk – Funded PhD Studentships",
+      "verified": false,
+      "firstSeenAt": "2026-12-10T18:27:02.918Z",
+      "lastSeenAt": "2026-12-10T18:27:02.918Z",
+      "score": 19,
+      "status": "open",
+      "applicationStatus": "Open",
+      "applicationStatusCode": "open",
+      "deadline": "Closes 8 Jan 2027",
+      "nextDeadlineIso": "2027-01-08",
+      "nextOpensIso": "",
+      "estimated": false,
+      "rolledOver": false
+    },
+    {
       "id": "stipendium-hungaricum",
       "sourceId": "stipendium-hungaricum",
       "title": "Stipendium Hungaricum",
@@ -1089,6 +1271,53 @@
       "nextOpensIso": "2026-11-16",
       "estimated": true,
       "rolledOver": false
+    },
+    {
+      "id": "warwick-chancellors",
+      "sourceId": "warwick-phd",
+      "title": "Warwick Chancellor's International Scholarships",
+      "institution": "University of Warwick",
+      "country": "United Kingdom",
+      "region": "United Kingdom",
+      "location": "Coventry, UK",
+      "degreeLevel": "PhD",
+      "fields": "Any subject",
+      "funding": "full",
+      "coverage": [
+        "tuition",
+        "stipend"
+      ],
+      "benefits": "Full academic fees plus a tax-free maintenance stipend.",
+      "eligibility": "International and EU applicants to a full-time PhD at Warwick, nominated by their department.",
+      "iraqEligible": true,
+      "summary": "Warwick's top doctoral awards for international students, run as an annual competition through academic departments.",
+      "criteria": [
+        "Apply for your PhD and ask your department to nominate you.",
+        "Offers are released around early March."
+      ],
+      "requirements": [],
+      "url": "https://warwick.ac.uk/services/dc/schols_fund/scholarships_and_funding/chancellors-international/",
+      "applyUrl": "https://warwick.ac.uk/services/dc/schols_fund/scholarships_and_funding/chancellors-international/",
+      "opensIso": "",
+      "deadlineIso": "2027-01-19",
+      "deadlineType": "confirmed",
+      "deadlineLabel": "",
+      "deadlineNote": "Deadline auto-detected on the official page (2026-12-10). Double-check before applying.",
+      "cycle": null,
+      "sourceType": "curated",
+      "sourceName": "Curated and verified",
+      "verified": true,
+      "verifiedAt": "2026-12-10",
+      "status": "open",
+      "applicationStatus": "Open",
+      "applicationStatusCode": "open",
+      "deadline": "Closes 19 Jan 2027",
+      "nextDeadlineIso": "2027-01-19",
+      "nextOpensIso": "",
+      "estimated": false,
+      "rolledOver": false,
+      "lastCrawledAt": "2026-12-10T18:27:02.918Z",
+      "deadlineSource": "crawler"
     },
     {
       "id": "clarendon",
@@ -1281,7 +1510,8 @@
       "nextDeadlineIso": "2027-02-01",
       "nextOpensIso": "2026-10-01",
       "estimated": true,
-      "rolledOver": false
+      "rolledOver": false,
+      "lastCrawledAt": "2026-12-10T18:27:02.918Z"
     },
     {
       "id": "vlir-uos-icp",
@@ -1379,7 +1609,8 @@
       "nextDeadlineIso": "2027-02-02",
       "nextOpensIso": "",
       "estimated": false,
-      "rolledOver": false
+      "rolledOver": false,
+      "lastCrawledAt": "2026-12-10T18:27:02.918Z"
     },
     {
       "id": "swedish-institute-sisgp",
@@ -1429,7 +1660,8 @@
       "nextDeadlineIso": "2027-02-24",
       "nextOpensIso": "2026-10-16",
       "estimated": true,
-      "rolledOver": false
+      "rolledOver": false,
+      "lastCrawledAt": "2026-12-10T18:27:02.918Z"
     },
     {
       "id": "monash-graduate",
@@ -1524,7 +1756,8 @@
       "nextDeadlineIso": "2027-03-01",
       "nextOpensIso": "",
       "estimated": false,
-      "rolledOver": false
+      "rolledOver": false,
+      "lastCrawledAt": "2026-12-10T18:27:02.918Z"
     },
     {
       "id": "master-mind-flanders",
@@ -1572,7 +1805,8 @@
       "nextDeadlineIso": "2027-03-15",
       "nextOpensIso": "",
       "estimated": false,
-      "rolledOver": false
+      "rolledOver": false,
+      "lastCrawledAt": "2026-12-10T18:27:02.918Z"
     },
     {
       "id": "chinese-government-csc",
@@ -1621,6 +1855,57 @@
       "deadline": "Set by embassies and universities (mostly Dec–Apr)",
       "nextDeadlineIso": "2027-04-15",
       "nextOpensIso": "2026-12-01",
+      "estimated": true,
+      "rolledOver": false
+    },
+    {
+      "id": "35e8f02c7b98",
+      "sourceId": "wageningen-phd",
+      "title": "Master's scholarships: find funding for your study",
+      "institution": "Wageningen University & Research",
+      "country": "Netherlands",
+      "region": "Europe",
+      "location": "Wageningen, Netherlands",
+      "degreeLevel": "Master's",
+      "fields": "",
+      "funding": "",
+      "coverage": [],
+      "benefits": "The NL Scholarship is not a full scholarship and cannot be used to meet WUR's payment requirements for your MSc intake.",
+      "eligibility": "Wageningen University aims to attract talented international students to its international classroom by offering several scholarship opportunities.",
+      "iraqEligible": null,
+      "summary": "Wageningen University offers scholarships for talented international students to study a master's programme. Find out which scholarships you can apply for.",
+      "criteria": [
+        "Wageningen University aims to attract talented international students to its international classroom by offering several scholarship opportunities.",
+        "The NL Scholarship is not a full scholarship and cannot be used to meet WUR's payment requirements for your MSc intake.",
+        "It is intended for talented international students from selected countries outside the European Economic Area (EEA) who wish to pursue a master's degree in the Netherlands.",
+        "The selection of eligible countries is based on our aim to foster a diverse and well-balanced international student community and to strengthen geographical representation within our international classroom."
+      ],
+      "requirements": [
+        "The NL Scholarship is not a full scholarship and cannot be used to meet WUR's payment requirements for your MSc intake.",
+        "It is intended for talented international students from selected countries outside the European Economic Area (EEA) who wish to pursue a master's degree in the Netherlands.",
+        "The selection of eligible countries is based on our aim to foster a diverse and well-balanced international student community and to strengthen geographical representation within our international classroom."
+      ],
+      "url": "https://www.wur.nl/en/education/master/study-expenses-masters/scholarships",
+      "applyUrl": "https://www.wur.nl/en/education/master/application-admission-masters/apply-masters-programme",
+      "opensIso": "",
+      "deadlineIso": "2027-05-01",
+      "deadlineType": "estimated",
+      "deadlineLabel": "",
+      "deadlineNote": "",
+      "cycle": null,
+      "statusHint": "",
+      "sourceType": "official",
+      "sourceName": "Wageningen University – PhD Programme",
+      "verified": false,
+      "firstSeenAt": "2026-12-10T18:27:02.918Z",
+      "lastSeenAt": "2026-12-10T18:27:02.918Z",
+      "score": 21,
+      "status": "open",
+      "applicationStatus": "Open",
+      "applicationStatusCode": "open",
+      "deadline": "Closes ~1 May 2027",
+      "nextDeadlineIso": "2027-05-01",
+      "nextOpensIso": "",
       "estimated": true,
       "rolledOver": false
     },
@@ -1677,6 +1962,55 @@
       "nextDeadlineIso": "2027-06-01",
       "nextOpensIso": "2026-12-02",
       "estimated": true,
+      "rolledOver": false
+    },
+    {
+      "id": "320ffcadfd04",
+      "sourceId": "jobs-ac-uk",
+      "title": "Northeastern University London Fully Funded PhD Scholarship in Computer Science – Reliable Quantum Statistics at Northeastern University London",
+      "institution": "jobs.ac.uk",
+      "country": "United Kingdom",
+      "region": "United Kingdom",
+      "location": "United Kingdom",
+      "degreeLevel": "PhD",
+      "fields": "",
+      "funding": "partial",
+      "coverage": [
+        "stipend"
+      ],
+      "benefits": "Each scholarship is fully-funded for three and a half years (UKRI rates) and includes fees, an annual stipend, an additional London allowance and associated costs, such as training.",
+      "eligibility": "Northeastern University London Fully Funded PhD Scholarship in Computer Science Northeastern University London Fully Funded PhD Scholarship in Computer Science - Reliable Quantum Statistics Funded PhD Project (UK or International Students) UK Students, EU Students, International Students Funding provider:",
+      "iraqEligible": null,
+      "summary": "Start your UK &amp; international job search for academic jobs, research jobs, science jobs and managerial jobs in leading universities and top global employers.",
+      "criteria": [
+        "Northeastern University London Fully Funded PhD Scholarship in Computer Science Northeastern University London Fully Funded PhD Scholarship in Computer Science - Reliable Quantum Statistics Funded PhD Project (UK or International Students) UK Students, EU Students, International Students Funding provider:",
+        "Master’s degree in a relevant subject (optional) Aligned programme of study:"
+      ],
+      "requirements": [
+        "Master’s degree in a relevant subject (optional) Aligned programme of study:"
+      ],
+      "url": "https://www.jobs.ac.uk/job/DSZ158/northeastern-university-london-fully-funded-phd-scholarship-in-computer-science-reliable-quantum-statistics",
+      "applyUrl": "https://www.jobs.ac.uk/job/DSZ158/northeastern-university-london-fully-funded-phd-scholarship-in-computer-science-reliable-quantum-statistics",
+      "opensIso": "",
+      "deadlineIso": "",
+      "deadlineType": "",
+      "deadlineLabel": "",
+      "deadlineNote": "",
+      "cycle": null,
+      "statusHint": "open",
+      "sourceType": "directory",
+      "sourceName": "jobs.ac.uk – Funded PhD Studentships",
+      "verified": false,
+      "firstSeenAt": "2026-12-10T18:27:02.918Z",
+      "lastSeenAt": "2026-12-10T18:27:02.918Z",
+      "score": 18,
+      "status": "open",
+      "applicationStatus": "Open",
+      "applicationStatusCode": "open",
+      "deadline": "Open now",
+      "nextDeadlineIso": "",
+      "nextOpensIso": "",
+      "estimated": false,
       "rolledOver": false
     },
     {
@@ -1860,7 +2194,8 @@
       "nextDeadlineIso": "2027-02-20",
       "nextOpensIso": "2027-01-10",
       "estimated": true,
-      "rolledOver": false
+      "rolledOver": false,
+      "lastCrawledAt": "2026-12-10T18:27:02.918Z"
     },
     {
       "id": "jj-wbgsp",
@@ -2007,7 +2342,8 @@
       "nextDeadlineIso": "2027-03-15",
       "nextOpensIso": "2027-02-10",
       "estimated": true,
-      "rolledOver": false
+      "rolledOver": false,
+      "lastCrawledAt": "2026-12-10T18:27:02.918Z"
     },
     {
       "id": "fulbright-iraq",
@@ -2207,7 +2543,8 @@
       "nextDeadlineIso": "2027-09-09",
       "nextOpensIso": "2027-04-15",
       "estimated": true,
-      "rolledOver": true
+      "rolledOver": true,
+      "lastCrawledAt": "2026-12-10T18:27:02.918Z"
     },
     {
       "id": "mccall-macbain",
@@ -2255,7 +2592,8 @@
       "nextDeadlineIso": "2027-09-23",
       "nextOpensIso": "2027-06-01",
       "estimated": true,
-      "rolledOver": true
+      "rolledOver": true,
+      "lastCrawledAt": "2026-12-10T18:27:02.918Z"
     },
     {
       "id": "rhodes",
@@ -2305,7 +2643,8 @@
       "nextDeadlineIso": "2027-10-01",
       "nextOpensIso": "2027-06-01",
       "estimated": true,
-      "rolledOver": false
+      "rolledOver": false,
+      "lastCrawledAt": "2026-12-10T18:27:02.918Z"
     },
     {
       "id": "chevening",
@@ -2404,7 +2743,8 @@
       "nextDeadlineIso": "2027-10-06",
       "nextOpensIso": "2027-06-01",
       "estimated": true,
-      "rolledOver": true
+      "rolledOver": true,
+      "lastCrawledAt": "2026-12-10T18:27:02.918Z"
     },
     {
       "id": "daad-study-scholarships",
@@ -2600,7 +2940,8 @@
       "nextDeadlineIso": "2027-11-30",
       "nextOpensIso": "2027-10-01",
       "estimated": true,
-      "rolledOver": false
+      "rolledOver": false,
+      "lastCrawledAt": "2026-12-10T18:27:02.918Z"
     },
     {
       "id": "swiss-government-excellence",
@@ -2651,58 +2992,65 @@
       "nextDeadlineIso": "2027-11-30",
       "nextOpensIso": "2027-08-20",
       "estimated": true,
-      "rolledOver": false
+      "rolledOver": false,
+      "lastCrawledAt": "2026-12-10T18:27:02.918Z"
     },
     {
-      "id": "yenching-academy",
-      "sourceId": "yenching-academy",
-      "title": "Yenching Academy Fellowship",
-      "institution": "Peking University",
-      "country": "China",
+      "id": "e0c01315b339",
+      "sourceId": "ntu-phd",
+      "title": "NTU Research Scholarship – NTU Singapore",
+      "institution": "Nanyang Technological University",
+      "country": "Singapore",
       "region": "Asia",
-      "location": "Beijing, China",
-      "degreeLevel": "Master's",
-      "fields": "China Studies (interdisciplinary)",
+      "location": "Singapore",
+      "degreeLevel": "PhD",
+      "fields": "",
       "funding": "full",
       "coverage": [
         "tuition",
-        "stipend",
-        "travel",
-        "housing",
-        "insurance"
+        "stipend"
       ],
-      "benefits": "Tuition fees, on-campus accommodation, a monthly living stipend, medical insurance and one round-trip international airfare.",
-      "eligibility": "Outstanding graduates from all countries; around three-quarters of each cohort are international students.",
-      "iraqEligible": true,
-      "summary": "A fully funded interdisciplinary master's in China Studies at Peking University.",
+      "benefits": "In addition to the monthly stipend, the award also covers the annual tuition fee.",
+      "eligibility": "2International Students must perform teaching/ laboratory supervision duties to fulfil the requirements of the Graduate Assistantship Programme (GAP).",
+      "iraqEligible": null,
+      "summary": "Find out if you are eligible for an NTU Research Scholarship, awarded to outstanding graduate students for research and discover how to apply here.",
       "criteria": [
-        "A bachelor's degree by the start of the programme.",
-        "Interviews are held after the deadline."
+        "2International Students must perform teaching/ laboratory supervision duties to fulfil the requirements of the Graduate Assistantship Programme (GAP).",
+        "Interested candidates should indicate their interest in the Scholarship in their application for admission.",
+        "You are eligible for this scholarship if you are a local or international student seeking admission as a full-time candidate pursuing a Graduate Research programme at NTU.",
+        "Qualifying Examination/Confirmation, he/she may be eligible for an additional stipend of up to $500 per month."
       ],
-      "requirements": [],
-      "url": "https://yenchingacademy.pku.edu.cn/ADMISSIONS.htm",
-      "applyUrl": "https://yenchingacademy.pku.edu.cn/ADMISSIONS.htm",
-      "opensIso": "2026-09-01",
-      "deadlineIso": "2026-11-30",
-      "deadlineType": "confirmed",
+      "requirements": [
+        "Interested candidates should indicate their interest in the Scholarship in their application for admission.",
+        "You are eligible for this scholarship if you are a local or international student seeking admission as a full-time candidate pursuing a Graduate Research programme at NTU.",
+        "Qualifying Examination/Confirmation, he/she may be eligible for an additional stipend of up to $500 per month."
+      ],
+      "url": "https://www.ntu.edu.sg/admissions/graduate/financialmatters/scholarships/rss",
+      "applyUrl": "https://gradadmissions.ntu.edu.sg/apply",
+      "opensIso": "",
+      "deadlineIso": "",
+      "deadlineType": "estimated",
       "deadlineLabel": "",
-      "deadlineNote": "The international deadline for the 2027 cohort was 30 Nov 2026. Applicants from Hong Kong, Macao and Taiwan: 8 Jan 2027.",
+      "deadlineNote": "Dates estimated from previous application cycles.",
       "cycle": {
-        "opens": "09-01",
+        "opens": "08-01",
         "closes": "11-30"
       },
-      "sourceType": "curated",
-      "sourceName": "Curated and verified",
-      "verified": true,
-      "verifiedAt": "2026-12-10",
+      "statusHint": "",
+      "sourceType": "official",
+      "sourceName": "Nanyang Technological University – Research Scholarships",
+      "verified": false,
+      "firstSeenAt": "2026-12-10T18:27:02.918Z",
+      "lastSeenAt": "2026-12-10T18:27:02.918Z",
+      "score": 18,
       "status": "upcoming",
       "applicationStatus": "Upcoming",
       "applicationStatusCode": "upcoming",
-      "deadline": "Opens ~Sep 2027",
+      "deadline": "Opens ~Aug 2027",
       "nextDeadlineIso": "2027-11-30",
-      "nextOpensIso": "2027-09-01",
+      "nextOpensIso": "2027-08-01",
       "estimated": true,
-      "rolledOver": true
+      "rolledOver": false
     },
     {
       "id": "hkpfs",
@@ -2795,7 +3143,8 @@
       "nextDeadlineIso": "",
       "nextOpensIso": "",
       "estimated": false,
-      "rolledOver": false
+      "rolledOver": false,
+      "lastCrawledAt": "2026-12-10T18:27:02.918Z"
     },
     {
       "id": "nus-research-scholarship",
@@ -2883,7 +3232,8 @@
       "nextDeadlineIso": "",
       "nextOpensIso": "",
       "estimated": false,
-      "rolledOver": false
+      "rolledOver": false,
+      "lastCrawledAt": "2026-12-10T18:27:02.918Z"
     },
     {
       "id": "ubc-four-year-fellowship",
@@ -2927,7 +3277,8 @@
       "nextDeadlineIso": "",
       "nextOpensIso": "",
       "estimated": false,
-      "rolledOver": false
+      "rolledOver": false,
+      "lastCrawledAt": "2026-12-10T18:27:02.918Z"
     },
     {
       "id": "toronto-phd-funding",
@@ -2971,48 +3322,559 @@
       "nextDeadlineIso": "",
       "nextOpensIso": "",
       "estimated": false,
-      "rolledOver": false
+      "rolledOver": false,
+      "lastCrawledAt": "2026-12-10T18:27:02.918Z"
     },
     {
-      "id": "warwick-chancellors",
-      "sourceId": "warwick-phd",
-      "title": "Warwick Chancellor's International Scholarships",
-      "institution": "University of Warwick",
-      "country": "United Kingdom",
-      "region": "United Kingdom",
-      "location": "Coventry, UK",
+      "id": "ab49f54ce44d",
+      "sourceId": "nature-careers",
+      "title": "$100,000 – $149,999 jobs – PhD",
+      "institution": "Nature Careers",
+      "country": "China",
+      "region": "Asia",
+      "location": "China",
       "degreeLevel": "PhD",
-      "fields": "Any subject",
+      "fields": "",
       "funding": "full",
       "coverage": [
         "tuition",
         "stipend"
       ],
-      "benefits": "Full academic fees plus a tax-free maintenance stipend.",
-      "eligibility": "International and EU applicants to a full-time PhD at Warwick, nominated by their department.",
-      "iraqEligible": true,
-      "summary": "Warwick's top doctoral awards for international students, run as an annual competition through academic departments.",
+      "benefits": "See the official page for the funding package.",
+      "eligibility": "DUT Invites Talents From Around the World Dalian, Liaoning (CN) Annual salary:",
+      "iraqEligible": null,
+      "summary": "$100,000 - $149,999 jobs. 52 PhD jobs to view and apply for now with Nature Careers",
       "criteria": [
-        "Apply for your PhD and ask your department to nominate you.",
-        "Offers are released around early March."
+        "DUT Invites Talents From Around the World Dalian, Liaoning (CN) Annual salary:"
       ],
       "requirements": [],
-      "url": "https://warwick.ac.uk/services/dc/schols_fund/scholarships_and_funding/chancellors-international/",
-      "applyUrl": "https://warwick.ac.uk/services/dc/schols_fund/scholarships_and_funding/chancellors-international/",
+      "url": "https://www.nature.com/naturecareers/jobs/-100-000-149-999/phd/",
+      "applyUrl": "https://www.nature.com/naturecareers/jobs/-100-000-149-999/phd/",
       "opensIso": "",
       "deadlineIso": "",
-      "deadlineType": "varies",
-      "deadlineLabel": "Department deadlines, usually early–mid December",
-      "deadlineNote": "The 2027 deadline had not been published when checked; recent rounds closed in early–mid December. Offers for autumn 2027 are released on 5 Mar 2027.",
+      "deadlineType": "",
+      "deadlineLabel": "",
+      "deadlineNote": "",
       "cycle": null,
-      "sourceType": "curated",
-      "sourceName": "Curated and verified",
-      "verified": true,
-      "verifiedAt": "2026-12-10",
+      "statusHint": "",
+      "sourceType": "directory",
+      "sourceName": "Nature Careers PhD positions",
+      "verified": false,
+      "firstSeenAt": "2026-12-10T18:27:02.918Z",
+      "lastSeenAt": "2026-12-10T18:27:02.918Z",
+      "score": 12,
       "status": "unknown",
       "applicationStatus": "Check source",
       "applicationStatusCode": "needs-review",
-      "deadline": "Department deadlines, usually early–mid December",
+      "deadline": "See official page",
+      "nextDeadlineIso": "",
+      "nextOpensIso": "",
+      "estimated": false,
+      "rolledOver": false
+    },
+    {
+      "id": "faffe478eb07",
+      "sourceId": "wemakescholars",
+      "title": "26,000+ International Scholarships for Indian Students",
+      "institution": "WeMakeScholars",
+      "country": "United States",
+      "region": "North America",
+      "location": "United States",
+      "degreeLevel": "Master's",
+      "fields": "",
+      "funding": "",
+      "coverage": [],
+      "benefits": "Find fully funded and partial scholarships by country, degree, and eligibility.",
+      "eligibility": "Open to International students up to CAD 3,200 per year • Masters, PhD Scholarships That Fund Your Study Abroad Choose from 26,000+ verified scholarships, offered as government, private trust and university-specific scholarships.",
+      "iraqEligible": null,
+      "summary": "Discover 26,000+ verified study abroad scholarships for Indian students. Find fully funded and partial scholarships by country, degree, and eligibility. Apply now!",
+      "criteria": [
+        "Open to International students up to CAD 3,200 per year • Masters, PhD Scholarships That Fund Your Study Abroad Choose from 26,000+ verified scholarships, offered as government, private trust and university-specific scholarships.",
+        "Duke Law India Masters scholarship 2027 IHE Delft Institute for Water Education Masters Scholarship 2027 Not eligible for this scholarship?",
+        "Heyward Jenkins Memorial Scholarship at Colorado State University 2027 Cafe Vino Hospitality Management Scholarship at Colorado State University 2027 Most students fund their degree by stacking 3-4 awards."
+      ],
+      "requirements": [
+        "Duke Law India Masters scholarship 2027 IHE Delft Institute for Water Education Masters Scholarship 2027 Not eligible for this scholarship?",
+        "Heyward Jenkins Memorial Scholarship at Colorado State University 2027 Cafe Vino Hospitality Management Scholarship at Colorado State University 2027 Most students fund their degree by stacking 3-4 awards."
+      ],
+      "url": "https://www.wemakescholars.com/scholarship",
+      "applyUrl": "https://www.wemakescholars.com/scholarship",
+      "opensIso": "",
+      "deadlineIso": "",
+      "deadlineType": "",
+      "deadlineLabel": "",
+      "deadlineNote": "",
+      "cycle": null,
+      "statusHint": "",
+      "sourceType": "directory",
+      "sourceName": "WeMakeScholars",
+      "verified": false,
+      "firstSeenAt": "2026-12-10T18:27:02.918Z",
+      "lastSeenAt": "2026-12-10T18:27:02.918Z",
+      "score": 13,
+      "status": "unknown",
+      "applicationStatus": "Check source",
+      "applicationStatusCode": "needs-review",
+      "deadline": "See official page",
+      "nextDeadlineIso": "",
+      "nextOpensIso": "",
+      "estimated": false,
+      "rolledOver": false
+    },
+    {
+      "id": "72ca4f4f2491",
+      "sourceId": "scholars4dev",
+      "title": "ANU Fenner School of Environment & Society PhD Scholarship 2027-2028",
+      "institution": "Scholars4DeV - International Scholarships for International Students 2027-2028",
+      "country": "Australia",
+      "region": "Oceania",
+      "location": "Australia",
+      "degreeLevel": "PhD",
+      "fields": "",
+      "funding": "full",
+      "coverage": [
+        "tuition",
+        "stipend"
+      ],
+      "benefits": "See the official page for the funding package.",
+      "eligibility": "The Fenner School of Environment and Society, in the ANU College of Science at the Australian National University (ANU), offers PhD scholarships to attract the best domestic and international students to research for a PhD at the School.",
+      "iraqEligible": null,
+      "summary": "ANU Fenner School of Environment & Society PhD Scholarships are open to domestic and international students. Worth AUD 39,069 a year (2026 rate) for three years, the scholarships are for a PhD in environment and society at the Australian National University in Canberra, Australia. There is no separate application, and applications are open all year. Read more »",
+      "criteria": [
+        "The Fenner School of Environment and Society, in the ANU College of Science at the Australian National University (ANU), offers PhD scholarships to attract the best domestic and international students to research for a PhD at the School."
+      ],
+      "requirements": [],
+      "url": "https://www.scholars4dev.com/anu-fenner-school-of-environment-society-phd-scholarship/",
+      "applyUrl": "https://www.scholars4dev.com/anu-fenner-school-of-environment-society-phd-scholarship/",
+      "opensIso": "",
+      "deadlineIso": "",
+      "deadlineType": "",
+      "deadlineLabel": "",
+      "deadlineNote": "",
+      "cycle": null,
+      "statusHint": "",
+      "sourceType": "directory",
+      "sourceName": "Scholars4Dev",
+      "verified": false,
+      "firstSeenAt": "2026-12-10T18:27:02.918Z",
+      "lastSeenAt": "2026-12-10T18:27:02.918Z",
+      "score": 16,
+      "status": "unknown",
+      "applicationStatus": "Check source",
+      "applicationStatusCode": "needs-review",
+      "deadline": "See official page",
+      "nextDeadlineIso": "",
+      "nextOpensIso": "",
+      "estimated": false,
+      "rolledOver": false
+    },
+    {
+      "id": "1af7fc8e0be5",
+      "sourceId": "opportunities-corners",
+      "title": "BS MS PhD Scholarships in Australia in 2026 (Fully Funded)",
+      "institution": "Opportunities Corners",
+      "country": "Australia",
+      "region": "Oceania",
+      "location": "Australia",
+      "degreeLevel": "PhD",
+      "fields": "",
+      "funding": "full",
+      "coverage": [
+        "tuition",
+        "stipend",
+        "insurance"
+      ],
+      "benefits": "Tuition Fees Covered, Travel Expenses, Health Insurance, Monthly Stipend, Living Allowance, and much more.",
+      "eligibility": "These scholarships support international students undertaking research qualifications (Master’s by research and Ph.D.) in Australian Universities.",
+      "iraqEligible": null,
+      "summary": "Explore BS, MS, and PhD scholarships in Australia for 2026. Find fully funded and funded opportunities offered by the Australian Government and top universities.",
+      "criteria": [
+        "These scholarships support international students undertaking research qualifications (Master’s by research and Ph.D.) in Australian Universities.",
+        "degree programs in Australian universities funded by the Department of Foreign Affairs and Trade (DFAT).",
+        "2 Years & PhD Degree Program is 3 Years."
+      ],
+      "requirements": [
+        "degree programs in Australian universities funded by the Department of Foreign Affairs and Trade (DFAT).",
+        "2 Years & PhD Degree Program is 3 Years."
+      ],
+      "url": "https://opportunitiescorners.com/bs-ms-phd-scholarships-in-australia-in-2026/",
+      "applyUrl": "https://opportunitiescorners.com/bs-ms-phd-scholarships-in-australia-in-2026/",
+      "opensIso": "",
+      "deadlineIso": "",
+      "deadlineType": "",
+      "deadlineLabel": "",
+      "deadlineNote": "",
+      "cycle": null,
+      "statusHint": "",
+      "sourceType": "directory",
+      "sourceName": "Opportunities Corners",
+      "verified": false,
+      "firstSeenAt": "2026-12-10T18:27:02.918Z",
+      "lastSeenAt": "2026-12-10T18:27:02.918Z",
+      "score": 16,
+      "status": "unknown",
+      "applicationStatus": "Check source",
+      "applicationStatusCode": "needs-review",
+      "deadline": "See official page",
+      "nextDeadlineIso": "",
+      "nextOpensIso": "",
+      "estimated": false,
+      "rolledOver": false
+    },
+    {
+      "id": "5690f97fe95b",
+      "sourceId": "opportunities-corners",
+      "title": "BS MS PhD Scholarships in Singapore for 2025 (Fully Funded)",
+      "institution": "Opportunities Corners",
+      "country": "Singapore",
+      "region": "Asia",
+      "location": "Singapore",
+      "degreeLevel": "PhD",
+      "fields": "",
+      "funding": "",
+      "coverage": [],
+      "benefits": "In this post, I will share a List of Fully Funded BS MS PhD Scholarships in Singapore for the academic year 2025..",
+      "eligibility": "International applicants can apply for scholarships at NTU University to study Master, PhD, or Master by Research programs.",
+      "iraqEligible": null,
+      "summary": "In this post, I will share a List of Fully Funded BS MS PhD Scholarships in Singapore for the academic year 2025.",
+      "criteria": [
+        "International applicants can apply for scholarships at NTU University to study Master, PhD, or Master by Research programs.",
+        "Most courses are conducted in English.",
+        "Those who have completed a bachelor’s degree can apply directly for the PhD scholarship with SINGA."
+      ],
+      "requirements": [
+        "Most courses are conducted in English.",
+        "Those who have completed a bachelor’s degree can apply directly for the PhD scholarship with SINGA."
+      ],
+      "url": "https://opportunitiescorners.com/bs-ms-phd-scholarships-in-singapore/",
+      "applyUrl": "https://opportunitiescorners.com/bs-ms-phd-scholarships-in-singapore/",
+      "opensIso": "",
+      "deadlineIso": "",
+      "deadlineType": "",
+      "deadlineLabel": "",
+      "deadlineNote": "",
+      "cycle": null,
+      "statusHint": "",
+      "sourceType": "directory",
+      "sourceName": "Opportunities Corners",
+      "verified": false,
+      "firstSeenAt": "2026-12-10T18:27:02.918Z",
+      "lastSeenAt": "2026-12-10T18:27:02.918Z",
+      "score": 16,
+      "status": "unknown",
+      "applicationStatus": "Check source",
+      "applicationStatusCode": "needs-review",
+      "deadline": "See official page",
+      "nextDeadlineIso": "",
+      "nextOpensIso": "",
+      "estimated": false,
+      "rolledOver": false
+    },
+    {
+      "id": "13ac42551a2c",
+      "sourceId": "qatar-university",
+      "title": "Graduate Admissions",
+      "institution": "Qatar University",
+      "country": "Qatar",
+      "region": "Middle East",
+      "location": "Doha, Qatar",
+      "degreeLevel": "Master's",
+      "fields": "",
+      "funding": "partial",
+      "coverage": [
+        "tuition"
+      ],
+      "benefits": "Full tuition waiver with financial allowances.",
+      "eligibility": "The Scholarships and International Students Section at Qatar University assists international students to obtain a student visa on the university's sponsorship (residence permit in Qatar).",
+      "iraqEligible": null,
+      "summary": "",
+      "criteria": [
+        "The Scholarships and International Students Section at Qatar University assists international students to obtain a student visa on the university's sponsorship (residence permit in Qatar).",
+        "You may contact the Scholarships and International Admissions Section by email.",
+        "Admission to graduate programs is competitive.",
+        "Meeting the published admission requirements does not guarantee admission."
+      ],
+      "requirements": [
+        "You may contact the Scholarships and International Admissions Section by email.",
+        "Admission to graduate programs is competitive.",
+        "Meeting the published admission requirements does not guarantee admission."
+      ],
+      "url": "https://www.qu.edu.qa/en-us/students/admission/graduate/",
+      "applyUrl": "https://www.qu.edu.qa/en-us/students/admission/apply",
+      "opensIso": "",
+      "deadlineIso": "",
+      "deadlineType": "",
+      "deadlineLabel": "",
+      "deadlineNote": "",
+      "cycle": null,
+      "statusHint": "",
+      "sourceType": "official",
+      "sourceName": "Qatar University Graduate Admissions",
+      "verified": false,
+      "firstSeenAt": "2026-12-10T18:27:02.918Z",
+      "lastSeenAt": "2026-12-10T18:27:02.918Z",
+      "score": 15,
+      "status": "unknown",
+      "applicationStatus": "Check source",
+      "applicationStatusCode": "needs-review",
+      "deadline": "See official page",
+      "nextDeadlineIso": "",
+      "nextOpensIso": "",
+      "estimated": false,
+      "rolledOver": false
+    },
+    {
+      "id": "8b2d423a5163",
+      "sourceId": "qatar-university",
+      "title": "International Students",
+      "institution": "Qatar University",
+      "country": "Qatar",
+      "region": "Middle East",
+      "location": "Doha, Qatar",
+      "degreeLevel": "Master's & PhD",
+      "fields": "",
+      "funding": "",
+      "coverage": [],
+      "benefits": "Cost of study:",
+      "eligibility": "Issuing tickets for international students who granted a scholarship that covers this benefit.",
+      "iraqEligible": null,
+      "summary": "",
+      "criteria": [
+        "Issuing tickets for international students who granted a scholarship that covers this benefit.",
+        "The Scholarships and International Admissions Section will facilitate the issuance of student visas for admitted international students who have applied for a visa, met the visa requirements, or received a QU scholarship.",
+        "All international students should submit Health Certificate issued by the “Medical Com­mission Authority” to QU Admission Department in order is to complete your admission file.",
+        "Scholarships and International Admissions Section will assist the admitted international students to satisfy this requirement after their arrival to Qatar."
+      ],
+      "requirements": [
+        "The Scholarships and International Admissions Section will facilitate the issuance of student visas for admitted international students who have applied for a visa, met the visa requirements, or received a QU scholarship.",
+        "All international students should submit Health Certificate issued by the “Medical Com­mission Authority” to QU Admission Department in order is to complete your admission file.",
+        "Scholarships and International Admissions Section will assist the admitted international students to satisfy this requirement after their arrival to Qatar."
+      ],
+      "url": "https://www.qu.edu.qa/en-us/students/international-students",
+      "applyUrl": "https://www.qu.edu.qa/en-us/students/international-students",
+      "opensIso": "",
+      "deadlineIso": "",
+      "deadlineType": "",
+      "deadlineLabel": "",
+      "deadlineNote": "",
+      "cycle": null,
+      "statusHint": "",
+      "sourceType": "official",
+      "sourceName": "Qatar University Graduate Admissions",
+      "verified": false,
+      "firstSeenAt": "2026-12-10T18:27:02.918Z",
+      "lastSeenAt": "2026-12-10T18:27:02.918Z",
+      "score": 15,
+      "status": "unknown",
+      "applicationStatus": "Check source",
+      "applicationStatusCode": "needs-review",
+      "deadline": "See official page",
+      "nextDeadlineIso": "",
+      "nextOpensIso": "",
+      "estimated": false,
+      "rolledOver": false
+    },
+    {
+      "id": "8ed5ff6d4c27",
+      "sourceId": "opportunities-corners",
+      "title": "KAIST Graduate Scholarship 2027 in South Korea (Funded)",
+      "institution": "Opportunities Corners",
+      "country": "South Korea",
+      "region": "Asia",
+      "location": "South Korea",
+      "degreeLevel": "Master's & PhD",
+      "fields": "",
+      "funding": "partial",
+      "coverage": [
+        "stipend"
+      ],
+      "benefits": "Fully Funded Monthly Stipend Guarantee:",
+      "eligibility": "Tokyo Metropolitan University Scholarship 2026 (Fully Funded) The scholarship is open only to international students who do not hold Korean citizenship.",
+      "iraqEligible": null,
+      "summary": "Applications are now open for the KAIST University Graduate Scholarship for the Spring 2027 intake for the Master, and PhD Programs.",
+      "criteria": [
+        "Tokyo Metropolitan University Scholarship 2026 (Fully Funded) The scholarship is open only to international students who do not hold Korean citizenship.",
+        "You need to show a bachelor’s degree if applying for the Master’s program.",
+        "You need to show proof of a Master’s degree if you are applying for the Ph.D.",
+        "Total Tuition Fee Exemption for 4 semesters for Master’s degree candidates, 10 for Master’s-Ph.D."
+      ],
+      "requirements": [
+        "You need to show a bachelor’s degree if applying for the Master’s program.",
+        "You need to show proof of a Master’s degree if you are applying for the Ph.D.",
+        "Total Tuition Fee Exemption for 4 semesters for Master’s degree candidates, 10 for Master’s-Ph.D."
+      ],
+      "url": "https://opportunitiescorners.com/kaist-graduate-scholarship-2027/",
+      "applyUrl": "https://gradapply.kaist.ac.kr/intergradapply/",
+      "opensIso": "",
+      "deadlineIso": "",
+      "deadlineType": "",
+      "deadlineLabel": "",
+      "deadlineNote": "",
+      "cycle": null,
+      "statusHint": "",
+      "sourceType": "directory",
+      "sourceName": "Opportunities Corners",
+      "verified": false,
+      "firstSeenAt": "2026-12-10T18:27:02.918Z",
+      "lastSeenAt": "2026-12-10T18:27:02.918Z",
+      "score": 16,
+      "status": "unknown",
+      "applicationStatus": "Check source",
+      "applicationStatusCode": "needs-review",
+      "deadline": "See official page",
+      "nextDeadlineIso": "",
+      "nextOpensIso": "",
+      "estimated": false,
+      "rolledOver": false
+    },
+    {
+      "id": "f1aa68f678a0",
+      "sourceId": "cmu-graduate",
+      "title": "Professional Engagement Funding",
+      "institution": "Office of Graduate and Postdoctoral Affairs",
+      "country": "United States",
+      "region": "North America",
+      "location": "United States",
+      "degreeLevel": "PhD",
+      "fields": "",
+      "funding": "full",
+      "coverage": [
+        "tuition",
+        "stipend"
+      ],
+      "benefits": "See the official page for the funding package.",
+      "eligibility": "For international students, the university has an IRS reporting and tax withholding obligation on non-qualified scholarship payments.",
+      "iraqEligible": null,
+      "summary": "Professional development funding is available for individual graduate students who are attending a conference or other professional engagement opportunity to network, perform, deepen knowledge, or compete within their field of study.",
+      "criteria": [
+        "For international students, the university has an IRS reporting and tax withholding obligation on non-qualified scholarship payments.",
+        "Awardees must work with their department business manager to ensure completion of all required paperwork to receive the funding for eligible expenses.",
+        "Please see the Eligibility section for more information on eligible expenses.",
+        "All applications will be closely reviewed to ensure that they are complete and align with the eligibility requirements before being entered into the lottery."
+      ],
+      "requirements": [
+        "Awardees must work with their department business manager to ensure completion of all required paperwork to receive the funding for eligible expenses.",
+        "Please see the Eligibility section for more information on eligible expenses.",
+        "All applications will be closely reviewed to ensure that they are complete and align with the eligibility requirements before being entered into the lottery."
+      ],
+      "url": "https://www.cmu.edu/graduate/funding/professional-engagement.html",
+      "applyUrl": "https://www.cmu.edu/graduate/funding/professional-engagement.html",
+      "opensIso": "",
+      "deadlineIso": "",
+      "deadlineType": "",
+      "deadlineLabel": "",
+      "deadlineNote": "",
+      "cycle": null,
+      "statusHint": "",
+      "sourceType": "official",
+      "sourceName": "Carnegie Mellon University – Graduate Fellowships",
+      "verified": false,
+      "firstSeenAt": "2026-12-10T18:27:02.918Z",
+      "lastSeenAt": "2026-12-10T18:27:02.918Z",
+      "score": 15,
+      "status": "unknown",
+      "applicationStatus": "Check source",
+      "applicationStatusCode": "needs-review",
+      "deadline": "See official page",
+      "nextDeadlineIso": "",
+      "nextOpensIso": "",
+      "estimated": false,
+      "rolledOver": false
+    },
+    {
+      "id": "5aa2f83ee060",
+      "sourceId": "qatar-university",
+      "title": "Qatar University",
+      "institution": "Qatar University",
+      "country": "Qatar",
+      "region": "Middle East",
+      "location": "Doha, Qatar",
+      "degreeLevel": "PhD",
+      "fields": "",
+      "funding": "partial",
+      "coverage": [
+        "tuition"
+      ],
+      "benefits": "the student can continue studying at Qatar University but has to pay full tuition fees on his own.",
+      "eligibility": "International Students Scholarship Yes, the international student needs to apply for “International Students Scholarship” then the committee will nominate the eligible students for it.",
+      "iraqEligible": null,
+      "summary": "",
+      "criteria": [
+        "International Students Scholarship Yes, the international student needs to apply for “International Students Scholarship” then the committee will nominate the eligible students for it.",
+        "Students who have Admission Scholarship, Admission Scholarship for International Students, H.H.",
+        "Admission scholarship, talents scholarship, H.H."
+      ],
+      "requirements": [
+        "International Students Scholarship Yes, the international student needs to apply for “International Students Scholarship” then the committee will nominate the eligible students for it.",
+        "Students who have Admission Scholarship, Admission Scholarship for International Students, H.H.",
+        "Admission scholarship, talents scholarship, H.H."
+      ],
+      "url": "https://www.qu.edu.qa/en-us/students/admission/scholarships",
+      "applyUrl": "https://www.qu.edu.qa/en-us/students/admission/scholarships",
+      "opensIso": "",
+      "deadlineIso": "",
+      "deadlineType": "",
+      "deadlineLabel": "",
+      "deadlineNote": "",
+      "cycle": null,
+      "statusHint": "",
+      "sourceType": "official",
+      "sourceName": "Qatar University Graduate Admissions",
+      "verified": false,
+      "firstSeenAt": "2026-12-10T18:27:02.918Z",
+      "lastSeenAt": "2026-12-10T18:27:02.918Z",
+      "score": 15,
+      "status": "unknown",
+      "applicationStatus": "Check source",
+      "applicationStatusCode": "needs-review",
+      "deadline": "See official page",
+      "nextDeadlineIso": "",
+      "nextOpensIso": "",
+      "estimated": false,
+      "rolledOver": false
+    },
+    {
+      "id": "b23e15f4a6bd",
+      "sourceId": "nottingham-phd",
+      "title": "University of Nottingham Fees, scholarships and funding",
+      "institution": "University of Nottingham – Postgraduate Funding",
+      "country": "United Kingdom",
+      "region": "United Kingdom",
+      "location": "Nottingham, United Kingdom",
+      "degreeLevel": "Master's & PhD",
+      "fields": "",
+      "funding": "full",
+      "coverage": [
+        "tuition",
+        "stipend"
+      ],
+      "benefits": "View information on tuition fee loans, maintenance loans and other funding options.",
+      "eligibility": "Find information about the available opportunities for UK and international students.",
+      "iraqEligible": null,
+      "summary": "We know studying at university is a big decision to make. We can help you find the right funding.",
+      "criteria": [
+        "Find information about the available opportunities for UK and international students."
+      ],
+      "requirements": [],
+      "url": "https://www.nottingham.ac.uk/studywithus/what-next/fees-and-funding.aspx",
+      "applyUrl": "https://www.nottingham.ac.uk/studywithus/what-next/fees-and-funding.aspx",
+      "opensIso": "",
+      "deadlineIso": "",
+      "deadlineType": "",
+      "deadlineLabel": "",
+      "deadlineNote": "",
+      "cycle": null,
+      "statusHint": "",
+      "sourceType": "official",
+      "sourceName": "University of Nottingham – Postgraduate Funding",
+      "verified": false,
+      "firstSeenAt": "2026-12-10T18:27:02.918Z",
+      "lastSeenAt": "2026-12-10T18:27:02.918Z",
+      "score": 15,
+      "status": "unknown",
+      "applicationStatus": "Check source",
+      "applicationStatusCode": "needs-review",
+      "deadline": "See official page",
       "nextDeadlineIso": "",
       "nextOpensIso": "",
       "estimated": false,
@@ -3026,7 +3888,7 @@
       "country": "United Kingdom",
       "region": "United Kingdom",
       "location": "Sheffield, United Kingdom",
-      "degreeLevel": "Master's & PhD",
+      "degreeLevel": "PhD",
       "fields": "",
       "funding": "",
       "coverage": [],
@@ -3055,7 +3917,7 @@
       "sourceName": "University of Sheffield – Postgraduate Research Funding",
       "verified": false,
       "firstSeenAt": "2026-04-22T14:24:18.537Z",
-      "lastSeenAt": "2026-12-07T13:42:46.844Z",
+      "lastSeenAt": "2026-12-10T18:27:02.918Z",
       "score": 15,
       "status": "unknown",
       "applicationStatus": "Check source",
@@ -3064,6 +3926,167 @@
       "nextDeadlineIso": "",
       "nextOpensIso": "",
       "estimated": false,
+      "rolledOver": false
+    },
+    {
+      "id": "335d6c865dd9",
+      "sourceId": "scholarship-roar",
+      "title": "Meta PhD Fellowship 2027 (Fully Funded)",
+      "institution": "Scholarship Roar",
+      "country": "Japan",
+      "region": "Asia",
+      "location": "Japan",
+      "degreeLevel": "PhD",
+      "fields": "",
+      "funding": "",
+      "coverage": [],
+      "benefits": "If you are looking to pursue your PhD with a fully funded scholarship from the world's most famous company, then don't miss out on this opportunity.",
+      "eligibility": "The Meta PhD Fellowship 2027 is a fully funded scholarship for international students.",
+      "iraqEligible": null,
+      "summary": "If you are looking to pursue your PhD with a fully funded scholarship from the world's most famous company, then don't miss out on this opportunity. In this article, we have provided…",
+      "criteria": [
+        "The Meta PhD Fellowship 2027 is a fully funded scholarship for international students.",
+        "Eligibility Criteria for the Meta PhD Fellowship Pierre Elliott Trudeau Foundation Doctoral Scholarships Please follow the steps below to avail the Meta PhD Fellowship:",
+        "To be eligible for the Meta PhD Fellowship, applicants must meet the following criteria:",
+        "Applications will be assessed based on the strength of the student’s research statement, the publishing record, and the letter of recommendation."
+      ],
+      "requirements": [
+        "Eligibility Criteria for the Meta PhD Fellowship Pierre Elliott Trudeau Foundation Doctoral Scholarships Please follow the steps below to avail the Meta PhD Fellowship:",
+        "To be eligible for the Meta PhD Fellowship, applicants must meet the following criteria:",
+        "Applications will be assessed based on the strength of the student’s research statement, the publishing record, and the letter of recommendation."
+      ],
+      "url": "https://scholarshiproar.com/meta-phd-fellowship/",
+      "applyUrl": "https://scholarshiproar.com/meta-phd-fellowship/",
+      "opensIso": "",
+      "deadlineIso": "2026-09-20",
+      "deadlineType": "confirmed",
+      "deadlineLabel": "",
+      "deadlineNote": "",
+      "cycle": null,
+      "statusHint": "",
+      "sourceType": "directory",
+      "sourceName": "Scholarship Roar",
+      "verified": false,
+      "firstSeenAt": "2026-12-10T18:27:02.918Z",
+      "lastSeenAt": "2026-12-10T18:27:02.918Z",
+      "score": 18,
+      "status": "closed",
+      "applicationStatus": "Closed",
+      "applicationStatusCode": "closed",
+      "deadline": "Closed 20 Sep 2026",
+      "nextDeadlineIso": "2026-09-20",
+      "nextOpensIso": "",
+      "estimated": false,
+      "rolledOver": false
+    },
+    {
+      "id": "a140b7ffa42e",
+      "sourceId": "scholarship-roar",
+      "title": "Fully Funded PhD Scholarships 2027 (For International Students)",
+      "institution": "Scholarship Roar",
+      "country": "Türkiye",
+      "region": "Europe",
+      "location": "Turkey",
+      "degreeLevel": "PhD",
+      "fields": "",
+      "funding": "full",
+      "coverage": [
+        "tuition",
+        "stipend",
+        "insurance"
+      ],
+      "benefits": "This scholarship will cover the full tuition fee, a monthly allowance of up to 400,000 KRW, and medical health insurance fees.",
+      "eligibility": "The KAIST University Scholarship is a fully funded scholarship for international students.",
+      "iraqEligible": null,
+      "summary": "Many Fully Funded PhD Scholarships 2027 are currently open to international students at top universities around the globe. These scholarships can make your dream of moving and studying abroad a reality. These…",
+      "criteria": [
+        "The KAIST University Scholarship is a fully funded scholarship for international students.",
+        "The Hungarian Government Scholarship is a fully funded scholarship for international students to study undergraduate, master’s, and PhD degrees at Hungarian universities.",
+        "The RTP scholarship provides a maximum monthly stipend of $52,352, fees, and offset payments for the tuition fees and allowances to assist students with the ancillary costs of a higher degree by research.",
+        "This scholarship is offered for undergraduate, master’s, and PhD degrees."
+      ],
+      "requirements": [
+        "The Hungarian Government Scholarship is a fully funded scholarship for international students to study undergraduate, master’s, and PhD degrees at Hungarian universities.",
+        "The RTP scholarship provides a maximum monthly stipend of $52,352, fees, and offset payments for the tuition fees and allowances to assist students with the ancillary costs of a higher degree by research.",
+        "This scholarship is offered for undergraduate, master’s, and PhD degrees."
+      ],
+      "url": "https://scholarshiproar.com/phd-scholarships/",
+      "applyUrl": "https://scholarshiproar.com/phd-scholarships/",
+      "opensIso": "",
+      "deadlineIso": "2026-09-16",
+      "deadlineType": "estimated",
+      "deadlineLabel": "",
+      "deadlineNote": "",
+      "cycle": null,
+      "statusHint": "",
+      "sourceType": "directory",
+      "sourceName": "Scholarship Roar",
+      "verified": false,
+      "firstSeenAt": "2026-12-10T18:27:02.918Z",
+      "lastSeenAt": "2026-12-10T18:27:02.918Z",
+      "score": 18,
+      "status": "closed",
+      "applicationStatus": "Closed",
+      "applicationStatusCode": "closed",
+      "deadline": "Closed 16 Sep 2026",
+      "nextDeadlineIso": "2026-09-16",
+      "nextOpensIso": "",
+      "estimated": true,
+      "rolledOver": false
+    },
+    {
+      "id": "62831d3b6423",
+      "sourceId": "scholarship-roar",
+      "title": "Fully Funded Master’s Scholarships 2027 (For International Students)",
+      "institution": "Scholarship Roar",
+      "country": "Türkiye",
+      "region": "Europe",
+      "location": "Turkey",
+      "degreeLevel": "Master's",
+      "fields": "",
+      "funding": "full",
+      "coverage": [
+        "tuition",
+        "stipend",
+        "insurance"
+      ],
+      "benefits": "This scholarship will cover the full tuition fee, a monthly allowance of up to 400,000 KRW, and medical health insurance fees.",
+      "eligibility": "The KAIST University Scholarship is a fully funded scholarship for international students.",
+      "iraqEligible": null,
+      "summary": "Many Fully Funded Master's Scholarships 2027 are currently open to international students at top universities around the globe. These master's scholarships can make your dream of moving and studying abroad a reality.…",
+      "criteria": [
+        "The KAIST University Scholarship is a fully funded scholarship for international students.",
+        "The Hungarian Government Scholarship is a fully funded scholarship for international students to study undergraduate, master’s, and PhD degrees at Hungarian universities.",
+        "This scholarship is offered for undergraduate, master’s, and PhD degrees.",
+        "He writes scholarship guides and reviews all articles for eligibility, deadlines and application details."
+      ],
+      "requirements": [
+        "The Hungarian Government Scholarship is a fully funded scholarship for international students to study undergraduate, master’s, and PhD degrees at Hungarian universities.",
+        "This scholarship is offered for undergraduate, master’s, and PhD degrees.",
+        "He writes scholarship guides and reviews all articles for eligibility, deadlines and application details."
+      ],
+      "url": "https://scholarshiproar.com/masters-scholarships/",
+      "applyUrl": "https://scholarshiproar.com/masters-scholarships/",
+      "opensIso": "",
+      "deadlineIso": "2026-08-11",
+      "deadlineType": "estimated",
+      "deadlineLabel": "",
+      "deadlineNote": "",
+      "cycle": null,
+      "statusHint": "",
+      "sourceType": "directory",
+      "sourceName": "Scholarship Roar",
+      "verified": false,
+      "firstSeenAt": "2026-12-10T18:27:02.918Z",
+      "lastSeenAt": "2026-12-10T18:27:02.918Z",
+      "score": 18,
+      "status": "closed",
+      "applicationStatus": "Closed",
+      "applicationStatusCode": "closed",
+      "deadline": "Closed 11 Aug 2026",
+      "nextDeadlineIso": "2026-08-11",
+      "nextOpensIso": "",
+      "estimated": true,
       "rolledOver": false
     }
   ]
