@@ -356,7 +356,8 @@ function finalizeCrawledItem(raw, context = {}) {
       : geography.country || "See official page",
     degreeLevel: normalizeDegreeLevel(raw.degreeLevel),
     fields: "",
-    funding: core.fundingLevel(coverage),
+    // Without evidence of what is covered, make no claim either way.
+    funding: coverage.length ? core.fundingLevel(coverage) : "",
     coverage,
     benefits: usableBenefits || "See the official page for the funding package.",
     eligibility: usableEligibility,

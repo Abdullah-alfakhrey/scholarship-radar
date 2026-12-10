@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-10T10:39:47.384Z",
+    "generatedAt": "2026-12-10T10:48:00.923Z",
     "runMode": "offline",
     "cadence": "Every 12 hours",
     "total": 51,
@@ -9,11 +9,11 @@
     "freshCount": 0,
     "absorbedCount": 0,
     "counts": {
-      "open": 23,
+      "open": 22,
       "upcoming": 19,
       "rolling": 3,
       "closed": 0,
-      "unknown": 6
+      "unknown": 7
     },
     "verifiedSourceCount": 116,
     "notice": "",
@@ -600,54 +600,6 @@
     }
   ],
   "items": [
-    {
-      "id": "warwick-chancellors",
-      "sourceId": "warwick-phd",
-      "title": "Warwick Chancellor's International Scholarships",
-      "institution": "University of Warwick",
-      "country": "United Kingdom",
-      "region": "United Kingdom",
-      "location": "Coventry, UK",
-      "degreeLevel": "PhD",
-      "fields": "Any subject",
-      "funding": "full",
-      "coverage": [
-        "tuition",
-        "stipend"
-      ],
-      "benefits": "Full academic fees plus a tax-free maintenance stipend.",
-      "eligibility": "International and EU applicants to a full-time PhD at Warwick, nominated by their department.",
-      "iraqEligible": true,
-      "summary": "Warwick's top doctoral awards for international students, run as an annual competition through academic departments.",
-      "criteria": [
-        "Apply for your PhD and ask your department to nominate you.",
-        "Offers are released around early March."
-      ],
-      "requirements": [],
-      "url": "https://warwick.ac.uk/services/dc/schols_fund/scholarships_and_funding/chancellors-international/",
-      "applyUrl": "https://warwick.ac.uk/services/dc/schols_fund/scholarships_and_funding/chancellors-international/",
-      "opensIso": "",
-      "deadlineIso": "",
-      "deadlineType": "varies",
-      "deadlineLabel": "Department deadlines, usually early–mid December",
-      "deadlineNote": "The 2027 deadline had not been published when checked; recent rounds closed in early–mid December. Offers for autumn 2027 are released on 5 Mar 2027.",
-      "cycle": {
-        "opens": "10-01",
-        "closes": "12-11"
-      },
-      "sourceType": "curated",
-      "sourceName": "Curated and verified",
-      "verified": true,
-      "verifiedAt": "2026-12-10",
-      "status": "open",
-      "applicationStatus": "Open",
-      "applicationStatusCode": "open",
-      "deadline": "Department deadlines, usually early–mid December",
-      "nextDeadlineIso": "2026-12-11",
-      "nextOpensIso": "2026-10-01",
-      "estimated": true,
-      "rolledOver": false
-    },
     {
       "id": "mbzuai-graduate",
       "sourceId": "mbzuai",
@@ -3022,6 +2974,51 @@
       "rolledOver": false
     },
     {
+      "id": "warwick-chancellors",
+      "sourceId": "warwick-phd",
+      "title": "Warwick Chancellor's International Scholarships",
+      "institution": "University of Warwick",
+      "country": "United Kingdom",
+      "region": "United Kingdom",
+      "location": "Coventry, UK",
+      "degreeLevel": "PhD",
+      "fields": "Any subject",
+      "funding": "full",
+      "coverage": [
+        "tuition",
+        "stipend"
+      ],
+      "benefits": "Full academic fees plus a tax-free maintenance stipend.",
+      "eligibility": "International and EU applicants to a full-time PhD at Warwick, nominated by their department.",
+      "iraqEligible": true,
+      "summary": "Warwick's top doctoral awards for international students, run as an annual competition through academic departments.",
+      "criteria": [
+        "Apply for your PhD and ask your department to nominate you.",
+        "Offers are released around early March."
+      ],
+      "requirements": [],
+      "url": "https://warwick.ac.uk/services/dc/schols_fund/scholarships_and_funding/chancellors-international/",
+      "applyUrl": "https://warwick.ac.uk/services/dc/schols_fund/scholarships_and_funding/chancellors-international/",
+      "opensIso": "",
+      "deadlineIso": "",
+      "deadlineType": "varies",
+      "deadlineLabel": "Department deadlines, usually early–mid December",
+      "deadlineNote": "The 2027 deadline had not been published when checked; recent rounds closed in early–mid December. Offers for autumn 2027 are released on 5 Mar 2027.",
+      "cycle": null,
+      "sourceType": "curated",
+      "sourceName": "Curated and verified",
+      "verified": true,
+      "verifiedAt": "2026-12-10",
+      "status": "unknown",
+      "applicationStatus": "Check source",
+      "applicationStatusCode": "needs-review",
+      "deadline": "Department deadlines, usually early–mid December",
+      "nextDeadlineIso": "",
+      "nextOpensIso": "",
+      "estimated": false,
+      "rolledOver": false
+    },
+    {
       "id": "2226f04d6cd7",
       "sourceId": "sheffield-phd",
       "title": "University of Sheffield PhD scholarships",
@@ -3031,7 +3028,7 @@
       "location": "Sheffield, United Kingdom",
       "degreeLevel": "Master's & PhD",
       "fields": "",
-      "funding": "partial",
+      "funding": "",
       "coverage": [],
       "benefits": "Many charities, foundations and trusts provide funding for postgraduate study, from small grants to full scholarships.",
       "eligibility": "Eligibility for UK, EU and international students Please follow this link for further information on UKRI funding opportunities:",
