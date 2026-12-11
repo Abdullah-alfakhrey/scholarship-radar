@@ -1,19 +1,19 @@
 {
   "meta": {
-    "generatedAt": "2026-12-10T18:27:02.918Z",
+    "generatedAt": "2026-12-11T19:45:23.805Z",
     "runMode": "live",
     "cadence": "Every 12 hours",
-    "total": 70,
+    "total": 72,
     "curatedCount": 50,
-    "crawledCount": 20,
+    "crawledCount": 22,
     "freshCount": 53,
-    "absorbedCount": 33,
+    "absorbedCount": 32,
     "counts": {
       "open": 28,
-      "upcoming": 19,
+      "upcoming": 20,
       "rolling": 3,
       "closed": 3,
-      "unknown": 17
+      "unknown": 18
     },
     "verifiedSourceCount": 116,
     "notice": "",
@@ -22,13 +22,13 @@
       "failedSources": 0,
       "discoveredUrls": 450,
       "discoveredUniversities": 0,
-      "fetchedPages": 331,
-      "failedPages": 119,
+      "fetchedPages": 329,
+      "failedPages": 121,
       "sources": [
         {
           "id": "a-star-singa",
           "label": "A*STAR – Singapore International Graduate Award",
-          "candidateUrls": 4
+          "candidateUrls": 1
         },
         {
           "id": "academic-positions",
@@ -73,7 +73,7 @@
         {
           "id": "chevening",
           "label": "Chevening Scholarships",
-          "candidateUrls": 2
+          "candidateUrls": 10
         },
         {
           "id": "clarendon",
@@ -153,7 +153,7 @@
         {
           "id": "euraxess",
           "label": "EURAXESS Jobs (PhD)",
-          "candidateUrls": 19
+          "candidateUrls": 17
         },
         {
           "id": "findaphd",
@@ -283,7 +283,7 @@
         {
           "id": "ku-leuven-phd",
           "label": "KU Leuven – Doctoral Fellowships",
-          "candidateUrls": 2
+          "candidateUrls": 12
         },
         {
           "id": "leeds-phd",
@@ -473,7 +473,7 @@
         {
           "id": "schwarzman-scholars",
           "label": "Schwarzman Scholars",
-          "candidateUrls": 8
+          "candidateUrls": 2
         },
         {
           "id": "sheffield-phd",
@@ -528,7 +528,7 @@
         {
           "id": "tum-phd",
           "label": "Technical University of Munich – Doctoral Positions",
-          "candidateUrls": 3
+          "candidateUrls": 12
         },
         {
           "id": "turkiye-scholarships",
@@ -538,7 +538,7 @@
         {
           "id": "ubc-graduate",
           "label": "University of British Columbia – Graduate Scholarships",
-          "candidateUrls": 12
+          "candidateUrls": 2
         },
         {
           "id": "ucl-phd",
@@ -588,7 +588,7 @@
         {
           "id": "yenching-academy",
           "label": "Yenching Academy",
-          "candidateUrls": 5
+          "candidateUrls": 2
         }
       ]
     }
@@ -862,7 +862,7 @@
       "sourceName": "Nanyang Technological University – Research Scholarships",
       "verified": false,
       "firstSeenAt": "2026-12-10T18:27:02.918Z",
-      "lastSeenAt": "2026-12-10T18:27:02.918Z",
+      "lastSeenAt": "2026-12-11T19:45:23.805Z",
       "score": 21,
       "status": "open",
       "applicationStatus": "Open",
@@ -922,7 +922,7 @@
       "nextOpensIso": "2026-09-28",
       "estimated": false,
       "rolledOver": false,
-      "lastCrawledAt": "2026-12-10T18:27:02.918Z"
+      "lastCrawledAt": "2026-12-11T19:45:23.805Z"
     },
     {
       "id": "cambridge-international",
@@ -971,7 +971,7 @@
       "nextOpensIso": "",
       "estimated": false,
       "rolledOver": false,
-      "lastCrawledAt": "2026-12-10T18:27:02.918Z"
+      "lastCrawledAt": "2026-12-11T19:45:23.805Z"
     },
     {
       "id": "gates-cambridge",
@@ -1023,7 +1023,7 @@
       "nextOpensIso": "",
       "estimated": false,
       "rolledOver": false,
-      "lastCrawledAt": "2026-12-10T18:27:02.918Z"
+      "lastCrawledAt": "2026-12-11T19:45:23.805Z"
     },
     {
       "id": "isdb-scholarships",
@@ -1124,59 +1124,6 @@
       "rolledOver": false
     },
     {
-      "id": "yenching-academy",
-      "sourceId": "yenching-academy",
-      "title": "Yenching Academy Fellowship",
-      "institution": "Peking University",
-      "country": "China",
-      "region": "Asia",
-      "location": "Beijing, China",
-      "degreeLevel": "Master's",
-      "fields": "China Studies (interdisciplinary)",
-      "funding": "full",
-      "coverage": [
-        "tuition",
-        "stipend",
-        "travel",
-        "housing",
-        "insurance"
-      ],
-      "benefits": "Tuition fees, on-campus accommodation, a monthly living stipend, medical insurance and one round-trip international airfare.",
-      "eligibility": "Outstanding graduates from all countries; around three-quarters of each cohort are international students.",
-      "iraqEligible": true,
-      "summary": "A fully funded interdisciplinary master's in China Studies at Peking University.",
-      "criteria": [
-        "A bachelor's degree by the start of the programme.",
-        "Interviews are held after the deadline."
-      ],
-      "requirements": [],
-      "url": "https://yenchingacademy.pku.edu.cn/ADMISSIONS.htm",
-      "applyUrl": "https://yenchingacademy.pku.edu.cn/ADMISSIONS.htm",
-      "opensIso": "2026-09-01",
-      "deadlineIso": "2027-01-08",
-      "deadlineType": "confirmed",
-      "deadlineLabel": "",
-      "deadlineNote": "Deadline auto-detected on the official page (2026-12-10). Double-check before applying.",
-      "cycle": {
-        "opens": "09-01",
-        "closes": "11-30"
-      },
-      "sourceType": "curated",
-      "sourceName": "Curated and verified",
-      "verified": true,
-      "verifiedAt": "2026-12-10",
-      "status": "open",
-      "applicationStatus": "Open",
-      "applicationStatusCode": "open",
-      "deadline": "Closes 8 Jan 2027",
-      "nextDeadlineIso": "2027-01-08",
-      "nextOpensIso": "2026-09-01",
-      "estimated": false,
-      "rolledOver": false,
-      "lastCrawledAt": "2026-12-10T18:27:02.918Z",
-      "deadlineSource": "crawler"
-    },
-    {
       "id": "cc48371be308",
       "sourceId": "jobs-ac-uk",
       "title": "50 fully funded 4-year EPSRC PhD Studentships in Engineering and Physical Sciences at UCL",
@@ -1211,13 +1158,64 @@
       "sourceName": "jobs.ac.uk – Funded PhD Studentships",
       "verified": false,
       "firstSeenAt": "2026-12-10T18:27:02.918Z",
-      "lastSeenAt": "2026-12-10T18:27:02.918Z",
+      "lastSeenAt": "2026-12-11T19:45:23.805Z",
       "score": 19,
       "status": "open",
       "applicationStatus": "Open",
       "applicationStatusCode": "open",
       "deadline": "Closes 8 Jan 2027",
       "nextDeadlineIso": "2027-01-08",
+      "nextOpensIso": "",
+      "estimated": false,
+      "rolledOver": false
+    },
+    {
+      "id": "f69675a9b243",
+      "sourceId": "bath-phd",
+      "title": "Social Work and Applied Social Studies BSc (Hons)",
+      "institution": "University of Bath – Postgraduate Scholarships",
+      "country": "United Kingdom",
+      "region": "United Kingdom",
+      "location": "Bath, United Kingdom",
+      "degreeLevel": "Master's & PhD",
+      "fields": "",
+      "funding": "",
+      "coverage": [],
+      "benefits": "The NHS offers its Social Work Bursary (SWB) for students studying social work courses, while The Bath Bursary and Gold Scholarship offer financial support for students from low-income households.",
+      "eligibility": "We consider UK International Foundation Years offered by other UK organisations on a case-by-case basis, including those delivered outside the UK.",
+      "iraqEligible": null,
+      "summary": "Gain knowledge and skills in social work, leading to eligibility to register with Social Work England. You'll mix academic learning and practice placements.",
+      "criteria": [
+        "We consider UK International Foundation Years offered by other UK organisations on a case-by-case basis, including those delivered outside the UK.",
+        "If you are eligible for a social work bursary, then you may find some of these costs covered through the Placement Travel Allowance.",
+        "If you study this course, you might be eligible for a bursary or scholarship to support you.",
+        "The Government is undertaking a consultation on the Social Work Bursary and Education Support Grant which could lead to changes in the rates paid and/or eligibility from the 2027/28 academic year onwards."
+      ],
+      "requirements": [
+        "If you are eligible for a social work bursary, then you may find some of these costs covered through the Placement Travel Allowance.",
+        "If you study this course, you might be eligible for a bursary or scholarship to support you.",
+        "The Government is undertaking a consultation on the Social Work Bursary and Education Support Grant which could lead to changes in the rates paid and/or eligibility from the 2027/28 academic year onwards."
+      ],
+      "url": "https://www.bath.ac.uk/courses/undergraduate-2027/social-work/bsc-social-work-and-applied-social-studies/",
+      "applyUrl": "https://www.bath.ac.uk/guides/understanding-contextual-admissions-for-undergraduate-applicants/",
+      "opensIso": "",
+      "deadlineIso": "2027-01-13",
+      "deadlineType": "confirmed",
+      "deadlineLabel": "",
+      "deadlineNote": "",
+      "cycle": null,
+      "statusHint": "",
+      "sourceType": "official",
+      "sourceName": "University of Bath – Postgraduate Scholarships",
+      "verified": false,
+      "firstSeenAt": "2026-12-11T19:45:23.805Z",
+      "lastSeenAt": "2026-12-11T19:45:23.805Z",
+      "score": 18,
+      "status": "open",
+      "applicationStatus": "Open",
+      "applicationStatusCode": "open",
+      "deadline": "Closes 13 Jan 2027",
+      "nextDeadlineIso": "2027-01-13",
       "nextOpensIso": "",
       "estimated": false,
       "rolledOver": false
@@ -1302,7 +1300,7 @@
       "deadlineIso": "2027-01-19",
       "deadlineType": "confirmed",
       "deadlineLabel": "",
-      "deadlineNote": "Deadline auto-detected on the official page (2026-12-10). Double-check before applying.",
+      "deadlineNote": "Deadline auto-detected on the official page (2026-12-11). Double-check before applying.",
       "cycle": null,
       "sourceType": "curated",
       "sourceName": "Curated and verified",
@@ -1316,7 +1314,7 @@
       "nextOpensIso": "",
       "estimated": false,
       "rolledOver": false,
-      "lastCrawledAt": "2026-12-10T18:27:02.918Z",
+      "lastCrawledAt": "2026-12-11T19:45:23.805Z",
       "deadlineSource": "crawler"
     },
     {
@@ -1511,7 +1509,7 @@
       "nextOpensIso": "2026-10-01",
       "estimated": true,
       "rolledOver": false,
-      "lastCrawledAt": "2026-12-10T18:27:02.918Z"
+      "lastCrawledAt": "2026-12-11T19:45:23.805Z"
     },
     {
       "id": "vlir-uos-icp",
@@ -1610,7 +1608,7 @@
       "nextOpensIso": "",
       "estimated": false,
       "rolledOver": false,
-      "lastCrawledAt": "2026-12-10T18:27:02.918Z"
+      "lastCrawledAt": "2026-12-11T19:45:23.805Z"
     },
     {
       "id": "swedish-institute-sisgp",
@@ -1661,7 +1659,7 @@
       "nextOpensIso": "2026-10-16",
       "estimated": true,
       "rolledOver": false,
-      "lastCrawledAt": "2026-12-10T18:27:02.918Z"
+      "lastCrawledAt": "2026-12-11T19:45:23.805Z"
     },
     {
       "id": "monash-graduate",
@@ -1757,7 +1755,7 @@
       "nextOpensIso": "",
       "estimated": false,
       "rolledOver": false,
-      "lastCrawledAt": "2026-12-10T18:27:02.918Z"
+      "lastCrawledAt": "2026-12-11T19:45:23.805Z"
     },
     {
       "id": "master-mind-flanders",
@@ -1806,7 +1804,7 @@
       "nextOpensIso": "",
       "estimated": false,
       "rolledOver": false,
-      "lastCrawledAt": "2026-12-10T18:27:02.918Z"
+      "lastCrawledAt": "2026-12-11T19:45:23.805Z"
     },
     {
       "id": "chinese-government-csc",
@@ -1898,7 +1896,7 @@
       "sourceName": "Wageningen University – PhD Programme",
       "verified": false,
       "firstSeenAt": "2026-12-10T18:27:02.918Z",
-      "lastSeenAt": "2026-12-10T18:27:02.918Z",
+      "lastSeenAt": "2026-12-11T19:45:23.805Z",
       "score": 21,
       "status": "open",
       "applicationStatus": "Open",
@@ -2002,7 +2000,7 @@
       "sourceName": "jobs.ac.uk – Funded PhD Studentships",
       "verified": false,
       "firstSeenAt": "2026-12-10T18:27:02.918Z",
-      "lastSeenAt": "2026-12-10T18:27:02.918Z",
+      "lastSeenAt": "2026-12-11T19:45:23.805Z",
       "score": 18,
       "status": "open",
       "applicationStatus": "Open",
@@ -2195,7 +2193,7 @@
       "nextOpensIso": "2027-01-10",
       "estimated": true,
       "rolledOver": false,
-      "lastCrawledAt": "2026-12-10T18:27:02.918Z"
+      "lastCrawledAt": "2026-12-11T19:45:23.805Z"
     },
     {
       "id": "jj-wbgsp",
@@ -2343,7 +2341,7 @@
       "nextOpensIso": "2027-02-10",
       "estimated": true,
       "rolledOver": false,
-      "lastCrawledAt": "2026-12-10T18:27:02.918Z"
+      "lastCrawledAt": "2026-12-11T19:45:23.805Z"
     },
     {
       "id": "fulbright-iraq",
@@ -2543,8 +2541,7 @@
       "nextDeadlineIso": "2027-09-09",
       "nextOpensIso": "2027-04-15",
       "estimated": true,
-      "rolledOver": true,
-      "lastCrawledAt": "2026-12-10T18:27:02.918Z"
+      "rolledOver": true
     },
     {
       "id": "mccall-macbain",
@@ -2593,7 +2590,7 @@
       "nextOpensIso": "2027-06-01",
       "estimated": true,
       "rolledOver": true,
-      "lastCrawledAt": "2026-12-10T18:27:02.918Z"
+      "lastCrawledAt": "2026-12-11T19:45:23.805Z"
     },
     {
       "id": "rhodes",
@@ -2644,7 +2641,7 @@
       "nextOpensIso": "2027-06-01",
       "estimated": true,
       "rolledOver": false,
-      "lastCrawledAt": "2026-12-10T18:27:02.918Z"
+      "lastCrawledAt": "2026-12-11T19:45:23.805Z"
     },
     {
       "id": "chevening",
@@ -2694,7 +2691,8 @@
       "nextDeadlineIso": "2027-10-06",
       "nextOpensIso": "2027-08-04",
       "estimated": true,
-      "rolledOver": true
+      "rolledOver": true,
+      "lastCrawledAt": "2026-12-11T19:45:23.805Z"
     },
     {
       "id": "knight-hennessy",
@@ -2744,7 +2742,7 @@
       "nextOpensIso": "2027-06-01",
       "estimated": true,
       "rolledOver": true,
-      "lastCrawledAt": "2026-12-10T18:27:02.918Z"
+      "lastCrawledAt": "2026-12-11T19:45:23.805Z"
     },
     {
       "id": "daad-study-scholarships",
@@ -2941,7 +2939,7 @@
       "nextOpensIso": "2027-10-01",
       "estimated": true,
       "rolledOver": false,
-      "lastCrawledAt": "2026-12-10T18:27:02.918Z"
+      "lastCrawledAt": "2026-12-11T19:45:23.805Z"
     },
     {
       "id": "swiss-government-excellence",
@@ -2993,7 +2991,58 @@
       "nextOpensIso": "2027-08-20",
       "estimated": true,
       "rolledOver": false,
-      "lastCrawledAt": "2026-12-10T18:27:02.918Z"
+      "lastCrawledAt": "2026-12-11T19:45:23.805Z"
+    },
+    {
+      "id": "yenching-academy",
+      "sourceId": "yenching-academy",
+      "title": "Yenching Academy Fellowship",
+      "institution": "Peking University",
+      "country": "China",
+      "region": "Asia",
+      "location": "Beijing, China",
+      "degreeLevel": "Master's",
+      "fields": "China Studies (interdisciplinary)",
+      "funding": "full",
+      "coverage": [
+        "tuition",
+        "stipend",
+        "travel",
+        "housing",
+        "insurance"
+      ],
+      "benefits": "Tuition fees, on-campus accommodation, a monthly living stipend, medical insurance and one round-trip international airfare.",
+      "eligibility": "Outstanding graduates from all countries; around three-quarters of each cohort are international students.",
+      "iraqEligible": true,
+      "summary": "A fully funded interdisciplinary master's in China Studies at Peking University.",
+      "criteria": [
+        "A bachelor's degree by the start of the programme.",
+        "Interviews are held after the deadline."
+      ],
+      "requirements": [],
+      "url": "https://yenchingacademy.pku.edu.cn/ADMISSIONS.htm",
+      "applyUrl": "https://yenchingacademy.pku.edu.cn/ADMISSIONS.htm",
+      "opensIso": "2026-09-01",
+      "deadlineIso": "2026-11-30",
+      "deadlineType": "confirmed",
+      "deadlineLabel": "",
+      "deadlineNote": "The international deadline for the 2027 cohort was 30 Nov 2026. Applicants from Hong Kong, Macao and Taiwan: 8 Jan 2027.",
+      "cycle": {
+        "opens": "09-01",
+        "closes": "11-30"
+      },
+      "sourceType": "curated",
+      "sourceName": "Curated and verified",
+      "verified": true,
+      "verifiedAt": "2026-12-10",
+      "status": "upcoming",
+      "applicationStatus": "Upcoming",
+      "applicationStatusCode": "upcoming",
+      "deadline": "Opens ~Sep 2027",
+      "nextDeadlineIso": "2027-11-30",
+      "nextOpensIso": "2027-09-01",
+      "estimated": true,
+      "rolledOver": true
     },
     {
       "id": "e0c01315b339",
@@ -3041,7 +3090,7 @@
       "sourceName": "Nanyang Technological University – Research Scholarships",
       "verified": false,
       "firstSeenAt": "2026-12-10T18:27:02.918Z",
-      "lastSeenAt": "2026-12-10T18:27:02.918Z",
+      "lastSeenAt": "2026-12-11T19:45:23.805Z",
       "score": 18,
       "status": "upcoming",
       "applicationStatus": "Upcoming",
@@ -3144,7 +3193,7 @@
       "nextOpensIso": "",
       "estimated": false,
       "rolledOver": false,
-      "lastCrawledAt": "2026-12-10T18:27:02.918Z"
+      "lastCrawledAt": "2026-12-11T19:45:23.805Z"
     },
     {
       "id": "nus-research-scholarship",
@@ -3188,7 +3237,8 @@
       "nextDeadlineIso": "",
       "nextOpensIso": "",
       "estimated": false,
-      "rolledOver": false
+      "rolledOver": false,
+      "lastCrawledAt": "2026-12-11T19:45:23.805Z"
     },
     {
       "id": "manchester-presidents-doctoral",
@@ -3233,7 +3283,7 @@
       "nextOpensIso": "",
       "estimated": false,
       "rolledOver": false,
-      "lastCrawledAt": "2026-12-10T18:27:02.918Z"
+      "lastCrawledAt": "2026-12-11T19:45:23.805Z"
     },
     {
       "id": "ubc-four-year-fellowship",
@@ -3277,8 +3327,7 @@
       "nextDeadlineIso": "",
       "nextOpensIso": "",
       "estimated": false,
-      "rolledOver": false,
-      "lastCrawledAt": "2026-12-10T18:27:02.918Z"
+      "rolledOver": false
     },
     {
       "id": "toronto-phd-funding",
@@ -3323,7 +3372,7 @@
       "nextOpensIso": "",
       "estimated": false,
       "rolledOver": false,
-      "lastCrawledAt": "2026-12-10T18:27:02.918Z"
+      "lastCrawledAt": "2026-12-11T19:45:23.805Z"
     },
     {
       "id": "ab49f54ce44d",
@@ -3343,7 +3392,7 @@
       "benefits": "See the official page for the funding package.",
       "eligibility": "DUT Invites Talents From Around the World Dalian, Liaoning (CN) Annual salary:",
       "iraqEligible": null,
-      "summary": "$100,000 - $149,999 jobs. 52 PhD jobs to view and apply for now with Nature Careers",
+      "summary": "$100,000 - $149,999 jobs. 49 PhD jobs to view and apply for now with Nature Careers",
       "criteria": [
         "DUT Invites Talents From Around the World Dalian, Liaoning (CN) Annual salary:"
       ],
@@ -3361,7 +3410,7 @@
       "sourceName": "Nature Careers PhD positions",
       "verified": false,
       "firstSeenAt": "2026-12-10T18:27:02.918Z",
-      "lastSeenAt": "2026-12-10T18:27:02.918Z",
+      "lastSeenAt": "2026-12-11T19:45:23.805Z",
       "score": 12,
       "status": "unknown",
       "applicationStatus": "Check source",
@@ -3457,7 +3506,7 @@
       "sourceName": "Scholars4Dev",
       "verified": false,
       "firstSeenAt": "2026-12-10T18:27:02.918Z",
-      "lastSeenAt": "2026-12-10T18:27:02.918Z",
+      "lastSeenAt": "2026-12-11T19:45:23.805Z",
       "score": 16,
       "status": "unknown",
       "applicationStatus": "Check source",
@@ -3510,7 +3559,7 @@
       "sourceName": "Opportunities Corners",
       "verified": false,
       "firstSeenAt": "2026-12-10T18:27:02.918Z",
-      "lastSeenAt": "2026-12-10T18:27:02.918Z",
+      "lastSeenAt": "2026-12-11T19:45:23.805Z",
       "score": 16,
       "status": "unknown",
       "applicationStatus": "Check source",
@@ -3559,7 +3608,7 @@
       "sourceName": "Opportunities Corners",
       "verified": false,
       "firstSeenAt": "2026-12-10T18:27:02.918Z",
-      "lastSeenAt": "2026-12-10T18:27:02.918Z",
+      "lastSeenAt": "2026-12-11T19:45:23.805Z",
       "score": 16,
       "status": "unknown",
       "applicationStatus": "Check source",
@@ -3612,7 +3661,7 @@
       "sourceName": "Qatar University Graduate Admissions",
       "verified": false,
       "firstSeenAt": "2026-12-10T18:27:02.918Z",
-      "lastSeenAt": "2026-12-10T18:27:02.918Z",
+      "lastSeenAt": "2026-12-11T19:45:23.805Z",
       "score": 15,
       "status": "unknown",
       "applicationStatus": "Check source",
@@ -3663,7 +3712,7 @@
       "sourceName": "Qatar University Graduate Admissions",
       "verified": false,
       "firstSeenAt": "2026-12-10T18:27:02.918Z",
-      "lastSeenAt": "2026-12-10T18:27:02.918Z",
+      "lastSeenAt": "2026-12-11T19:45:23.805Z",
       "score": 15,
       "status": "unknown",
       "applicationStatus": "Check source",
@@ -3716,7 +3765,7 @@
       "sourceName": "Opportunities Corners",
       "verified": false,
       "firstSeenAt": "2026-12-10T18:27:02.918Z",
-      "lastSeenAt": "2026-12-10T18:27:02.918Z",
+      "lastSeenAt": "2026-12-11T19:45:23.805Z",
       "score": 16,
       "status": "unknown",
       "applicationStatus": "Check source",
@@ -3770,7 +3819,7 @@
       "sourceName": "Carnegie Mellon University – Graduate Fellowships",
       "verified": false,
       "firstSeenAt": "2026-12-10T18:27:02.918Z",
-      "lastSeenAt": "2026-12-10T18:27:02.918Z",
+      "lastSeenAt": "2026-12-11T19:45:23.805Z",
       "score": 15,
       "status": "unknown",
       "applicationStatus": "Check source",
@@ -3822,7 +3871,61 @@
       "sourceName": "Qatar University Graduate Admissions",
       "verified": false,
       "firstSeenAt": "2026-12-10T18:27:02.918Z",
-      "lastSeenAt": "2026-12-10T18:27:02.918Z",
+      "lastSeenAt": "2026-12-11T19:45:23.805Z",
+      "score": 15,
+      "status": "unknown",
+      "applicationStatus": "Check source",
+      "applicationStatusCode": "needs-review",
+      "deadline": "See official page",
+      "nextDeadlineIso": "",
+      "nextOpensIso": "",
+      "estimated": false,
+      "rolledOver": false
+    },
+    {
+      "id": "3c8193463938",
+      "sourceId": "bath-phd",
+      "title": "Studying at Bath as an international student",
+      "institution": "University of Bath – Postgraduate Scholarships",
+      "country": "United Kingdom",
+      "region": "United Kingdom",
+      "location": "Bath, United Kingdom",
+      "degreeLevel": "Master's",
+      "fields": "",
+      "funding": "full",
+      "coverage": [
+        "tuition",
+        "stipend"
+      ],
+      "benefits": "See the official page for the funding package.",
+      "eligibility": "The International Support Service offers practical advice, information, and support to international students.",
+      "iraqEligible": null,
+      "summary": "Discover what it's like to live and study at the University, from applying and funding your studies to joining our student community.",
+      "criteria": [
+        "The International Support Service offers practical advice, information, and support to international students.",
+        "Our policy on student recruitment, selection and admissions for undergraduate and postgraduate programmes of study that lead to an award or qualification.",
+        "An online programme for students looking to apply for undergraduate degree courses starting in September 2028.",
+        "For her postgraduate research degree, Leen Jabban, is researching sensory feedback for hand and arm prosthetics using non-invasive techniques."
+      ],
+      "requirements": [
+        "Our policy on student recruitment, selection and admissions for undergraduate and postgraduate programmes of study that lead to an award or qualification.",
+        "An online programme for students looking to apply for undergraduate degree courses starting in September 2028.",
+        "For her postgraduate research degree, Leen Jabban, is researching sensory feedback for hand and arm prosthetics using non-invasive techniques."
+      ],
+      "url": "https://www.bath.ac.uk/topics/studying-at-bath-as-an-international-student/",
+      "applyUrl": "https://www.bath.ac.uk/topics/studying-at-bath-as-an-international-student/",
+      "opensIso": "",
+      "deadlineIso": "",
+      "deadlineType": "",
+      "deadlineLabel": "",
+      "deadlineNote": "",
+      "cycle": null,
+      "statusHint": "",
+      "sourceType": "official",
+      "sourceName": "University of Bath – Postgraduate Scholarships",
+      "verified": false,
+      "firstSeenAt": "2026-12-11T19:45:23.805Z",
+      "lastSeenAt": "2026-12-11T19:45:23.805Z",
       "score": 15,
       "status": "unknown",
       "applicationStatus": "Check source",
@@ -3869,7 +3972,7 @@
       "sourceName": "University of Nottingham – Postgraduate Funding",
       "verified": false,
       "firstSeenAt": "2026-12-10T18:27:02.918Z",
-      "lastSeenAt": "2026-12-10T18:27:02.918Z",
+      "lastSeenAt": "2026-12-11T19:45:23.805Z",
       "score": 15,
       "status": "unknown",
       "applicationStatus": "Check source",
@@ -3917,7 +4020,7 @@
       "sourceName": "University of Sheffield – Postgraduate Research Funding",
       "verified": false,
       "firstSeenAt": "2026-04-22T14:24:18.537Z",
-      "lastSeenAt": "2026-12-10T18:27:02.918Z",
+      "lastSeenAt": "2026-12-11T19:45:23.805Z",
       "score": 15,
       "status": "unknown",
       "applicationStatus": "Check source",
@@ -3968,7 +4071,7 @@
       "sourceName": "Scholarship Roar",
       "verified": false,
       "firstSeenAt": "2026-12-10T18:27:02.918Z",
-      "lastSeenAt": "2026-12-10T18:27:02.918Z",
+      "lastSeenAt": "2026-12-11T19:45:23.805Z",
       "score": 18,
       "status": "closed",
       "applicationStatus": "Closed",
@@ -4023,7 +4126,7 @@
       "sourceName": "Scholarship Roar",
       "verified": false,
       "firstSeenAt": "2026-12-10T18:27:02.918Z",
-      "lastSeenAt": "2026-12-10T18:27:02.918Z",
+      "lastSeenAt": "2026-12-11T19:45:23.805Z",
       "score": 18,
       "status": "closed",
       "applicationStatus": "Closed",
@@ -4078,7 +4181,7 @@
       "sourceName": "Scholarship Roar",
       "verified": false,
       "firstSeenAt": "2026-12-10T18:27:02.918Z",
-      "lastSeenAt": "2026-12-10T18:27:02.918Z",
+      "lastSeenAt": "2026-12-11T19:45:23.805Z",
       "score": 18,
       "status": "closed",
       "applicationStatus": "Closed",
