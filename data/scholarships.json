@@ -1,16 +1,16 @@
 {
   "meta": {
-    "generatedAt": "2026-12-15T23:20:46.447Z",
+    "generatedAt": "2026-12-16T14:31:15.438Z",
     "runMode": "live",
     "cadence": "Every 12 hours",
-    "total": 75,
+    "total": 74,
     "curatedCount": 50,
-    "crawledCount": 25,
+    "crawledCount": 24,
     "freshCount": 58,
     "absorbedCount": 35,
     "counts": {
-      "open": 32,
-      "upcoming": 20,
+      "open": 27,
+      "upcoming": 24,
       "rolling": 3,
       "closed": 3,
       "unknown": 17
@@ -22,8 +22,8 @@
       "failedSources": 0,
       "discoveredUrls": 450,
       "discoveredUniversities": 0,
-      "fetchedPages": 334,
-      "failedPages": 116,
+      "fetchedPages": 330,
+      "failedPages": 120,
       "sources": [
         {
           "id": "a-star-singa",
@@ -153,7 +153,7 @@
         {
           "id": "euraxess",
           "label": "EURAXESS Jobs (PhD)",
-          "candidateUrls": 19
+          "candidateUrls": 18
         },
         {
           "id": "findaphd",
@@ -338,7 +338,7 @@
         {
           "id": "mit-graduate",
           "label": "MIT – Graduate Fellowships and Funding",
-          "candidateUrls": 8
+          "candidateUrls": 2
         },
         {
           "id": "monash-scholarships",
@@ -627,199 +627,6 @@
   ],
   "items": [
     {
-      "id": "mbzuai-graduate",
-      "sourceId": "mbzuai",
-      "title": "MBZUAI Graduate Scholarship",
-      "institution": "Mohamed bin Zayed University of Artificial Intelligence",
-      "country": "United Arab Emirates",
-      "region": "Middle East",
-      "location": "Abu Dhabi, UAE",
-      "degreeLevel": "Master's & PhD",
-      "fields": "Artificial intelligence, machine learning, robotics and related fields",
-      "funding": "full",
-      "coverage": [
-        "tuition",
-        "stipend",
-        "insurance"
-      ],
-      "benefits": "Full tuition and a monthly stipend (AED 15,500 for international MSc students, AED 17,500 for PhD students), with health insurance and other benefits.",
-      "eligibility": "Applicants of any nationality admitted to a research MSc or PhD. The fee-based Master in Applied AI is not funded.",
-      "iraqEligible": true,
-      "summary": "Research MSc and PhD programmes in AI at a graduate-only university in Abu Dhabi, fully funded for admitted students.",
-      "criteria": [
-        "Apply for admission; funding is part of the offer.",
-        "Shortlisted applicants may have a technical interview."
-      ],
-      "requirements": [],
-      "url": "https://mbzuai.ac.ae/study/admission-process",
-      "applyUrl": "https://mbzuai.ac.ae/study/admission-process",
-      "opensIso": "2026-09-01",
-      "deadlineIso": "2026-12-15",
-      "deadlineType": "confirmed",
-      "deadlineLabel": "",
-      "deadlineNote": "Fall 2027: most programmes close 15 Dec 2026 (5 pm GST); Computational Biology closes 22 Jan 2027.",
-      "cycle": {
-        "opens": "09-01",
-        "closes": "12-15"
-      },
-      "sourceType": "curated",
-      "sourceName": "Curated and verified",
-      "verified": true,
-      "verifiedAt": "2026-12-10",
-      "status": "open",
-      "applicationStatus": "Open",
-      "applicationStatusCode": "open",
-      "deadline": "Closes 15 Dec 2026",
-      "nextDeadlineIso": "2026-12-15",
-      "nextOpensIso": "2026-09-01",
-      "estimated": false,
-      "rolledOver": false
-    },
-    {
-      "id": "mit-phd-funding",
-      "sourceId": "mit-graduate",
-      "title": "MIT PhD Funding (Fellowships & Assistantships)",
-      "institution": "Massachusetts Institute of Technology",
-      "country": "United States",
-      "region": "North America",
-      "location": "Cambridge, Massachusetts",
-      "degreeLevel": "PhD",
-      "fields": "Science, engineering, economics and more",
-      "funding": "full",
-      "coverage": [
-        "tuition",
-        "stipend",
-        "insurance"
-      ],
-      "benefits": "Most doctoral students are funded through fellowships or research/teaching assistantships that cover tuition, a monthly stipend and health insurance.",
-      "eligibility": "Applicants of any nationality. Funding comes with admission to most PhD programmes; there is no separate scholarship application.",
-      "iraqEligible": true,
-      "summary": "Admitted MIT PhD students in most departments receive full financial support for their doctoral studies.",
-      "criteria": [
-        "Apply directly to the PhD programme by its deadline."
-      ],
-      "requirements": [],
-      "url": "https://gradadmissions.mit.edu/financial-support/fellowships",
-      "applyUrl": "https://gradadmissions.mit.edu/",
-      "opensIso": "",
-      "deadlineIso": "",
-      "deadlineType": "varies",
-      "deadlineLabel": "Programme deadlines, mostly 1–15 December",
-      "deadlineNote": "Each department sets its own deadline, mostly between 1 and 15 December.",
-      "cycle": {
-        "opens": "09-15",
-        "closes": "12-15"
-      },
-      "sourceType": "curated",
-      "sourceName": "Curated and verified",
-      "verified": true,
-      "verifiedAt": "2026-12-10",
-      "status": "open",
-      "applicationStatus": "Open",
-      "applicationStatusCode": "open",
-      "deadline": "Programme deadlines, mostly 1–15 December",
-      "nextDeadlineIso": "2026-12-15",
-      "nextOpensIso": "2026-09-15",
-      "estimated": true,
-      "rolledOver": false
-    },
-    {
-      "id": "princeton-phd-funding",
-      "sourceId": "princeton-graduate",
-      "title": "Princeton PhD Funding",
-      "institution": "Princeton University Graduate School",
-      "country": "United States",
-      "region": "North America",
-      "location": "Princeton, New Jersey",
-      "degreeLevel": "PhD",
-      "fields": "Any PhD programme",
-      "funding": "full",
-      "coverage": [
-        "tuition",
-        "stipend",
-        "insurance"
-      ],
-      "benefits": "Full tuition and a living stipend for the expected length of the PhD, with student health coverage.",
-      "eligibility": "All admitted PhD students regardless of nationality; funding is part of the admission offer.",
-      "iraqEligible": true,
-      "summary": "Princeton guarantees full funding to admitted doctoral students for the regular length of their programme.",
-      "criteria": [
-        "Apply directly to the PhD programme by its deadline."
-      ],
-      "requirements": [],
-      "url": "https://gradschool.princeton.edu/costs-funding/sources-funding/university-fellowships",
-      "applyUrl": "https://gradschool.princeton.edu/",
-      "opensIso": "",
-      "deadlineIso": "",
-      "deadlineType": "varies",
-      "deadlineLabel": "Programme deadlines, mostly 1–15 December",
-      "deadlineNote": "Each programme sets its own deadline, mostly between 1 and 15 December.",
-      "cycle": {
-        "opens": "09-15",
-        "closes": "12-15"
-      },
-      "sourceType": "curated",
-      "sourceName": "Curated and verified",
-      "verified": true,
-      "verifiedAt": "2026-12-10",
-      "status": "open",
-      "applicationStatus": "Open",
-      "applicationStatusCode": "open",
-      "deadline": "Programme deadlines, mostly 1–15 December",
-      "nextDeadlineIso": "2026-12-15",
-      "nextOpensIso": "2026-09-15",
-      "estimated": true,
-      "rolledOver": false
-    },
-    {
-      "id": "yale-phd-funding",
-      "sourceId": "yale-graduate",
-      "title": "Yale PhD Fellowship Package",
-      "institution": "Yale Graduate School of Arts & Sciences",
-      "country": "United States",
-      "region": "North America",
-      "location": "New Haven, Connecticut",
-      "degreeLevel": "PhD",
-      "fields": "Arts, humanities, sciences and social sciences",
-      "funding": "full",
-      "coverage": [
-        "tuition",
-        "stipend",
-        "insurance"
-      ],
-      "benefits": "Full tuition, an annual stipend and health coverage for the standard length of the PhD.",
-      "eligibility": "All admitted PhD students regardless of nationality; funding is part of the admission offer.",
-      "iraqEligible": true,
-      "summary": "Every PhD student admitted to Yale GSAS receives a multi-year funding package.",
-      "criteria": [
-        "Apply directly to the PhD programme by its deadline."
-      ],
-      "requirements": [],
-      "url": "https://gsas.yale.edu/financial-support",
-      "applyUrl": "https://gsas.yale.edu/",
-      "opensIso": "",
-      "deadlineIso": "",
-      "deadlineType": "varies",
-      "deadlineLabel": "Programme deadlines, mostly 1–15 December",
-      "deadlineNote": "Each programme sets its own deadline, mostly between 1 and 15 December.",
-      "cycle": {
-        "opens": "09-15",
-        "closes": "12-15"
-      },
-      "sourceType": "curated",
-      "sourceName": "Curated and verified",
-      "verified": true,
-      "verifiedAt": "2026-12-10",
-      "status": "open",
-      "applicationStatus": "Open",
-      "applicationStatusCode": "open",
-      "deadline": "Programme deadlines, mostly 1–15 December",
-      "nextDeadlineIso": "2026-12-15",
-      "nextOpensIso": "2026-09-15",
-      "estimated": true,
-      "rolledOver": false
-    },
-    {
       "id": "15ddea1b70af",
       "sourceId": "scholars4dev",
       "title": "ASEAN Undergraduate Scholarships at National University of Singapore 2027-2028",
@@ -862,7 +669,7 @@
       "sourceName": "Scholars4Dev",
       "verified": false,
       "firstSeenAt": "2026-12-14T19:30:38.331Z",
-      "lastSeenAt": "2026-12-15T23:20:46.447Z",
+      "lastSeenAt": "2026-12-16T14:31:15.438Z",
       "score": 19,
       "status": "open",
       "applicationStatus": "Open",
@@ -916,7 +723,7 @@
       "sourceName": "Nanyang Technological University – Research Scholarships",
       "verified": false,
       "firstSeenAt": "2026-12-10T18:27:02.918Z",
-      "lastSeenAt": "2026-12-15T23:20:46.447Z",
+      "lastSeenAt": "2026-12-16T14:31:15.438Z",
       "score": 21,
       "status": "open",
       "applicationStatus": "Open",
@@ -976,7 +783,7 @@
       "nextOpensIso": "2026-09-28",
       "estimated": false,
       "rolledOver": false,
-      "lastCrawledAt": "2026-12-15T23:20:46.447Z"
+      "lastCrawledAt": "2026-12-16T14:31:15.438Z"
     },
     {
       "id": "814f75da20c1",
@@ -1021,7 +828,7 @@
       "sourceName": "Scholars4Dev",
       "verified": false,
       "firstSeenAt": "2026-12-14T19:30:38.331Z",
-      "lastSeenAt": "2026-12-15T23:20:46.447Z",
+      "lastSeenAt": "2026-12-16T14:31:15.438Z",
       "score": 19,
       "status": "open",
       "applicationStatus": "Open",
@@ -1079,7 +886,7 @@
       "nextOpensIso": "",
       "estimated": false,
       "rolledOver": false,
-      "lastCrawledAt": "2026-12-15T23:20:46.447Z"
+      "lastCrawledAt": "2026-12-16T14:31:15.438Z"
     },
     {
       "id": "gates-cambridge",
@@ -1131,7 +938,7 @@
       "nextOpensIso": "",
       "estimated": false,
       "rolledOver": false,
-      "lastCrawledAt": "2026-12-15T23:20:46.447Z"
+      "lastCrawledAt": "2026-12-16T14:31:15.438Z"
     },
     {
       "id": "isdb-scholarships",
@@ -1266,63 +1073,13 @@
       "sourceName": "jobs.ac.uk – Funded PhD Studentships",
       "verified": false,
       "firstSeenAt": "2026-12-10T18:27:02.918Z",
-      "lastSeenAt": "2026-12-15T23:20:46.447Z",
+      "lastSeenAt": "2026-12-16T14:31:15.438Z",
       "score": 19,
       "status": "open",
       "applicationStatus": "Open",
       "applicationStatusCode": "open",
       "deadline": "Closes 8 Jan 2027",
       "nextDeadlineIso": "2027-01-08",
-      "nextOpensIso": "",
-      "estimated": false,
-      "rolledOver": false
-    },
-    {
-      "id": "25255de4a544",
-      "sourceId": "bath-phd",
-      "title": "Sport (Sports Performance) FdSc with option to progress to one-year BSc",
-      "institution": "University of Bath – Postgraduate Scholarships",
-      "country": "United Kingdom",
-      "region": "United Kingdom",
-      "location": "Bath, United Kingdom",
-      "degreeLevel": "Master's & PhD",
-      "fields": "",
-      "funding": "full",
-      "coverage": [
-        "tuition",
-        "stipend"
-      ],
-      "benefits": "See the official page for the funding package.",
-      "eligibility": "If you wish to practise your profession outside the United Kingdom, you are advised to confirm that the UK professional qualification you seek is valid in the country in which you are intending to work.",
-      "iraqEligible": null,
-      "summary": "Combine your practical sports expertise as an athlete, coach or practitioner, with the advanced study of factors that influence high-performance sport.",
-      "criteria": [
-        "If you wish to practise your profession outside the United Kingdom, you are advised to confirm that the UK professional qualification you seek is valid in the country in which you are intending to work.",
-        "The requirements to practise a profession vary from country to country."
-      ],
-      "requirements": [
-        "The requirements to practise a profession vary from country to country."
-      ],
-      "url": "https://www.bath.ac.uk/courses/undergraduate-2027/sport-exercise-and-health/fdsc-sport-sports-performance-with-option-to-progress-to-one-year-bsc/",
-      "applyUrl": "https://www.bath.ac.uk/guides/understanding-contextual-admissions-for-undergraduate-applicants/",
-      "opensIso": "",
-      "deadlineIso": "2027-01-13",
-      "deadlineType": "confirmed",
-      "deadlineLabel": "",
-      "deadlineNote": "",
-      "cycle": null,
-      "statusHint": "",
-      "sourceType": "official",
-      "sourceName": "University of Bath – Postgraduate Scholarships",
-      "verified": false,
-      "firstSeenAt": "2026-12-15T23:20:46.447Z",
-      "lastSeenAt": "2026-12-15T23:20:46.447Z",
-      "score": 18,
-      "status": "open",
-      "applicationStatus": "Open",
-      "applicationStatusCode": "open",
-      "deadline": "Closes 13 Jan 2027",
-      "nextDeadlineIso": "2027-01-13",
       "nextOpensIso": "",
       "estimated": false,
       "rolledOver": false
@@ -1407,7 +1164,7 @@
       "deadlineIso": "2027-01-19",
       "deadlineType": "confirmed",
       "deadlineLabel": "",
-      "deadlineNote": "Deadline auto-detected on the official page (2026-12-15). Double-check before applying.",
+      "deadlineNote": "Deadline auto-detected on the official page (2026-12-16). Double-check before applying.",
       "cycle": null,
       "sourceType": "curated",
       "sourceName": "Curated and verified",
@@ -1421,7 +1178,7 @@
       "nextOpensIso": "",
       "estimated": false,
       "rolledOver": false,
-      "lastCrawledAt": "2026-12-15T23:20:46.447Z",
+      "lastCrawledAt": "2026-12-16T14:31:15.438Z",
       "deadlineSource": "crawler"
     },
     {
@@ -1616,7 +1373,7 @@
       "nextOpensIso": "2026-10-01",
       "estimated": true,
       "rolledOver": false,
-      "lastCrawledAt": "2026-12-15T23:20:46.447Z"
+      "lastCrawledAt": "2026-12-16T14:31:15.438Z"
     },
     {
       "id": "vlir-uos-icp",
@@ -1715,7 +1472,7 @@
       "nextOpensIso": "",
       "estimated": false,
       "rolledOver": false,
-      "lastCrawledAt": "2026-12-15T23:20:46.447Z"
+      "lastCrawledAt": "2026-12-16T14:31:15.438Z"
     },
     {
       "id": "b5062b3f6f25",
@@ -1761,7 +1518,7 @@
       "sourceName": "Scholars4Dev",
       "verified": false,
       "firstSeenAt": "2026-12-14T19:30:38.331Z",
-      "lastSeenAt": "2026-12-15T23:20:46.447Z",
+      "lastSeenAt": "2026-12-16T14:31:15.438Z",
       "score": 19,
       "status": "open",
       "applicationStatus": "Open",
@@ -1821,7 +1578,7 @@
       "nextOpensIso": "2026-10-16",
       "estimated": true,
       "rolledOver": false,
-      "lastCrawledAt": "2026-12-15T23:20:46.447Z"
+      "lastCrawledAt": "2026-12-16T14:31:15.438Z"
     },
     {
       "id": "monash-graduate",
@@ -1917,7 +1674,7 @@
       "nextOpensIso": "",
       "estimated": false,
       "rolledOver": false,
-      "lastCrawledAt": "2026-12-15T23:20:46.447Z"
+      "lastCrawledAt": "2026-12-16T14:31:15.438Z"
     },
     {
       "id": "master-mind-flanders",
@@ -1966,7 +1723,7 @@
       "nextOpensIso": "",
       "estimated": false,
       "rolledOver": false,
-      "lastCrawledAt": "2026-12-15T23:20:46.447Z"
+      "lastCrawledAt": "2026-12-16T14:31:15.438Z"
     },
     {
       "id": "020dfa1520bf",
@@ -2109,7 +1866,7 @@
       "sourceName": "Wageningen University – PhD Programme",
       "verified": false,
       "firstSeenAt": "2026-12-10T18:27:02.918Z",
-      "lastSeenAt": "2026-12-15T23:20:46.447Z",
+      "lastSeenAt": "2026-12-16T14:31:15.438Z",
       "score": 21,
       "status": "open",
       "applicationStatus": "Open",
@@ -2213,7 +1970,7 @@
       "sourceName": "jobs.ac.uk – Funded PhD Studentships",
       "verified": false,
       "firstSeenAt": "2026-12-10T18:27:02.918Z",
-      "lastSeenAt": "2026-12-15T23:20:46.447Z",
+      "lastSeenAt": "2026-12-16T14:31:15.438Z",
       "score": 18,
       "status": "open",
       "applicationStatus": "Open",
@@ -2406,7 +2163,7 @@
       "nextOpensIso": "2027-01-10",
       "estimated": true,
       "rolledOver": false,
-      "lastCrawledAt": "2026-12-15T23:20:46.447Z"
+      "lastCrawledAt": "2026-12-16T14:31:15.438Z"
     },
     {
       "id": "jj-wbgsp",
@@ -2554,7 +2311,7 @@
       "nextOpensIso": "2027-02-10",
       "estimated": true,
       "rolledOver": false,
-      "lastCrawledAt": "2026-12-15T23:20:46.447Z"
+      "lastCrawledAt": "2026-12-16T14:31:15.438Z"
     },
     {
       "id": "fulbright-iraq",
@@ -2755,7 +2512,7 @@
       "nextOpensIso": "2027-04-15",
       "estimated": true,
       "rolledOver": true,
-      "lastCrawledAt": "2026-12-15T23:20:46.447Z"
+      "lastCrawledAt": "2026-12-16T14:31:15.438Z"
     },
     {
       "id": "mccall-macbain",
@@ -2804,7 +2561,7 @@
       "nextOpensIso": "2027-06-01",
       "estimated": true,
       "rolledOver": true,
-      "lastCrawledAt": "2026-12-15T23:20:46.447Z"
+      "lastCrawledAt": "2026-12-16T14:31:15.438Z"
     },
     {
       "id": "rhodes",
@@ -2855,7 +2612,7 @@
       "nextOpensIso": "2027-06-01",
       "estimated": true,
       "rolledOver": false,
-      "lastCrawledAt": "2026-12-15T23:20:46.447Z"
+      "lastCrawledAt": "2026-12-16T14:31:15.438Z"
     },
     {
       "id": "chevening",
@@ -2906,7 +2663,7 @@
       "nextOpensIso": "2027-08-04",
       "estimated": true,
       "rolledOver": true,
-      "lastCrawledAt": "2026-12-15T23:20:46.447Z"
+      "lastCrawledAt": "2026-12-16T14:31:15.438Z"
     },
     {
       "id": "knight-hennessy",
@@ -2956,7 +2713,7 @@
       "nextOpensIso": "2027-06-01",
       "estimated": true,
       "rolledOver": true,
-      "lastCrawledAt": "2026-12-15T23:20:46.447Z"
+      "lastCrawledAt": "2026-12-16T14:31:15.438Z"
     },
     {
       "id": "daad-study-scholarships",
@@ -3153,7 +2910,7 @@
       "nextOpensIso": "2027-10-01",
       "estimated": true,
       "rolledOver": false,
-      "lastCrawledAt": "2026-12-15T23:20:46.447Z"
+      "lastCrawledAt": "2026-12-16T14:31:15.438Z"
     },
     {
       "id": "swiss-government-excellence",
@@ -3205,7 +2962,7 @@
       "nextOpensIso": "2027-08-20",
       "estimated": true,
       "rolledOver": false,
-      "lastCrawledAt": "2026-12-15T23:20:46.447Z"
+      "lastCrawledAt": "2026-12-16T14:31:15.438Z"
     },
     {
       "id": "yenching-academy",
@@ -3304,7 +3061,7 @@
       "sourceName": "Nanyang Technological University – Research Scholarships",
       "verified": false,
       "firstSeenAt": "2026-12-10T18:27:02.918Z",
-      "lastSeenAt": "2026-12-15T23:20:46.447Z",
+      "lastSeenAt": "2026-12-16T14:31:15.438Z",
       "score": 18,
       "status": "upcoming",
       "applicationStatus": "Upcoming",
@@ -3365,6 +3122,199 @@
       "rolledOver": true
     },
     {
+      "id": "mbzuai-graduate",
+      "sourceId": "mbzuai",
+      "title": "MBZUAI Graduate Scholarship",
+      "institution": "Mohamed bin Zayed University of Artificial Intelligence",
+      "country": "United Arab Emirates",
+      "region": "Middle East",
+      "location": "Abu Dhabi, UAE",
+      "degreeLevel": "Master's & PhD",
+      "fields": "Artificial intelligence, machine learning, robotics and related fields",
+      "funding": "full",
+      "coverage": [
+        "tuition",
+        "stipend",
+        "insurance"
+      ],
+      "benefits": "Full tuition and a monthly stipend (AED 15,500 for international MSc students, AED 17,500 for PhD students), with health insurance and other benefits.",
+      "eligibility": "Applicants of any nationality admitted to a research MSc or PhD. The fee-based Master in Applied AI is not funded.",
+      "iraqEligible": true,
+      "summary": "Research MSc and PhD programmes in AI at a graduate-only university in Abu Dhabi, fully funded for admitted students.",
+      "criteria": [
+        "Apply for admission; funding is part of the offer.",
+        "Shortlisted applicants may have a technical interview."
+      ],
+      "requirements": [],
+      "url": "https://mbzuai.ac.ae/study/admission-process",
+      "applyUrl": "https://mbzuai.ac.ae/study/admission-process",
+      "opensIso": "2026-09-01",
+      "deadlineIso": "2026-12-15",
+      "deadlineType": "confirmed",
+      "deadlineLabel": "",
+      "deadlineNote": "Fall 2027: most programmes close 15 Dec 2026 (5 pm GST); Computational Biology closes 22 Jan 2027.",
+      "cycle": {
+        "opens": "09-01",
+        "closes": "12-15"
+      },
+      "sourceType": "curated",
+      "sourceName": "Curated and verified",
+      "verified": true,
+      "verifiedAt": "2026-12-10",
+      "status": "upcoming",
+      "applicationStatus": "Upcoming",
+      "applicationStatusCode": "upcoming",
+      "deadline": "Opens ~Sep 2027",
+      "nextDeadlineIso": "2027-12-15",
+      "nextOpensIso": "2027-09-01",
+      "estimated": true,
+      "rolledOver": true
+    },
+    {
+      "id": "mit-phd-funding",
+      "sourceId": "mit-graduate",
+      "title": "MIT PhD Funding (Fellowships & Assistantships)",
+      "institution": "Massachusetts Institute of Technology",
+      "country": "United States",
+      "region": "North America",
+      "location": "Cambridge, Massachusetts",
+      "degreeLevel": "PhD",
+      "fields": "Science, engineering, economics and more",
+      "funding": "full",
+      "coverage": [
+        "tuition",
+        "stipend",
+        "insurance"
+      ],
+      "benefits": "Most doctoral students are funded through fellowships or research/teaching assistantships that cover tuition, a monthly stipend and health insurance.",
+      "eligibility": "Applicants of any nationality. Funding comes with admission to most PhD programmes; there is no separate scholarship application.",
+      "iraqEligible": true,
+      "summary": "Admitted MIT PhD students in most departments receive full financial support for their doctoral studies.",
+      "criteria": [
+        "Apply directly to the PhD programme by its deadline."
+      ],
+      "requirements": [],
+      "url": "https://gradadmissions.mit.edu/financial-support/fellowships",
+      "applyUrl": "https://gradadmissions.mit.edu/",
+      "opensIso": "",
+      "deadlineIso": "",
+      "deadlineType": "varies",
+      "deadlineLabel": "Programme deadlines, mostly 1–15 December",
+      "deadlineNote": "Each department sets its own deadline, mostly between 1 and 15 December.",
+      "cycle": {
+        "opens": "09-15",
+        "closes": "12-15"
+      },
+      "sourceType": "curated",
+      "sourceName": "Curated and verified",
+      "verified": true,
+      "verifiedAt": "2026-12-10",
+      "status": "upcoming",
+      "applicationStatus": "Upcoming",
+      "applicationStatusCode": "upcoming",
+      "deadline": "Programme deadlines, mostly 1–15 December",
+      "nextDeadlineIso": "2027-12-15",
+      "nextOpensIso": "2027-09-15",
+      "estimated": true,
+      "rolledOver": false
+    },
+    {
+      "id": "princeton-phd-funding",
+      "sourceId": "princeton-graduate",
+      "title": "Princeton PhD Funding",
+      "institution": "Princeton University Graduate School",
+      "country": "United States",
+      "region": "North America",
+      "location": "Princeton, New Jersey",
+      "degreeLevel": "PhD",
+      "fields": "Any PhD programme",
+      "funding": "full",
+      "coverage": [
+        "tuition",
+        "stipend",
+        "insurance"
+      ],
+      "benefits": "Full tuition and a living stipend for the expected length of the PhD, with student health coverage.",
+      "eligibility": "All admitted PhD students regardless of nationality; funding is part of the admission offer.",
+      "iraqEligible": true,
+      "summary": "Princeton guarantees full funding to admitted doctoral students for the regular length of their programme.",
+      "criteria": [
+        "Apply directly to the PhD programme by its deadline."
+      ],
+      "requirements": [],
+      "url": "https://gradschool.princeton.edu/costs-funding/sources-funding/university-fellowships",
+      "applyUrl": "https://gradschool.princeton.edu/",
+      "opensIso": "",
+      "deadlineIso": "",
+      "deadlineType": "varies",
+      "deadlineLabel": "Programme deadlines, mostly 1–15 December",
+      "deadlineNote": "Each programme sets its own deadline, mostly between 1 and 15 December.",
+      "cycle": {
+        "opens": "09-15",
+        "closes": "12-15"
+      },
+      "sourceType": "curated",
+      "sourceName": "Curated and verified",
+      "verified": true,
+      "verifiedAt": "2026-12-10",
+      "status": "upcoming",
+      "applicationStatus": "Upcoming",
+      "applicationStatusCode": "upcoming",
+      "deadline": "Programme deadlines, mostly 1–15 December",
+      "nextDeadlineIso": "2027-12-15",
+      "nextOpensIso": "2027-09-15",
+      "estimated": true,
+      "rolledOver": false
+    },
+    {
+      "id": "yale-phd-funding",
+      "sourceId": "yale-graduate",
+      "title": "Yale PhD Fellowship Package",
+      "institution": "Yale Graduate School of Arts & Sciences",
+      "country": "United States",
+      "region": "North America",
+      "location": "New Haven, Connecticut",
+      "degreeLevel": "PhD",
+      "fields": "Arts, humanities, sciences and social sciences",
+      "funding": "full",
+      "coverage": [
+        "tuition",
+        "stipend",
+        "insurance"
+      ],
+      "benefits": "Full tuition, an annual stipend and health coverage for the standard length of the PhD.",
+      "eligibility": "All admitted PhD students regardless of nationality; funding is part of the admission offer.",
+      "iraqEligible": true,
+      "summary": "Every PhD student admitted to Yale GSAS receives a multi-year funding package.",
+      "criteria": [
+        "Apply directly to the PhD programme by its deadline."
+      ],
+      "requirements": [],
+      "url": "https://gsas.yale.edu/financial-support",
+      "applyUrl": "https://gsas.yale.edu/",
+      "opensIso": "",
+      "deadlineIso": "",
+      "deadlineType": "varies",
+      "deadlineLabel": "Programme deadlines, mostly 1–15 December",
+      "deadlineNote": "Each programme sets its own deadline, mostly between 1 and 15 December.",
+      "cycle": {
+        "opens": "09-15",
+        "closes": "12-15"
+      },
+      "sourceType": "curated",
+      "sourceName": "Curated and verified",
+      "verified": true,
+      "verifiedAt": "2026-12-10",
+      "status": "upcoming",
+      "applicationStatus": "Upcoming",
+      "applicationStatusCode": "upcoming",
+      "deadline": "Programme deadlines, mostly 1–15 December",
+      "nextDeadlineIso": "2027-12-15",
+      "nextOpensIso": "2027-09-15",
+      "estimated": true,
+      "rolledOver": false
+    },
+    {
       "id": "anu-research",
       "sourceId": "anu-scholarships",
       "title": "ANU University Research Scholarships",
@@ -3407,7 +3357,7 @@
       "nextOpensIso": "",
       "estimated": false,
       "rolledOver": false,
-      "lastCrawledAt": "2026-12-15T23:20:46.447Z"
+      "lastCrawledAt": "2026-12-16T14:31:15.438Z"
     },
     {
       "id": "nus-research-scholarship",
@@ -3452,7 +3402,7 @@
       "nextOpensIso": "",
       "estimated": false,
       "rolledOver": false,
-      "lastCrawledAt": "2026-12-15T23:20:46.447Z"
+      "lastCrawledAt": "2026-12-16T14:31:15.438Z"
     },
     {
       "id": "manchester-presidents-doctoral",
@@ -3497,7 +3447,7 @@
       "nextOpensIso": "",
       "estimated": false,
       "rolledOver": false,
-      "lastCrawledAt": "2026-12-15T23:20:46.447Z"
+      "lastCrawledAt": "2026-12-16T14:31:15.438Z"
     },
     {
       "id": "ubc-four-year-fellowship",
@@ -3542,7 +3492,7 @@
       "nextOpensIso": "",
       "estimated": false,
       "rolledOver": false,
-      "lastCrawledAt": "2026-12-15T23:20:46.447Z"
+      "lastCrawledAt": "2026-12-16T14:31:15.438Z"
     },
     {
       "id": "toronto-phd-funding",
@@ -3587,7 +3537,7 @@
       "nextOpensIso": "",
       "estimated": false,
       "rolledOver": false,
-      "lastCrawledAt": "2026-12-15T23:20:46.447Z"
+      "lastCrawledAt": "2026-12-16T14:31:15.438Z"
     },
     {
       "id": "ab49f54ce44d",
@@ -3607,7 +3557,7 @@
       "benefits": "See the official page for the funding package.",
       "eligibility": "DUT Invites Talents From Around the World Dalian, Liaoning (CN) Annual salary:",
       "iraqEligible": null,
-      "summary": "$100,000 - $149,999 jobs. 46 PhD jobs to view and apply for now with Nature Careers",
+      "summary": "$100,000 - $149,999 jobs. 44 PhD jobs to view and apply for now with Nature Careers",
       "criteria": [
         "DUT Invites Talents From Around the World Dalian, Liaoning (CN) Annual salary:"
       ],
@@ -3625,7 +3575,7 @@
       "sourceName": "Nature Careers PhD positions",
       "verified": false,
       "firstSeenAt": "2026-12-10T18:27:02.918Z",
-      "lastSeenAt": "2026-12-15T23:20:46.447Z",
+      "lastSeenAt": "2026-12-16T14:31:15.438Z",
       "score": 12,
       "status": "unknown",
       "applicationStatus": "Check source",
@@ -3641,23 +3591,23 @@
       "sourceId": "wemakescholars",
       "title": "26,000+ International Scholarships for Indian Students",
       "institution": "WeMakeScholars",
-      "country": "China",
-      "region": "Asia",
-      "location": "China",
-      "degreeLevel": "Master's",
+      "country": "United States",
+      "region": "North America",
+      "location": "United States",
+      "degreeLevel": "Master's & PhD",
       "fields": "",
       "funding": "",
       "coverage": [],
       "benefits": "Find fully funded and partial scholarships by country, degree, and eligibility.",
-      "eligibility": "Open to all international applicants Masters, Training & Short courses NZD 9,920 • Bachelors, Masters, PhD Scholarships That Fund Your Study Abroad Choose from 26,000+ verified scholarships, offered as government, private trust and university-specific scholarships.",
+      "eligibility": "Presidential Scholarships for International Students at Babson College 2026 Duke Law India Masters scholarship 2027 IHE Delft Institute for Water Education Masters Scholarship 2027 Design Engineering PhD Scholarship at Imperial College London 2027 Not eligible for this scholarship?",
       "iraqEligible": null,
       "summary": "Discover 26,000+ verified study abroad scholarships for Indian students. Find fully funded and partial scholarships by country, degree, and eligibility. Apply now!",
       "criteria": [
-        "Open to all international applicants Masters, Training & Short courses NZD 9,920 • Bachelors, Masters, PhD Scholarships That Fund Your Study Abroad Choose from 26,000+ verified scholarships, offered as government, private trust and university-specific scholarships.",
-        "Heddens Scholarship in Mathematics Education at Kent State University 2027 Most students fund their degree by stacking 3-4 awards."
+        "Presidential Scholarships for International Students at Babson College 2026 Duke Law India Masters scholarship 2027 IHE Delft Institute for Water Education Masters Scholarship 2027 Design Engineering PhD Scholarship at Imperial College London 2027 Not eligible for this scholarship?",
+        "Marshall Endowed Scholarship Fund in Math at University of Colorado Boulder 2027 Most students fund their degree by stacking 3-4 awards."
       ],
       "requirements": [
-        "Heddens Scholarship in Mathematics Education at Kent State University 2027 Most students fund their degree by stacking 3-4 awards."
+        "Marshall Endowed Scholarship Fund in Math at University of Colorado Boulder 2027 Most students fund their degree by stacking 3-4 awards."
       ],
       "url": "https://www.wemakescholars.com/scholarship",
       "applyUrl": "https://www.wemakescholars.com/scholarship",
@@ -3672,8 +3622,8 @@
       "sourceName": "WeMakeScholars",
       "verified": false,
       "firstSeenAt": "2026-12-10T18:27:02.918Z",
-      "lastSeenAt": "2026-12-12T18:26:26.992Z",
-      "score": 13,
+      "lastSeenAt": "2026-12-16T14:31:15.438Z",
+      "score": 16,
       "status": "unknown",
       "applicationStatus": "Check source",
       "applicationStatusCode": "needs-review",
@@ -3719,7 +3669,7 @@
       "sourceName": "Scholars4Dev",
       "verified": false,
       "firstSeenAt": "2026-12-10T18:27:02.918Z",
-      "lastSeenAt": "2026-12-15T23:20:46.447Z",
+      "lastSeenAt": "2026-12-16T14:31:15.438Z",
       "score": 16,
       "status": "unknown",
       "applicationStatus": "Check source",
@@ -3772,7 +3722,7 @@
       "sourceName": "Opportunities Corners",
       "verified": false,
       "firstSeenAt": "2026-12-10T18:27:02.918Z",
-      "lastSeenAt": "2026-12-15T23:20:46.447Z",
+      "lastSeenAt": "2026-12-16T14:31:15.438Z",
       "score": 16,
       "status": "unknown",
       "applicationStatus": "Check source",
@@ -3821,7 +3771,7 @@
       "sourceName": "Opportunities Corners",
       "verified": false,
       "firstSeenAt": "2026-12-10T18:27:02.918Z",
-      "lastSeenAt": "2026-12-15T23:20:46.447Z",
+      "lastSeenAt": "2026-12-16T14:31:15.438Z",
       "score": 16,
       "status": "unknown",
       "applicationStatus": "Check source",
@@ -3874,7 +3824,7 @@
       "sourceName": "Qatar University Graduate Admissions",
       "verified": false,
       "firstSeenAt": "2026-12-10T18:27:02.918Z",
-      "lastSeenAt": "2026-12-15T23:20:46.447Z",
+      "lastSeenAt": "2026-12-16T14:31:15.438Z",
       "score": 15,
       "status": "unknown",
       "applicationStatus": "Check source",
@@ -3925,7 +3875,7 @@
       "sourceName": "Qatar University Graduate Admissions",
       "verified": false,
       "firstSeenAt": "2026-12-10T18:27:02.918Z",
-      "lastSeenAt": "2026-12-15T23:20:46.447Z",
+      "lastSeenAt": "2026-12-16T14:31:15.438Z",
       "score": 15,
       "status": "unknown",
       "applicationStatus": "Check source",
@@ -3978,7 +3928,7 @@
       "sourceName": "Opportunities Corners",
       "verified": false,
       "firstSeenAt": "2026-12-10T18:27:02.918Z",
-      "lastSeenAt": "2026-12-15T23:20:46.447Z",
+      "lastSeenAt": "2026-12-16T14:31:15.438Z",
       "score": 16,
       "status": "unknown",
       "applicationStatus": "Check source",
@@ -4032,7 +3982,7 @@
       "sourceName": "Carnegie Mellon University – Graduate Fellowships",
       "verified": false,
       "firstSeenAt": "2026-12-10T18:27:02.918Z",
-      "lastSeenAt": "2026-12-15T23:20:46.447Z",
+      "lastSeenAt": "2026-12-16T14:31:15.438Z",
       "score": 15,
       "status": "unknown",
       "applicationStatus": "Check source",
@@ -4084,7 +4034,7 @@
       "sourceName": "Qatar University Graduate Admissions",
       "verified": false,
       "firstSeenAt": "2026-12-10T18:27:02.918Z",
-      "lastSeenAt": "2026-12-15T23:20:46.447Z",
+      "lastSeenAt": "2026-12-16T14:31:15.438Z",
       "score": 15,
       "status": "unknown",
       "applicationStatus": "Check source",
@@ -4131,7 +4081,7 @@
       "sourceName": "University of Nottingham – Postgraduate Funding",
       "verified": false,
       "firstSeenAt": "2026-12-10T18:27:02.918Z",
-      "lastSeenAt": "2026-12-15T23:20:46.447Z",
+      "lastSeenAt": "2026-12-16T14:31:15.438Z",
       "score": 15,
       "status": "unknown",
       "applicationStatus": "Check source",
@@ -4179,7 +4129,7 @@
       "sourceName": "University of Sheffield – Postgraduate Research Funding",
       "verified": false,
       "firstSeenAt": "2026-04-22T14:24:18.537Z",
-      "lastSeenAt": "2026-12-15T23:20:46.447Z",
+      "lastSeenAt": "2026-12-16T14:31:15.438Z",
       "score": 15,
       "status": "unknown",
       "applicationStatus": "Check source",
@@ -4230,7 +4180,7 @@
       "sourceName": "Scholarship Roar",
       "verified": false,
       "firstSeenAt": "2026-12-10T18:27:02.918Z",
-      "lastSeenAt": "2026-12-15T23:20:46.447Z",
+      "lastSeenAt": "2026-12-16T14:31:15.438Z",
       "score": 18,
       "status": "closed",
       "applicationStatus": "Closed",
@@ -4285,7 +4235,7 @@
       "sourceName": "Scholarship Roar",
       "verified": false,
       "firstSeenAt": "2026-12-10T18:27:02.918Z",
-      "lastSeenAt": "2026-12-15T23:20:46.447Z",
+      "lastSeenAt": "2026-12-16T14:31:15.438Z",
       "score": 18,
       "status": "closed",
       "applicationStatus": "Closed",
@@ -4340,7 +4290,7 @@
       "sourceName": "Scholarship Roar",
       "verified": false,
       "firstSeenAt": "2026-12-13T17:56:01.296Z",
-      "lastSeenAt": "2026-12-15T23:20:46.447Z",
+      "lastSeenAt": "2026-12-16T14:31:15.438Z",
       "score": 18,
       "status": "closed",
       "applicationStatus": "Closed",
