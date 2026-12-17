@@ -1,19 +1,19 @@
 {
   "meta": {
-    "generatedAt": "2026-12-16T22:39:14.515Z",
+    "generatedAt": "2026-12-17T09:59:38.139Z",
     "runMode": "live",
     "cadence": "Every 12 hours",
-    "total": 75,
+    "total": 74,
     "curatedCount": 50,
-    "crawledCount": 25,
-    "freshCount": 61,
-    "absorbedCount": 37,
+    "crawledCount": 24,
+    "freshCount": 58,
+    "absorbedCount": 35,
     "counts": {
       "open": 27,
       "upcoming": 24,
       "rolling": 3,
       "closed": 3,
-      "unknown": 18
+      "unknown": 17
     },
     "verifiedSourceCount": 116,
     "notice": "",
@@ -22,8 +22,8 @@
       "failedSources": 0,
       "discoveredUrls": 450,
       "discoveredUniversities": 0,
-      "fetchedPages": 332,
-      "failedPages": 118,
+      "fetchedPages": 329,
+      "failedPages": 121,
       "sources": [
         {
           "id": "a-star-singa",
@@ -38,7 +38,7 @@
         {
           "id": "academic-transfer",
           "label": "Academic Transfer – PhD Positions (Netherlands)",
-          "candidateUrls": 21
+          "candidateUrls": 22
         },
         {
           "id": "agence-universitaire-francophonie",
@@ -113,7 +113,7 @@
         {
           "id": "daad",
           "label": "DAAD Scholarships",
-          "candidateUrls": 10
+          "candidateUrls": 1
         },
         {
           "id": "delft-phd",
@@ -153,7 +153,7 @@
         {
           "id": "euraxess",
           "label": "EURAXESS Jobs (PhD)",
-          "candidateUrls": 16
+          "candidateUrls": 18
         },
         {
           "id": "findaphd",
@@ -627,60 +627,6 @@
   ],
   "items": [
     {
-      "id": "15ddea1b70af",
-      "sourceId": "scholars4dev",
-      "title": "ASEAN Undergraduate Scholarships at National University of Singapore 2027-2028",
-      "institution": "Scholars4DeV - International Scholarships for International Students 2027-2028",
-      "country": "Singapore",
-      "region": "Asia",
-      "location": "Thailand",
-      "degreeLevel": "Master's",
-      "fields": "",
-      "funding": "partial",
-      "coverage": [
-        "tuition",
-        "housing"
-      ],
-      "benefits": "The scholarships cover subsidised tuition fees plus living and accommodation allowances for a Bachelor's degree at the National University of Singapore.",
-      "eligibility": "The scholarship itself has no bond, but international students who take the Tuition Grant must work for a Singapore-registered company for three years after graduation.",
-      "iraqEligible": null,
-      "summary": "2027 ASEAN Undergraduate Scholarships are open to citizens of ASEAN countries other than Singapore. The scholarships cover subsidised tuition fees plus living and accommodation allowances for a Bachelor's degree at the National University of Singapore. Apply for admission between 16 December 2026 and 17 February 2027. Read more »",
-      "criteria": [
-        "The scholarship itself has no bond, but international students who take the Tuition Grant must work for a Singapore-registered company for three years after graduation.",
-        "The National University of Singapore (NUS) offers the ASEAN Undergraduate Scholarship to outstanding students from ASEAN countries other than Singapore who start a full-time Bachelor’s degree at NUS.",
-        "all eligible students who apply for NUS undergraduate admission are considered.",
-        "Full-time undergraduate (Bachelor’s) degree programmes at NUS, including double degree and joint degree programmes."
-      ],
-      "requirements": [
-        "The National University of Singapore (NUS) offers the ASEAN Undergraduate Scholarship to outstanding students from ASEAN countries other than Singapore who start a full-time Bachelor’s degree at NUS.",
-        "all eligible students who apply for NUS undergraduate admission are considered.",
-        "Full-time undergraduate (Bachelor’s) degree programmes at NUS, including double degree and joint degree programmes."
-      ],
-      "url": "https://www.scholars4dev.com/asean-undergraduate-scholarships-national-university-of-singapore/",
-      "applyUrl": "https://www.scholars4dev.com/asean-undergraduate-scholarships-national-university-of-singapore/",
-      "opensIso": "",
-      "deadlineIso": "2026-12-16",
-      "deadlineType": "estimated",
-      "deadlineLabel": "",
-      "deadlineNote": "",
-      "cycle": null,
-      "statusHint": "",
-      "sourceType": "directory",
-      "sourceName": "Scholars4Dev",
-      "verified": false,
-      "firstSeenAt": "2026-12-14T19:30:38.331Z",
-      "lastSeenAt": "2026-12-16T22:39:14.515Z",
-      "score": 19,
-      "status": "open",
-      "applicationStatus": "Open",
-      "applicationStatusCode": "open",
-      "deadline": "Closes ~16 Dec 2026",
-      "nextDeadlineIso": "2026-12-16",
-      "nextOpensIso": "",
-      "estimated": true,
-      "rolledOver": false
-    },
-    {
       "id": "8f5546b4fbc4",
       "sourceId": "ntu-phd",
       "title": "Nanyang President's Graduate Scholarship – NTU Singapore",
@@ -723,7 +669,7 @@
       "sourceName": "Nanyang Technological University – Research Scholarships",
       "verified": false,
       "firstSeenAt": "2026-12-10T18:27:02.918Z",
-      "lastSeenAt": "2026-12-16T22:39:14.515Z",
+      "lastSeenAt": "2026-12-17T09:59:38.139Z",
       "score": 21,
       "status": "open",
       "applicationStatus": "Open",
@@ -783,7 +729,7 @@
       "nextOpensIso": "2026-09-28",
       "estimated": false,
       "rolledOver": false,
-      "lastCrawledAt": "2026-12-16T22:39:14.515Z"
+      "lastCrawledAt": "2026-12-17T09:59:38.139Z"
     },
     {
       "id": "814f75da20c1",
@@ -828,7 +774,7 @@
       "sourceName": "Scholars4Dev",
       "verified": false,
       "firstSeenAt": "2026-12-14T19:30:38.331Z",
-      "lastSeenAt": "2026-12-16T22:39:14.515Z",
+      "lastSeenAt": "2026-12-17T09:59:38.139Z",
       "score": 19,
       "status": "open",
       "applicationStatus": "Open",
@@ -886,7 +832,7 @@
       "nextOpensIso": "",
       "estimated": false,
       "rolledOver": false,
-      "lastCrawledAt": "2026-12-16T22:39:14.515Z"
+      "lastCrawledAt": "2026-12-17T09:59:38.139Z"
     },
     {
       "id": "gates-cambridge",
@@ -938,7 +884,7 @@
       "nextOpensIso": "",
       "estimated": false,
       "rolledOver": false,
-      "lastCrawledAt": "2026-12-16T22:39:14.515Z"
+      "lastCrawledAt": "2026-12-17T09:59:38.139Z"
     },
     {
       "id": "isdb-scholarships",
@@ -1073,7 +1019,7 @@
       "sourceName": "jobs.ac.uk – Funded PhD Studentships",
       "verified": false,
       "firstSeenAt": "2026-12-10T18:27:02.918Z",
-      "lastSeenAt": "2026-12-16T22:39:14.515Z",
+      "lastSeenAt": "2026-12-17T09:59:38.139Z",
       "score": 19,
       "status": "open",
       "applicationStatus": "Open",
@@ -1164,7 +1110,7 @@
       "deadlineIso": "2027-01-19",
       "deadlineType": "confirmed",
       "deadlineLabel": "",
-      "deadlineNote": "Deadline auto-detected on the official page (2026-12-16). Double-check before applying.",
+      "deadlineNote": "Deadline auto-detected on the official page (2026-12-17). Double-check before applying.",
       "cycle": null,
       "sourceType": "curated",
       "sourceName": "Curated and verified",
@@ -1178,7 +1124,7 @@
       "nextOpensIso": "",
       "estimated": false,
       "rolledOver": false,
-      "lastCrawledAt": "2026-12-16T22:39:14.515Z",
+      "lastCrawledAt": "2026-12-17T09:59:38.139Z",
       "deadlineSource": "crawler"
     },
     {
@@ -1373,7 +1319,7 @@
       "nextOpensIso": "2026-10-01",
       "estimated": true,
       "rolledOver": false,
-      "lastCrawledAt": "2026-12-16T22:39:14.515Z"
+      "lastCrawledAt": "2026-12-17T09:59:38.139Z"
     },
     {
       "id": "vlir-uos-icp",
@@ -1472,7 +1418,7 @@
       "nextOpensIso": "",
       "estimated": false,
       "rolledOver": false,
-      "lastCrawledAt": "2026-12-16T22:39:14.515Z"
+      "lastCrawledAt": "2026-12-17T09:59:38.139Z"
     },
     {
       "id": "b5062b3f6f25",
@@ -1518,13 +1464,67 @@
       "sourceName": "Scholars4Dev",
       "verified": false,
       "firstSeenAt": "2026-12-14T19:30:38.331Z",
-      "lastSeenAt": "2026-12-16T22:39:14.515Z",
+      "lastSeenAt": "2026-12-17T09:59:38.139Z",
       "score": 19,
       "status": "open",
       "applicationStatus": "Open",
       "applicationStatusCode": "open",
       "deadline": "Closes ~5 Feb 2027",
       "nextDeadlineIso": "2027-02-05",
+      "nextOpensIso": "",
+      "estimated": true,
+      "rolledOver": false
+    },
+    {
+      "id": "15ddea1b70af",
+      "sourceId": "scholars4dev",
+      "title": "ASEAN Undergraduate Scholarships at National University of Singapore 2027-2028",
+      "institution": "Scholars4DeV - International Scholarships for International Students 2027-2028",
+      "country": "Singapore",
+      "region": "Asia",
+      "location": "Thailand",
+      "degreeLevel": "Master's",
+      "fields": "",
+      "funding": "partial",
+      "coverage": [
+        "tuition",
+        "housing"
+      ],
+      "benefits": "The scholarships cover subsidised tuition fees plus living and accommodation allowances for a Bachelor's degree at the National University of Singapore.",
+      "eligibility": "The scholarship itself has no bond, but international students who take the Tuition Grant must work for a Singapore-registered company for three years after graduation.",
+      "iraqEligible": null,
+      "summary": "2027 ASEAN Undergraduate Scholarships are open to citizens of ASEAN countries other than Singapore. The scholarships cover subsidised tuition fees plus living and accommodation allowances for a Bachelor's degree at the National University of Singapore. Apply for admission between 16 December 2026 and 17 February 2027. Read more »",
+      "criteria": [
+        "The scholarship itself has no bond, but international students who take the Tuition Grant must work for a Singapore-registered company for three years after graduation.",
+        "The National University of Singapore (NUS) offers the ASEAN Undergraduate Scholarship to outstanding students from ASEAN countries other than Singapore who start a full-time Bachelor’s degree at NUS.",
+        "all eligible students who apply for NUS undergraduate admission are considered.",
+        "Full-time undergraduate (Bachelor’s) degree programmes at NUS, including double degree and joint degree programmes."
+      ],
+      "requirements": [
+        "The National University of Singapore (NUS) offers the ASEAN Undergraduate Scholarship to outstanding students from ASEAN countries other than Singapore who start a full-time Bachelor’s degree at NUS.",
+        "all eligible students who apply for NUS undergraduate admission are considered.",
+        "Full-time undergraduate (Bachelor’s) degree programmes at NUS, including double degree and joint degree programmes."
+      ],
+      "url": "https://www.scholars4dev.com/asean-undergraduate-scholarships-national-university-of-singapore/",
+      "applyUrl": "https://www.scholars4dev.com/asean-undergraduate-scholarships-national-university-of-singapore/",
+      "opensIso": "",
+      "deadlineIso": "2027-02-17",
+      "deadlineType": "estimated",
+      "deadlineLabel": "",
+      "deadlineNote": "",
+      "cycle": null,
+      "statusHint": "",
+      "sourceType": "directory",
+      "sourceName": "Scholars4Dev",
+      "verified": false,
+      "firstSeenAt": "2026-12-14T19:30:38.331Z",
+      "lastSeenAt": "2026-12-17T09:59:38.139Z",
+      "score": 19,
+      "status": "open",
+      "applicationStatus": "Open",
+      "applicationStatusCode": "open",
+      "deadline": "Closes ~17 Feb 2027",
+      "nextDeadlineIso": "2027-02-17",
       "nextOpensIso": "",
       "estimated": true,
       "rolledOver": false
@@ -1578,7 +1578,7 @@
       "nextOpensIso": "2026-10-16",
       "estimated": true,
       "rolledOver": false,
-      "lastCrawledAt": "2026-12-16T22:39:14.515Z"
+      "lastCrawledAt": "2026-12-17T09:59:38.139Z"
     },
     {
       "id": "monash-graduate",
@@ -1674,7 +1674,7 @@
       "nextOpensIso": "",
       "estimated": false,
       "rolledOver": false,
-      "lastCrawledAt": "2026-12-16T22:39:14.515Z"
+      "lastCrawledAt": "2026-12-17T09:59:38.139Z"
     },
     {
       "id": "master-mind-flanders",
@@ -1723,7 +1723,7 @@
       "nextOpensIso": "",
       "estimated": false,
       "rolledOver": false,
-      "lastCrawledAt": "2026-12-16T22:39:14.515Z"
+      "lastCrawledAt": "2026-12-17T09:59:38.139Z"
     },
     {
       "id": "020dfa1520bf",
@@ -1866,7 +1866,7 @@
       "sourceName": "Wageningen University – PhD Programme",
       "verified": false,
       "firstSeenAt": "2026-12-10T18:27:02.918Z",
-      "lastSeenAt": "2026-12-16T22:39:14.515Z",
+      "lastSeenAt": "2026-12-17T09:59:38.139Z",
       "score": 21,
       "status": "open",
       "applicationStatus": "Open",
@@ -1970,7 +1970,7 @@
       "sourceName": "jobs.ac.uk – Funded PhD Studentships",
       "verified": false,
       "firstSeenAt": "2026-12-10T18:27:02.918Z",
-      "lastSeenAt": "2026-12-16T22:39:14.515Z",
+      "lastSeenAt": "2026-12-17T09:59:38.139Z",
       "score": 18,
       "status": "open",
       "applicationStatus": "Open",
@@ -2163,7 +2163,7 @@
       "nextOpensIso": "2027-01-10",
       "estimated": true,
       "rolledOver": false,
-      "lastCrawledAt": "2026-12-16T22:39:14.515Z"
+      "lastCrawledAt": "2026-12-17T09:59:38.139Z"
     },
     {
       "id": "jj-wbgsp",
@@ -2311,7 +2311,7 @@
       "nextOpensIso": "2027-02-10",
       "estimated": true,
       "rolledOver": false,
-      "lastCrawledAt": "2026-12-16T22:39:14.515Z"
+      "lastCrawledAt": "2026-12-17T09:59:38.139Z"
     },
     {
       "id": "fulbright-iraq",
@@ -2512,7 +2512,7 @@
       "nextOpensIso": "2027-04-15",
       "estimated": true,
       "rolledOver": true,
-      "lastCrawledAt": "2026-12-16T22:39:14.515Z"
+      "lastCrawledAt": "2026-12-17T09:59:38.139Z"
     },
     {
       "id": "mccall-macbain",
@@ -2561,7 +2561,7 @@
       "nextOpensIso": "2027-06-01",
       "estimated": true,
       "rolledOver": true,
-      "lastCrawledAt": "2026-12-16T22:39:14.515Z"
+      "lastCrawledAt": "2026-12-17T09:59:38.139Z"
     },
     {
       "id": "rhodes",
@@ -2612,7 +2612,7 @@
       "nextOpensIso": "2027-06-01",
       "estimated": true,
       "rolledOver": false,
-      "lastCrawledAt": "2026-12-16T22:39:14.515Z"
+      "lastCrawledAt": "2026-12-17T09:59:38.139Z"
     },
     {
       "id": "chevening",
@@ -2663,7 +2663,7 @@
       "nextOpensIso": "2027-08-04",
       "estimated": true,
       "rolledOver": true,
-      "lastCrawledAt": "2026-12-16T22:39:14.515Z"
+      "lastCrawledAt": "2026-12-17T09:59:38.139Z"
     },
     {
       "id": "knight-hennessy",
@@ -2713,7 +2713,7 @@
       "nextOpensIso": "2027-06-01",
       "estimated": true,
       "rolledOver": true,
-      "lastCrawledAt": "2026-12-16T22:39:14.515Z"
+      "lastCrawledAt": "2026-12-17T09:59:38.139Z"
     },
     {
       "id": "daad-study-scholarships",
@@ -2762,8 +2762,7 @@
       "nextDeadlineIso": "2027-10-15",
       "nextOpensIso": "2027-07-01",
       "estimated": true,
-      "rolledOver": false,
-      "lastCrawledAt": "2026-12-16T22:39:14.515Z"
+      "rolledOver": false
     },
     {
       "id": "commonwealth-masters",
@@ -2861,8 +2860,7 @@
       "nextDeadlineIso": "2027-10-31",
       "nextOpensIso": "2027-07-01",
       "estimated": true,
-      "rolledOver": false,
-      "lastCrawledAt": "2026-12-16T22:39:14.515Z"
+      "rolledOver": false
     },
     {
       "id": "eiffel-excellence",
@@ -2912,7 +2910,7 @@
       "nextOpensIso": "2027-10-01",
       "estimated": true,
       "rolledOver": false,
-      "lastCrawledAt": "2026-12-16T22:39:14.515Z"
+      "lastCrawledAt": "2026-12-17T09:59:38.139Z"
     },
     {
       "id": "swiss-government-excellence",
@@ -2964,7 +2962,7 @@
       "nextOpensIso": "2027-08-20",
       "estimated": true,
       "rolledOver": false,
-      "lastCrawledAt": "2026-12-16T22:39:14.515Z"
+      "lastCrawledAt": "2026-12-17T09:59:38.139Z"
     },
     {
       "id": "yenching-academy",
@@ -3063,7 +3061,7 @@
       "sourceName": "Nanyang Technological University – Research Scholarships",
       "verified": false,
       "firstSeenAt": "2026-12-10T18:27:02.918Z",
-      "lastSeenAt": "2026-12-16T22:39:14.515Z",
+      "lastSeenAt": "2026-12-17T09:59:38.139Z",
       "score": 18,
       "status": "upcoming",
       "applicationStatus": "Upcoming",
@@ -3359,7 +3357,7 @@
       "nextOpensIso": "",
       "estimated": false,
       "rolledOver": false,
-      "lastCrawledAt": "2026-12-16T22:39:14.515Z"
+      "lastCrawledAt": "2026-12-17T09:59:38.139Z"
     },
     {
       "id": "nus-research-scholarship",
@@ -3404,7 +3402,7 @@
       "nextOpensIso": "",
       "estimated": false,
       "rolledOver": false,
-      "lastCrawledAt": "2026-12-16T22:39:14.515Z"
+      "lastCrawledAt": "2026-12-17T09:59:38.139Z"
     },
     {
       "id": "manchester-presidents-doctoral",
@@ -3449,7 +3447,7 @@
       "nextOpensIso": "",
       "estimated": false,
       "rolledOver": false,
-      "lastCrawledAt": "2026-12-16T22:39:14.515Z"
+      "lastCrawledAt": "2026-12-17T09:59:38.139Z"
     },
     {
       "id": "ubc-four-year-fellowship",
@@ -3494,7 +3492,7 @@
       "nextOpensIso": "",
       "estimated": false,
       "rolledOver": false,
-      "lastCrawledAt": "2026-12-16T22:39:14.515Z"
+      "lastCrawledAt": "2026-12-17T09:59:38.139Z"
     },
     {
       "id": "toronto-phd-funding",
@@ -3539,7 +3537,7 @@
       "nextOpensIso": "",
       "estimated": false,
       "rolledOver": false,
-      "lastCrawledAt": "2026-12-16T22:39:14.515Z"
+      "lastCrawledAt": "2026-12-17T09:59:38.139Z"
     },
     {
       "id": "ab49f54ce44d",
@@ -3577,7 +3575,7 @@
       "sourceName": "Nature Careers PhD positions",
       "verified": false,
       "firstSeenAt": "2026-12-10T18:27:02.918Z",
-      "lastSeenAt": "2026-12-16T22:39:14.515Z",
+      "lastSeenAt": "2026-12-17T09:59:38.139Z",
       "score": 12,
       "status": "unknown",
       "applicationStatus": "Check source",
@@ -3593,24 +3591,21 @@
       "sourceId": "wemakescholars",
       "title": "26,000+ International Scholarships for Indian Students",
       "institution": "WeMakeScholars",
-      "country": "United States",
+      "country": "Canada",
       "region": "North America",
-      "location": "United States",
-      "degreeLevel": "Master's & PhD",
+      "location": "Canada",
+      "degreeLevel": "Master's",
       "fields": "",
       "funding": "",
       "coverage": [],
       "benefits": "Find fully funded and partial scholarships by country, degree, and eligibility.",
-      "eligibility": "Presidential Scholarships for International Students at Babson College 2026 Duke Law India Masters scholarship 2027 IHE Delft Institute for Water Education Masters Scholarship 2027 Design Engineering PhD Scholarship at Imperial College London 2027 Not eligible for this scholarship?",
+      "eligibility": "Open to international students High/Secondary School, Bachelors, Masters, PhD, Diploma, MBA, Medicine (MBBS/ MD) Scholarships That Fund Your Study Abroad Choose from 26,000+ verified scholarships, offered as government, private trust and university-specific scholarships.",
       "iraqEligible": null,
       "summary": "Discover 26,000+ verified study abroad scholarships for Indian students. Find fully funded and partial scholarships by country, degree, and eligibility. Apply now!",
       "criteria": [
-        "Presidential Scholarships for International Students at Babson College 2026 Duke Law India Masters scholarship 2027 IHE Delft Institute for Water Education Masters Scholarship 2027 Design Engineering PhD Scholarship at Imperial College London 2027 Not eligible for this scholarship?",
-        "Marshall Endowed Scholarship Fund in Math at University of Colorado Boulder 2027 Most students fund their degree by stacking 3-4 awards."
+        "Open to international students High/Secondary School, Bachelors, Masters, PhD, Diploma, MBA, Medicine (MBBS/ MD) Scholarships That Fund Your Study Abroad Choose from 26,000+ verified scholarships, offered as government, private trust and university-specific scholarships."
       ],
-      "requirements": [
-        "Marshall Endowed Scholarship Fund in Math at University of Colorado Boulder 2027 Most students fund their degree by stacking 3-4 awards."
-      ],
+      "requirements": [],
       "url": "https://www.wemakescholars.com/scholarship",
       "applyUrl": "https://www.wemakescholars.com/scholarship",
       "opensIso": "",
@@ -3624,7 +3619,7 @@
       "sourceName": "WeMakeScholars",
       "verified": false,
       "firstSeenAt": "2026-12-10T18:27:02.918Z",
-      "lastSeenAt": "2026-12-16T22:39:14.515Z",
+      "lastSeenAt": "2026-12-17T09:59:38.139Z",
       "score": 16,
       "status": "unknown",
       "applicationStatus": "Check source",
@@ -3671,7 +3666,7 @@
       "sourceName": "Scholars4Dev",
       "verified": false,
       "firstSeenAt": "2026-12-10T18:27:02.918Z",
-      "lastSeenAt": "2026-12-16T22:39:14.515Z",
+      "lastSeenAt": "2026-12-17T09:59:38.139Z",
       "score": 16,
       "status": "unknown",
       "applicationStatus": "Check source",
@@ -3724,7 +3719,7 @@
       "sourceName": "Opportunities Corners",
       "verified": false,
       "firstSeenAt": "2026-12-10T18:27:02.918Z",
-      "lastSeenAt": "2026-12-16T22:39:14.515Z",
+      "lastSeenAt": "2026-12-17T09:59:38.139Z",
       "score": 16,
       "status": "unknown",
       "applicationStatus": "Check source",
@@ -3773,7 +3768,7 @@
       "sourceName": "Opportunities Corners",
       "verified": false,
       "firstSeenAt": "2026-12-10T18:27:02.918Z",
-      "lastSeenAt": "2026-12-16T22:39:14.515Z",
+      "lastSeenAt": "2026-12-17T09:59:38.139Z",
       "score": 16,
       "status": "unknown",
       "applicationStatus": "Check source",
@@ -3826,7 +3821,7 @@
       "sourceName": "Qatar University Graduate Admissions",
       "verified": false,
       "firstSeenAt": "2026-12-10T18:27:02.918Z",
-      "lastSeenAt": "2026-12-16T22:39:14.515Z",
+      "lastSeenAt": "2026-12-17T09:59:38.139Z",
       "score": 15,
       "status": "unknown",
       "applicationStatus": "Check source",
@@ -3877,7 +3872,7 @@
       "sourceName": "Qatar University Graduate Admissions",
       "verified": false,
       "firstSeenAt": "2026-12-10T18:27:02.918Z",
-      "lastSeenAt": "2026-12-16T22:39:14.515Z",
+      "lastSeenAt": "2026-12-17T09:59:38.139Z",
       "score": 15,
       "status": "unknown",
       "applicationStatus": "Check source",
@@ -3930,7 +3925,7 @@
       "sourceName": "Opportunities Corners",
       "verified": false,
       "firstSeenAt": "2026-12-10T18:27:02.918Z",
-      "lastSeenAt": "2026-12-16T22:39:14.515Z",
+      "lastSeenAt": "2026-12-17T09:59:38.139Z",
       "score": 16,
       "status": "unknown",
       "applicationStatus": "Check source",
@@ -3984,7 +3979,7 @@
       "sourceName": "Carnegie Mellon University – Graduate Fellowships",
       "verified": false,
       "firstSeenAt": "2026-12-10T18:27:02.918Z",
-      "lastSeenAt": "2026-12-16T22:39:14.515Z",
+      "lastSeenAt": "2026-12-17T09:59:38.139Z",
       "score": 15,
       "status": "unknown",
       "applicationStatus": "Check source",
@@ -4036,61 +4031,7 @@
       "sourceName": "Qatar University Graduate Admissions",
       "verified": false,
       "firstSeenAt": "2026-12-10T18:27:02.918Z",
-      "lastSeenAt": "2026-12-16T22:39:14.515Z",
-      "score": 15,
-      "status": "unknown",
-      "applicationStatus": "Check source",
-      "applicationStatusCode": "needs-review",
-      "deadline": "See official page",
-      "nextDeadlineIso": "",
-      "nextOpensIso": "",
-      "estimated": false,
-      "rolledOver": false
-    },
-    {
-      "id": "3c8193463938",
-      "sourceId": "bath-phd",
-      "title": "Studying at Bath as an international student",
-      "institution": "University of Bath – Postgraduate Scholarships",
-      "country": "United Kingdom",
-      "region": "United Kingdom",
-      "location": "Bath, United Kingdom",
-      "degreeLevel": "Master's",
-      "fields": "",
-      "funding": "full",
-      "coverage": [
-        "tuition",
-        "stipend"
-      ],
-      "benefits": "See the official page for the funding package.",
-      "eligibility": "The International Support Service offers practical advice, information, and support to international students.",
-      "iraqEligible": null,
-      "summary": "Discover what it's like to live and study at the University, from applying and funding your studies to joining our student community.",
-      "criteria": [
-        "The International Support Service offers practical advice, information, and support to international students.",
-        "Our policy on student recruitment, selection and admissions for undergraduate and postgraduate programmes of study that lead to an award or qualification.",
-        "An online programme for students looking to apply for undergraduate degree courses starting in September 2028.",
-        "For her postgraduate research degree, Leen Jabban, is researching sensory feedback for hand and arm prosthetics using non-invasive techniques."
-      ],
-      "requirements": [
-        "Our policy on student recruitment, selection and admissions for undergraduate and postgraduate programmes of study that lead to an award or qualification.",
-        "An online programme for students looking to apply for undergraduate degree courses starting in September 2028.",
-        "For her postgraduate research degree, Leen Jabban, is researching sensory feedback for hand and arm prosthetics using non-invasive techniques."
-      ],
-      "url": "https://www.bath.ac.uk/topics/studying-at-bath-as-an-international-student/",
-      "applyUrl": "https://www.bath.ac.uk/topics/studying-at-bath-as-an-international-student/",
-      "opensIso": "",
-      "deadlineIso": "",
-      "deadlineType": "",
-      "deadlineLabel": "",
-      "deadlineNote": "",
-      "cycle": null,
-      "statusHint": "",
-      "sourceType": "official",
-      "sourceName": "University of Bath – Postgraduate Scholarships",
-      "verified": false,
-      "firstSeenAt": "2026-12-16T22:39:14.515Z",
-      "lastSeenAt": "2026-12-16T22:39:14.515Z",
+      "lastSeenAt": "2026-12-17T09:59:38.139Z",
       "score": 15,
       "status": "unknown",
       "applicationStatus": "Check source",
@@ -4137,7 +4078,7 @@
       "sourceName": "University of Nottingham – Postgraduate Funding",
       "verified": false,
       "firstSeenAt": "2026-12-10T18:27:02.918Z",
-      "lastSeenAt": "2026-12-16T22:39:14.515Z",
+      "lastSeenAt": "2026-12-17T09:59:38.139Z",
       "score": 15,
       "status": "unknown",
       "applicationStatus": "Check source",
@@ -4185,7 +4126,7 @@
       "sourceName": "University of Sheffield – Postgraduate Research Funding",
       "verified": false,
       "firstSeenAt": "2026-04-22T14:24:18.537Z",
-      "lastSeenAt": "2026-12-16T22:39:14.515Z",
+      "lastSeenAt": "2026-12-17T09:59:38.139Z",
       "score": 15,
       "status": "unknown",
       "applicationStatus": "Check source",
@@ -4236,7 +4177,7 @@
       "sourceName": "Scholarship Roar",
       "verified": false,
       "firstSeenAt": "2026-12-10T18:27:02.918Z",
-      "lastSeenAt": "2026-12-16T22:39:14.515Z",
+      "lastSeenAt": "2026-12-17T09:59:38.139Z",
       "score": 18,
       "status": "closed",
       "applicationStatus": "Closed",
@@ -4291,7 +4232,7 @@
       "sourceName": "Scholarship Roar",
       "verified": false,
       "firstSeenAt": "2026-12-10T18:27:02.918Z",
-      "lastSeenAt": "2026-12-16T22:39:14.515Z",
+      "lastSeenAt": "2026-12-17T09:59:38.139Z",
       "score": 18,
       "status": "closed",
       "applicationStatus": "Closed",
@@ -4346,7 +4287,7 @@
       "sourceName": "Scholarship Roar",
       "verified": false,
       "firstSeenAt": "2026-12-13T17:56:01.296Z",
-      "lastSeenAt": "2026-12-16T22:39:14.515Z",
+      "lastSeenAt": "2026-12-17T09:59:38.139Z",
       "score": 18,
       "status": "closed",
       "applicationStatus": "Closed",
