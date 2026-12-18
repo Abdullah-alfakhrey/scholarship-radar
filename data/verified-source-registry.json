@@ -634,8 +634,8 @@
     ],
     "verificationUrl": "https://www.nature.com/naturecareers/jobs/phd",
     "verifiedAt": "2026-04-19",
-    "notes": "Nature Careers PhD job board listing individual funded PhD openings in the natural sciences and biomedical research, sourced from universities and research institutes worldwide.",
-    "crawlerEnabled": true,
+    "notes": "Paused 2026-12-18: the crawler reached salary-band category pages instead of individual PhD openings.",
+    "crawlerEnabled": false,
     "degreeLevels": [
       "PhD"
     ],
@@ -1451,8 +1451,8 @@
     ],
     "verificationUrl": "https://opportunitiescorners.com/",
     "verifiedAt": "2026-03-14",
-    "notes": "Free scholarship directory with broad international opportunity coverage.",
-    "crawlerEnabled": true
+    "notes": "Paused 2026-12-18: blog-style aggregator; its pages repost official programmes with outdated years and unreliable countries.",
+    "crawlerEnabled": false
   },
   {
     "id": "scholarship-roar",
@@ -1469,8 +1469,8 @@
     ],
     "verificationUrl": "https://scholarshiproar.com/",
     "verifiedAt": "2026-03-14",
-    "notes": "Free scholarship directory used as a discovery source.",
-    "crawlerEnabled": true
+    "notes": "Paused 2026-12-18: blog-style aggregator producing roundup pages rather than individual scholarships.",
+    "crawlerEnabled": false
   },
   {
     "id": "scholars4dev",
@@ -1486,8 +1486,8 @@
     ],
     "verificationUrl": "https://www.scholars4dev.com/",
     "verifiedAt": "2026-03-14",
-    "notes": "Free international scholarship directory with master's-focused listings.",
-    "crawlerEnabled": true
+    "notes": "Paused 2026-12-18: reposts official programmes (duplicates of curated entries, sometimes undergraduate awards).",
+    "crawlerEnabled": false
   },
   {
     "id": "wemakescholars",
@@ -1503,8 +1503,8 @@
     ],
     "verificationUrl": "https://www.wemakescholars.com/",
     "verifiedAt": "2026-03-14",
-    "notes": "Free scholarship discovery directory.",
-    "crawlerEnabled": true
+    "notes": "Paused 2026-12-18: produces listing pages (\"26,000+ scholarships\") rather than individual scholarships.",
+    "crawlerEnabled": false
   },
   {
     "id": "ucas-providers",
@@ -2330,8 +2330,8 @@
     ],
     "verificationUrl": "https://scholarshippositions.com/",
     "verifiedAt": "2026-04-22",
-    "notes": "One of the largest scholarship aggregator blogs covering fully funded international scholarships for Master's and PhD across all regions. Updated daily.",
-    "crawlerEnabled": true,
+    "notes": "Paused 2026-12-18: blog-style aggregator with second-hand, often outdated listings.",
+    "crawlerEnabled": false,
     "degreeLevels": [
       "Master's",
       "PhD"
@@ -2353,8 +2353,8 @@
     ],
     "verificationUrl": "https://opportunitydesk.org/category/scholarships/",
     "verifiedAt": "2026-04-22",
-    "notes": "Opportunity Desk aggregates international scholarships, fellowships, and funding opportunities for students from developing countries. Fully funded focus.",
-    "crawlerEnabled": true,
+    "notes": "Paused 2026-12-18: blog-style aggregator with second-hand listings.",
+    "crawlerEnabled": false,
     "degreeLevels": [
       "Master's",
       "PhD"

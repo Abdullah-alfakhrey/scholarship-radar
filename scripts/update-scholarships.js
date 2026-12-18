@@ -520,6 +520,10 @@ function restorePreviousItem(item) {
     restored.deadlineType = "estimated";
   }
 
+  // Cycles on crawled items only ever come from source enrichments; clear the
+  // stored one so the current matching rules decide again.
+  delete restored.cycle;
+
   return restored;
 }
 
@@ -527,17 +531,24 @@ function buildCatalogue({ manual, crawledItems, freshCount, now, stats, mode }) 
   const curated = (Array.isArray(manual.include) ? manual.include : []).map((entry) =>
     catalogue.normalizeCuratedEntry(entry, now)
   );
-  const crawled = crawledItems.map((item) => {
-    const source = findSourceForItem(item);
-    const sourceId = source ? source.id : item.sourceId || "";
-    const enriched = applySourceEnrichments({ ...item, sourceId }, sourceId);
-    return catalogue.finalizeCrawledItem(enriched, {
-      now,
-      source,
-      enrichment: SOURCE_SCHOLARSHIP_ENRICHMENTS[sourceId],
+  const crawled = crawledItems
+    .filter((item) => {
+      // Drop pages from sources that have since been paused in the registry.
+      const source = findSourceForItem(item);
+      return !source || source.crawlerEnabled;
+    })
+    .map((item) => {
+      const source = findSourceForItem(item);
+      const sourceId = source ? source.id : item.sourceId || "";
+      const enriched = applySourceEnrichments({ ...item, sourceId }, sourceId);
+      return catalogue.finalizeCrawledItem(enriched, {
+        now,
+        source,
+        enrichment: SOURCE_SCHOLARSHIP_ENRICHMENTS[sourceId],
+      });
     });
-  });
   const merged = catalogue.mergeCatalogue({ curated, crawled, now });
+  merged.rejected.forEach((entry) => console.log(`Skipped (${entry.problem}): ${entry.title} – ${entry.url}`));
   const counts = catalogue.summarizeStatuses(merged.items);
   const crawledCount = merged.items.filter((item) => !item.verified).length;
 
@@ -551,6 +562,7 @@ function buildCatalogue({ manual, crawledItems, freshCount, now, stats, mode }) 
       crawledCount,
       freshCount,
       absorbedCount: merged.absorbed,
+      skippedCount: merged.rejected.length,
       counts,
       verifiedSourceCount: VERIFIED_SOURCE_REGISTRY.filter((source) => source.crawlerEnabled).length,
       notice: buildNotice({ freshCount, mode, stats }),
@@ -1567,7 +1579,14 @@ function applySourceEnrichments(item, sourceId) {
 
   // A recurring cycle never becomes a "confirmed" deadline: the dashboard
   // shows it as an estimate and rolls it forward each year.
-  if (enrichment.cycle && !enriched.cycle) {
+  // The cycle belongs to the source's flagship programme, not to every page
+  // found on that site.
+  if (
+    enrichment.cycle &&
+    !enriched.cycle &&
+    (!enrichment.title ||
+      catalogue.titleSimilarity(item.title || "", enrichment.title, { strict: true }) >= 0.6)
+  ) {
     enriched.cycle = enrichment.cycle;
   }
 

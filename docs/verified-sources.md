@@ -1,6 +1,6 @@
 # Verified sources
 
-The crawler reads these sources twice a day. The machine-readable list, with seed URLs and notes, is `data/verified-source-registry.json`. Sources marked *(paused)* have `crawlerEnabled: false`.
+The crawler reads these sources twice a day. The machine-readable list, with seed URLs and notes, is `data/verified-source-registry.json`. Sources marked *(paused)* have `crawlerEnabled: false`; the reason is in their `notes`.
 
 ## Scholarship programmes and government schemes (45)
 
@@ -105,7 +105,7 @@ The crawler reads these sources twice a day. The machine-readable list, with see
 - [Wageningen University – PhD Programme](https://www.wur.nl/en/education-programmes/phd-programme.htm)
 - [Yale Graduate School of Arts & Sciences – Funding](https://gsas.yale.edu/financial-support)
 
-## Directories and databases (19)
+## Directories and databases (12)
 
 - [Academic Positions – PhD Vacancies](https://academicpositions.com/jobs/phd-positions)
 - [Academic Transfer – PhD Positions (Netherlands)](https://www.academictransfer.com/en/jobs/?sector=universities&type=phd)
@@ -115,19 +115,19 @@ The crawler reads these sources twice a day. The machine-readable list, with see
 - [FindAPostDoc – PhD Studentships](https://www.findapostdoc.com/search/phd-studentships.aspx) *(paused)*
 - [Inomics – PhD Positions and Scholarships](https://inomics.com/opportunity/phd-positions)
 - [jobs.ac.uk – Funded PhD Studentships](https://www.jobs.ac.uk/search/?type[]=studentships)
-- [Nature Careers PhD positions](https://www.nature.com/naturecareers/jobs/phd)
-- [Opportunities Corners](https://opportunitiescorners.com/)
-- [Opportunity Desk – Scholarships](https://opportunitydesk.org/category/scholarships/)
+- [Nature Careers PhD positions](https://www.nature.com/naturecareers/jobs/phd) *(paused)*
+- [Opportunities Corners](https://opportunitiescorners.com/) *(paused)*
+- [Opportunity Desk – Scholarships](https://opportunitydesk.org/category/scholarships/) *(paused)*
 - [PhD-scholarships.eu](https://phd-scholarships.eu/) *(paused)*
 - [PhDportal.eu – Funded International PhDs](https://www.phdportal.eu/phd-studies/scholarships/)
-- [Scholars4Dev](https://www.scholars4dev.com/)
-- [Scholarship Roar](https://scholarshiproar.com/)
+- [Scholars4Dev](https://www.scholars4dev.com/) *(paused)*
+- [Scholarship Roar](https://scholarshiproar.com/) *(paused)*
 - [ScholarshipDB PhD fellowships](https://scholarshipdb.net/PhD-Scholarships)
-- [ScholarshipPositions – Fully Funded](https://scholarshippositions.com/)
+- [ScholarshipPositions – Fully Funded](https://scholarshippositions.com/) *(paused)*
 - [Scholarships.eu – PhD Scholarships](https://www.scholarships.eu/scholarships/phd/)
 - [UCAS provider directory](https://www.ucas.com/explore/search/providers?page=1)
 - [Universities Australia directory](https://www.universitiesaustralia.edu.au/universities/our-universities/)
-- [WeMakeScholars](https://www.wemakescholars.com/)
+- [WeMakeScholars](https://www.wemakescholars.com/) *(paused)*
 
 ## Other (1)
 

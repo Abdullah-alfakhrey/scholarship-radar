@@ -25,7 +25,20 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
+      # Pages may publish straight from the main branch ("Deploy from a
+      # branch"). Then the data commit below already triggers GitHub's own
+      # Pages build, and deploying an artifact here as well races with it.
+      - name: Check how GitHub Pages publishes this site
+        id: pages
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          build_type=$(gh api "repos/${GITHUB_REPOSITORY}/pages" --jq .build_type 2>/dev/null || echo unknown)
+          echo "Pages build type: ${build_type}"
+          echo "build_type=${build_type}" >> "$GITHUB_OUTPUT"
+
       - name: Configure GitHub Pages
+        if: steps.pages.outputs.build_type != 'legacy'
         uses: actions/configure-pages@v5
 
       - name: Set up Node.js
@@ -65,10 +78,12 @@ jobs:
         run: npm run build
 
       - name: Upload Pages artifact
+        if: steps.pages.outputs.build_type != 'legacy'
         uses: actions/upload-pages-artifact@v4
         with:
           path: dist
 
       - name: Deploy to GitHub Pages
+        if: steps.pages.outputs.build_type != 'legacy'
         id: deployment
         uses: actions/deploy-pages@v4

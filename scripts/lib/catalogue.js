@@ -197,12 +197,12 @@ function cleanInstitution(rawInstitution, context = {}) {
   return value || "See official page";
 }
 
-function titleSimilarity(left, right) {
+function titleSimilarity(left, right, { strict = false } = {}) {
   const tokens = (value) =>
     new Set(
       normalizeKey(value)
         .split(" ")
-        .filter((word) => word.length > 1 && !TITLE_STOPWORDS.has(word))
+        .filter((word) => word.length > 1 && !/^\d+$/.test(word) && !TITLE_STOPWORDS.has(word))
     );
   const a = tokens(left);
   const b = tokens(right);
@@ -211,7 +211,8 @@ function titleSimilarity(left, right) {
   a.forEach((word) => {
     if (b.has(word)) shared += 1;
   });
-  return shared / Math.min(a.size, b.size);
+  // strict: every meaningful word on both sides must match (copy detection).
+  return shared / (strict ? Math.max(a.size, b.size) : Math.min(a.size, b.size));
 }
 
 // ── Geography ──────────────────────────────────────────────────────────────
@@ -341,7 +342,11 @@ function finalizeCrawledItem(raw, context = {}) {
   const eligibilityText = squash(raw.eligibility);
   const usableEligibility = /still needs manual confirmation/i.test(eligibilityText) ? "" : eligibilityText;
   const usableBenefits = /still needs review|Benefits found, but/i.test(benefitsText) ? "" : benefitsText;
-  const deadlineType = raw.deadlineIso ? raw.deadlineType || "estimated" : raw.cycle ? "estimated" : "";
+  // A crawled date is only trusted when it sat next to deadline wording
+  // ("confirmed"); weaker guesses are dropped rather than shown as estimates.
+  const trustedDeadline = raw.deadlineIso && raw.deadlineType === "confirmed" ? raw.deadlineIso : "";
+  const deadlineType = trustedDeadline ? "confirmed" : raw.cycle ? "estimated" : "";
+  const saysFullyFunded = /\bfully[- ]funded\b/i.test(`${raw.title || ""} ${benefitsText}`);
   const generatedSummary = /matched against the free crawler rules/i.test(raw.summary || "");
 
   const item = {
@@ -357,7 +362,7 @@ function finalizeCrawledItem(raw, context = {}) {
     degreeLevel: normalizeDegreeLevel(raw.degreeLevel),
     fields: "",
     // Without evidence of what is covered, make no claim either way.
-    funding: coverage.length ? core.fundingLevel(coverage) : "",
+    funding: saysFullyFunded ? "full" : coverage.length ? core.fundingLevel(coverage) : "",
     coverage,
     benefits: usableBenefits || "See the official page for the funding package.",
     eligibility: usableEligibility,
@@ -368,10 +373,10 @@ function finalizeCrawledItem(raw, context = {}) {
     url: raw.url,
     applyUrl: raw.applyUrl || raw.url,
     opensIso: raw.opensIso || "",
-    deadlineIso: raw.deadlineIso || "",
+    deadlineIso: trustedDeadline,
     deadlineType,
     deadlineLabel: "",
-    deadlineNote: raw.cycle && !raw.deadlineIso
+    deadlineNote: raw.cycle && !trustedDeadline
       ? "Dates estimated from previous application cycles."
       : "",
     cycle: raw.cycle || null,
@@ -387,7 +392,47 @@ function finalizeCrawledItem(raw, context = {}) {
   return applyTimeline(item, now);
 }
 
+// ── Quality ────────────────────────────────────────────────────────────────
+
+const UNDERGRADUATE_PATTERN =
+  /\bundergraduate\b|\bbachelor'?s?\b|\bb\.?sc\b|\bb\.?eng\b|\(hons\)|\/undergraduate[-/]|\/bachelors?[-/]/i;
+const LISTING_PATTERN =
+  /\b\d[\d,]*\+|\btop \d+\b|\blist of\b|\bjobs\b(?!\.)|^\$|\bfor indian students\b|\bbs ms phd\b|\bscholarships (?:in|for) [a-z ]+ (?:in|for) 20\d\d\b|\(for international students\)/i;
+const HUB_TITLE_PATTERN =
+  /^(?:graduate admissions?|admissions?|international students?|scholarships?(?: and funding)?|funding|fees(?:,)? (?:scholarships )?and funding|study|postgraduate(?: study)?|graduate school)$/i;
+// Funding for institutions or researchers (e.g. UKRI "Funding opportunity:"
+// calls), fee pages and travel grants are not scholarships students apply to.
+const NOT_A_SCHOLARSHIP_PATTERN =
+  /^funding opportunity:|fees,? scholarships and funding|find funding for your study|professional engagement|travel (?:grant|fund|award)s?\b|conference (?:grant|fund)/i;
+
+/** Why a crawled item should not be listed, or "" when it is fine. */
+function crawledItemProblem(item, now) {
+  const title = squash(item.title);
+  const titleAndUrl = `${title} ${item.url || ""}`;
+  if (UNDERGRADUATE_PATTERN.test(titleAndUrl)) return "undergraduate";
+  if (LISTING_PATTERN.test(title)) return "listing page";
+  if (NOT_A_SCHOLARSHIP_PATTERN.test(title)) return "not a scholarship";
+
+  const institutionKey = normalizeKey(item.institution);
+  const bareTitle = normalizeKey(title.replace(item.institution || "", ""));
+  if (!bareTitle || HUB_TITLE_PATTERN.test(bareTitle) || normalizeKey(title) === institutionKey) {
+    return "generic page";
+  }
+
+  const years = (title.match(/\b20\d\d\b/g) || []).map(Number);
+  if (years.length && Math.max(...years) < (now || new Date()).getUTCFullYear()) return "outdated";
+  return "";
+}
+
 // ── Merging ────────────────────────────────────────────────────────────────
+
+function hostOf(url) {
+  try {
+    return new URL(url).hostname.replace(/^www\./, "");
+  } catch (error) {
+    return "";
+  }
+}
 
 function absorbCrawledItem(curated, crawled, now, urlMatch) {
   const merged = { ...curated };
@@ -399,7 +444,12 @@ function absorbCrawledItem(curated, crawled, now, urlMatch) {
     ["closed", "unknown"].includes(curated.status) ||
     curated.deadlineType === "estimated" ||
     curated.rolledOver;
-  const relevant = urlMatch || titleSimilarity(curated.title, crawled.title) >= 0.5;
+  // Only the programme's own site may move its deadline, never a third party.
+  const ownSite =
+    urlMatch ||
+    (crawled.sourceId && crawled.sourceId === curated.sourceId) ||
+    (hostOf(crawled.url) && hostOf(crawled.url) === hostOf(curated.url));
+  const relevant = ownSite && (urlMatch || titleSimilarity(curated.title, crawled.title) >= 0.5);
 
   if (
     crawledDeadline &&
@@ -444,6 +494,7 @@ function mergeCatalogue({ curated, crawled, now }) {
   });
 
   const standalone = [];
+  const rejected = [];
   let absorbed = 0;
 
   crawled.forEach((item) => {
@@ -457,6 +508,15 @@ function mergeCatalogue({ curated, crawled, now }) {
         .sort((left, right) => right.score - left.score)[0].index;
     }
 
+    // Copies of a curated programme found elsewhere (e.g. on a job board).
+    if (targetIndex < 0) {
+      const match = curatedItems
+        .map((entry, index) => ({ index, score: titleSimilarity(entry.title, item.title, { strict: true }), entry }))
+        .filter(({ entry }) => !entry.country || !item.country || entry.country === item.country)
+        .sort((left, right) => right.score - left.score)[0];
+      if (match && match.score >= 0.8) targetIndex = match.index;
+    }
+
     if (targetIndex >= 0) {
       curatedItems[targetIndex] = absorbCrawledItem(
         curatedItems[targetIndex],
@@ -465,6 +525,12 @@ function mergeCatalogue({ curated, crawled, now }) {
         typeof urlIndex === "number"
       );
       absorbed += 1;
+      return;
+    }
+
+    const problem = crawledItemProblem(item, now);
+    if (problem) {
+      rejected.push({ title: item.title, url: item.url, problem });
       return;
     }
 
@@ -482,6 +548,7 @@ function mergeCatalogue({ curated, crawled, now }) {
   return {
     items: [...curatedItems, ...uniqueStandalone].sort(compareItems),
     absorbed,
+    rejected,
   };
 }
 
@@ -516,6 +583,7 @@ module.exports = {
   cleanCrawledTitle,
   cleanInstitution,
   compareItems,
+  crawledItemProblem,
   finalizeCrawledItem,
   mergeCatalogue,
   normalizeCuratedEntry,
