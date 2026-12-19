@@ -1,18 +1,18 @@
 {
   "meta": {
-    "generatedAt": "2026-12-18T19:48:46.575Z",
+    "generatedAt": "2026-12-19T09:21:38.611Z",
     "runMode": "live",
     "cadence": "Every 12 hours",
     "total": 75,
     "curatedCount": 50,
     "crawledCount": 25,
-    "freshCount": 57,
-    "absorbedCount": 35,
+    "freshCount": 58,
+    "absorbedCount": 36,
     "counts": {
-      "open": 27,
+      "open": 28,
       "upcoming": 24,
       "rolling": 3,
-      "closed": 3,
+      "closed": 2,
       "unknown": 18
     },
     "verifiedSourceCount": 116,
@@ -38,7 +38,7 @@
         {
           "id": "academic-transfer",
           "label": "Academic Transfer – PhD Positions (Netherlands)",
-          "candidateUrls": 20
+          "candidateUrls": 21
         },
         {
           "id": "agence-universitaire-francophonie",
@@ -153,7 +153,7 @@
         {
           "id": "euraxess",
           "label": "EURAXESS Jobs (PhD)",
-          "candidateUrls": 15
+          "candidateUrls": 19
         },
         {
           "id": "findaphd",
@@ -303,7 +303,7 @@
         {
           "id": "lund-phd",
           "label": "Lund University – Scholarships and PhD",
-          "candidateUrls": 12
+          "candidateUrls": 2
         },
         {
           "id": "manchester-phd",
@@ -627,6 +627,57 @@
   ],
   "items": [
     {
+      "id": "a5d5c3963369",
+      "sourceId": "scholarship-roar",
+      "title": "KU Leuven Scholarship 2027 – Application Process – Fully Funded",
+      "institution": "Scholarship Roar",
+      "country": "Belgium",
+      "region": "Europe",
+      "location": "Belgium",
+      "degreeLevel": "Master's",
+      "fields": "",
+      "funding": "",
+      "coverage": [],
+      "benefits": "If you plan to study in Belgium with financial support, the KU Leuven Scholarship is one of the best opportunities for international students.",
+      "eligibility": "KU Leuven offers a fully funded Science@Leuven scholarship for 2027-2028 for international students.",
+      "iraqEligible": null,
+      "summary": "If you plan to study in Belgium with financial support, the KU Leuven Scholarship is one of the best opportunities for international students. This scholarship provides fully funded programs at Belgian universities…",
+      "criteria": [
+        "KU Leuven offers a fully funded Science@Leuven scholarship for 2027-2028 for international students.",
+        "In this article, we will explain everything you need to know about the KU Leuven Scholarship, including its benefits, eligibility criteria, required documents, and a detailed step-by-step application process to help you apply successfully.",
+        "He writes scholarship guides and reviews all articles for eligibility, deadlines and application details.",
+        "Eligibility Criteria for the KU Leuven Scholarship The KU Leuven Scholarship provides the recipient with:"
+      ],
+      "requirements": [
+        "In this article, we will explain everything you need to know about the KU Leuven Scholarship, including its benefits, eligibility criteria, required documents, and a detailed step-by-step application process to help you apply successfully.",
+        "He writes scholarship guides and reviews all articles for eligibility, deadlines and application details.",
+        "Eligibility Criteria for the KU Leuven Scholarship The KU Leuven Scholarship provides the recipient with:"
+      ],
+      "url": "https://scholarshiproar.com/ku-leuven-masters-scholarships/",
+      "applyUrl": "https://scholarshiproar.com/ku-leuven-masters-scholarships/",
+      "opensIso": "",
+      "deadlineIso": "2026-12-19",
+      "deadlineType": "estimated",
+      "deadlineLabel": "",
+      "deadlineNote": "",
+      "cycle": null,
+      "statusHint": "",
+      "sourceType": "directory",
+      "sourceName": "Scholarship Roar",
+      "verified": false,
+      "firstSeenAt": "2026-12-19T09:21:38.611Z",
+      "lastSeenAt": "2026-12-19T09:21:38.611Z",
+      "score": 19,
+      "status": "open",
+      "applicationStatus": "Open",
+      "applicationStatusCode": "open",
+      "deadline": "Closes ~19 Dec 2026",
+      "nextDeadlineIso": "2026-12-19",
+      "nextOpensIso": "",
+      "estimated": true,
+      "rolledOver": false
+    },
+    {
       "id": "8f5546b4fbc4",
       "sourceId": "ntu-phd",
       "title": "Nanyang President's Graduate Scholarship – NTU Singapore",
@@ -669,7 +720,7 @@
       "sourceName": "Nanyang Technological University – Research Scholarships",
       "verified": false,
       "firstSeenAt": "2026-12-10T18:27:02.918Z",
-      "lastSeenAt": "2026-12-18T19:48:46.575Z",
+      "lastSeenAt": "2026-12-19T09:21:38.611Z",
       "score": 21,
       "status": "open",
       "applicationStatus": "Open",
@@ -729,7 +780,7 @@
       "nextOpensIso": "2026-09-28",
       "estimated": false,
       "rolledOver": false,
-      "lastCrawledAt": "2026-12-18T19:48:46.575Z"
+      "lastCrawledAt": "2026-12-19T09:21:38.611Z"
     },
     {
       "id": "814f75da20c1",
@@ -774,7 +825,7 @@
       "sourceName": "Scholars4Dev",
       "verified": false,
       "firstSeenAt": "2026-12-14T19:30:38.331Z",
-      "lastSeenAt": "2026-12-18T19:48:46.575Z",
+      "lastSeenAt": "2026-12-19T09:21:38.611Z",
       "score": 19,
       "status": "open",
       "applicationStatus": "Open",
@@ -832,7 +883,7 @@
       "nextOpensIso": "",
       "estimated": false,
       "rolledOver": false,
-      "lastCrawledAt": "2026-12-18T19:48:46.575Z"
+      "lastCrawledAt": "2026-12-19T09:21:38.611Z"
     },
     {
       "id": "gates-cambridge",
@@ -884,7 +935,7 @@
       "nextOpensIso": "",
       "estimated": false,
       "rolledOver": false,
-      "lastCrawledAt": "2026-12-18T19:48:46.575Z"
+      "lastCrawledAt": "2026-12-19T09:21:38.611Z"
     },
     {
       "id": "isdb-scholarships",
@@ -1019,7 +1070,7 @@
       "sourceName": "jobs.ac.uk – Funded PhD Studentships",
       "verified": false,
       "firstSeenAt": "2026-12-10T18:27:02.918Z",
-      "lastSeenAt": "2026-12-18T19:48:46.575Z",
+      "lastSeenAt": "2026-12-19T09:21:38.611Z",
       "score": 19,
       "status": "open",
       "applicationStatus": "Open",
@@ -1110,7 +1161,7 @@
       "deadlineIso": "2027-01-19",
       "deadlineType": "confirmed",
       "deadlineLabel": "",
-      "deadlineNote": "Deadline auto-detected on the official page (2026-12-18). Double-check before applying.",
+      "deadlineNote": "Deadline auto-detected on the official page (2026-12-19). Double-check before applying.",
       "cycle": null,
       "sourceType": "curated",
       "sourceName": "Curated and verified",
@@ -1124,7 +1175,7 @@
       "nextOpensIso": "",
       "estimated": false,
       "rolledOver": false,
-      "lastCrawledAt": "2026-12-18T19:48:46.575Z",
+      "lastCrawledAt": "2026-12-19T09:21:38.611Z",
       "deadlineSource": "crawler"
     },
     {
@@ -1319,7 +1370,7 @@
       "nextOpensIso": "2026-10-01",
       "estimated": true,
       "rolledOver": false,
-      "lastCrawledAt": "2026-12-18T19:48:46.575Z"
+      "lastCrawledAt": "2026-12-19T09:21:38.611Z"
     },
     {
       "id": "vlir-uos-icp",
@@ -1418,7 +1469,7 @@
       "nextOpensIso": "",
       "estimated": false,
       "rolledOver": false,
-      "lastCrawledAt": "2026-12-18T19:48:46.575Z"
+      "lastCrawledAt": "2026-12-19T09:21:38.611Z"
     },
     {
       "id": "b5062b3f6f25",
@@ -1464,7 +1515,7 @@
       "sourceName": "Scholars4Dev",
       "verified": false,
       "firstSeenAt": "2026-12-14T19:30:38.331Z",
-      "lastSeenAt": "2026-12-18T19:48:46.575Z",
+      "lastSeenAt": "2026-12-19T09:21:38.611Z",
       "score": 19,
       "status": "open",
       "applicationStatus": "Open",
@@ -1518,7 +1569,7 @@
       "sourceName": "Scholars4Dev",
       "verified": false,
       "firstSeenAt": "2026-12-14T19:30:38.331Z",
-      "lastSeenAt": "2026-12-18T19:48:46.575Z",
+      "lastSeenAt": "2026-12-19T09:21:38.611Z",
       "score": 19,
       "status": "open",
       "applicationStatus": "Open",
@@ -1578,7 +1629,7 @@
       "nextOpensIso": "2026-10-16",
       "estimated": true,
       "rolledOver": false,
-      "lastCrawledAt": "2026-12-18T19:48:46.575Z"
+      "lastCrawledAt": "2026-12-19T09:21:38.611Z"
     },
     {
       "id": "monash-graduate",
@@ -1674,7 +1725,7 @@
       "nextOpensIso": "",
       "estimated": false,
       "rolledOver": false,
-      "lastCrawledAt": "2026-12-18T19:48:46.575Z"
+      "lastCrawledAt": "2026-12-19T09:21:38.611Z"
     },
     {
       "id": "master-mind-flanders",
@@ -1723,7 +1774,7 @@
       "nextOpensIso": "",
       "estimated": false,
       "rolledOver": false,
-      "lastCrawledAt": "2026-12-18T19:48:46.575Z"
+      "lastCrawledAt": "2026-12-19T09:21:38.611Z"
     },
     {
       "id": "020dfa1520bf",
@@ -1866,7 +1917,7 @@
       "sourceName": "Wageningen University – PhD Programme",
       "verified": false,
       "firstSeenAt": "2026-12-10T18:27:02.918Z",
-      "lastSeenAt": "2026-12-18T19:48:46.575Z",
+      "lastSeenAt": "2026-12-19T09:21:38.611Z",
       "score": 21,
       "status": "open",
       "applicationStatus": "Open",
@@ -2163,7 +2214,7 @@
       "nextOpensIso": "2027-01-10",
       "estimated": true,
       "rolledOver": false,
-      "lastCrawledAt": "2026-12-18T19:48:46.575Z"
+      "lastCrawledAt": "2026-12-19T09:21:38.611Z"
     },
     {
       "id": "jj-wbgsp",
@@ -2311,7 +2362,7 @@
       "nextOpensIso": "2027-02-10",
       "estimated": true,
       "rolledOver": false,
-      "lastCrawledAt": "2026-12-18T19:48:46.575Z"
+      "lastCrawledAt": "2026-12-19T09:21:38.611Z"
     },
     {
       "id": "fulbright-iraq",
@@ -2512,7 +2563,7 @@
       "nextOpensIso": "2027-04-15",
       "estimated": true,
       "rolledOver": true,
-      "lastCrawledAt": "2026-12-18T19:48:46.575Z"
+      "lastCrawledAt": "2026-12-19T09:21:38.611Z"
     },
     {
       "id": "mccall-macbain",
@@ -2561,7 +2612,7 @@
       "nextOpensIso": "2027-06-01",
       "estimated": true,
       "rolledOver": true,
-      "lastCrawledAt": "2026-12-18T19:48:46.575Z"
+      "lastCrawledAt": "2026-12-19T09:21:38.611Z"
     },
     {
       "id": "rhodes",
@@ -2612,7 +2663,7 @@
       "nextOpensIso": "2027-06-01",
       "estimated": true,
       "rolledOver": false,
-      "lastCrawledAt": "2026-12-18T19:48:46.575Z"
+      "lastCrawledAt": "2026-12-19T09:21:38.611Z"
     },
     {
       "id": "chevening",
@@ -2663,7 +2714,7 @@
       "nextOpensIso": "2027-08-04",
       "estimated": true,
       "rolledOver": true,
-      "lastCrawledAt": "2026-12-18T19:48:46.575Z"
+      "lastCrawledAt": "2026-12-19T09:21:38.611Z"
     },
     {
       "id": "knight-hennessy",
@@ -2713,7 +2764,7 @@
       "nextOpensIso": "2027-06-01",
       "estimated": true,
       "rolledOver": true,
-      "lastCrawledAt": "2026-12-18T19:48:46.575Z"
+      "lastCrawledAt": "2026-12-19T09:21:38.611Z"
     },
     {
       "id": "daad-study-scholarships",
@@ -2910,7 +2961,7 @@
       "nextOpensIso": "2027-10-01",
       "estimated": true,
       "rolledOver": false,
-      "lastCrawledAt": "2026-12-18T19:48:46.575Z"
+      "lastCrawledAt": "2026-12-19T09:21:38.611Z"
     },
     {
       "id": "swiss-government-excellence",
@@ -2962,7 +3013,7 @@
       "nextOpensIso": "2027-08-20",
       "estimated": true,
       "rolledOver": false,
-      "lastCrawledAt": "2026-12-18T19:48:46.575Z"
+      "lastCrawledAt": "2026-12-19T09:21:38.611Z"
     },
     {
       "id": "yenching-academy",
@@ -3061,7 +3112,7 @@
       "sourceName": "Nanyang Technological University – Research Scholarships",
       "verified": false,
       "firstSeenAt": "2026-12-10T18:27:02.918Z",
-      "lastSeenAt": "2026-12-18T19:48:46.575Z",
+      "lastSeenAt": "2026-12-19T09:21:38.611Z",
       "score": 18,
       "status": "upcoming",
       "applicationStatus": "Upcoming",
@@ -3357,7 +3408,7 @@
       "nextOpensIso": "",
       "estimated": false,
       "rolledOver": false,
-      "lastCrawledAt": "2026-12-18T19:48:46.575Z"
+      "lastCrawledAt": "2026-12-19T09:21:38.611Z"
     },
     {
       "id": "nus-research-scholarship",
@@ -3402,7 +3453,7 @@
       "nextOpensIso": "",
       "estimated": false,
       "rolledOver": false,
-      "lastCrawledAt": "2026-12-18T19:48:46.575Z"
+      "lastCrawledAt": "2026-12-19T09:21:38.611Z"
     },
     {
       "id": "manchester-presidents-doctoral",
@@ -3447,7 +3498,7 @@
       "nextOpensIso": "",
       "estimated": false,
       "rolledOver": false,
-      "lastCrawledAt": "2026-12-18T19:48:46.575Z"
+      "lastCrawledAt": "2026-12-19T09:21:38.611Z"
     },
     {
       "id": "ubc-four-year-fellowship",
@@ -3492,7 +3543,7 @@
       "nextOpensIso": "",
       "estimated": false,
       "rolledOver": false,
-      "lastCrawledAt": "2026-12-18T19:48:46.575Z"
+      "lastCrawledAt": "2026-12-19T09:21:38.611Z"
     },
     {
       "id": "toronto-phd-funding",
@@ -3537,7 +3588,7 @@
       "nextOpensIso": "",
       "estimated": false,
       "rolledOver": false,
-      "lastCrawledAt": "2026-12-18T19:48:46.575Z"
+      "lastCrawledAt": "2026-12-19T09:21:38.611Z"
     },
     {
       "id": "ab49f54ce44d",
@@ -3575,7 +3626,7 @@
       "sourceName": "Nature Careers PhD positions",
       "verified": false,
       "firstSeenAt": "2026-12-10T18:27:02.918Z",
-      "lastSeenAt": "2026-12-18T19:48:46.575Z",
+      "lastSeenAt": "2026-12-19T09:21:38.611Z",
       "score": 12,
       "status": "unknown",
       "applicationStatus": "Check source",
@@ -3666,7 +3717,7 @@
       "sourceName": "Scholars4Dev",
       "verified": false,
       "firstSeenAt": "2026-12-10T18:27:02.918Z",
-      "lastSeenAt": "2026-12-18T19:48:46.575Z",
+      "lastSeenAt": "2026-12-19T09:21:38.611Z",
       "score": 16,
       "status": "unknown",
       "applicationStatus": "Check source",
@@ -3719,7 +3770,7 @@
       "sourceName": "Opportunities Corners",
       "verified": false,
       "firstSeenAt": "2026-12-10T18:27:02.918Z",
-      "lastSeenAt": "2026-12-18T19:48:46.575Z",
+      "lastSeenAt": "2026-12-19T09:21:38.611Z",
       "score": 16,
       "status": "unknown",
       "applicationStatus": "Check source",
@@ -3768,7 +3819,7 @@
       "sourceName": "Opportunities Corners",
       "verified": false,
       "firstSeenAt": "2026-12-10T18:27:02.918Z",
-      "lastSeenAt": "2026-12-18T19:48:46.575Z",
+      "lastSeenAt": "2026-12-19T09:21:38.611Z",
       "score": 16,
       "status": "unknown",
       "applicationStatus": "Check source",
@@ -3819,7 +3870,7 @@
       "sourceName": "jobs.ac.uk – Funded PhD Studentships",
       "verified": false,
       "firstSeenAt": "2026-12-18T19:48:46.575Z",
-      "lastSeenAt": "2026-12-18T19:48:46.575Z",
+      "lastSeenAt": "2026-12-19T09:21:38.611Z",
       "score": 16,
       "status": "unknown",
       "applicationStatus": "Check source",
@@ -3872,7 +3923,7 @@
       "sourceName": "Qatar University Graduate Admissions",
       "verified": false,
       "firstSeenAt": "2026-12-10T18:27:02.918Z",
-      "lastSeenAt": "2026-12-18T19:48:46.575Z",
+      "lastSeenAt": "2026-12-19T09:21:38.611Z",
       "score": 15,
       "status": "unknown",
       "applicationStatus": "Check source",
@@ -3923,7 +3974,7 @@
       "sourceName": "Qatar University Graduate Admissions",
       "verified": false,
       "firstSeenAt": "2026-12-10T18:27:02.918Z",
-      "lastSeenAt": "2026-12-18T19:48:46.575Z",
+      "lastSeenAt": "2026-12-19T09:21:38.611Z",
       "score": 15,
       "status": "unknown",
       "applicationStatus": "Check source",
@@ -3976,7 +4027,7 @@
       "sourceName": "Opportunities Corners",
       "verified": false,
       "firstSeenAt": "2026-12-10T18:27:02.918Z",
-      "lastSeenAt": "2026-12-18T19:48:46.575Z",
+      "lastSeenAt": "2026-12-19T09:21:38.611Z",
       "score": 16,
       "status": "unknown",
       "applicationStatus": "Check source",
@@ -4030,7 +4081,7 @@
       "sourceName": "Carnegie Mellon University – Graduate Fellowships",
       "verified": false,
       "firstSeenAt": "2026-12-10T18:27:02.918Z",
-      "lastSeenAt": "2026-12-18T19:48:46.575Z",
+      "lastSeenAt": "2026-12-19T09:21:38.611Z",
       "score": 15,
       "status": "unknown",
       "applicationStatus": "Check source",
@@ -4082,7 +4133,7 @@
       "sourceName": "Qatar University Graduate Admissions",
       "verified": false,
       "firstSeenAt": "2026-12-10T18:27:02.918Z",
-      "lastSeenAt": "2026-12-18T19:48:46.575Z",
+      "lastSeenAt": "2026-12-19T09:21:38.611Z",
       "score": 15,
       "status": "unknown",
       "applicationStatus": "Check source",
@@ -4129,7 +4180,7 @@
       "sourceName": "University of Nottingham – Postgraduate Funding",
       "verified": false,
       "firstSeenAt": "2026-12-10T18:27:02.918Z",
-      "lastSeenAt": "2026-12-18T19:48:46.575Z",
+      "lastSeenAt": "2026-12-19T09:21:38.611Z",
       "score": 15,
       "status": "unknown",
       "applicationStatus": "Check source",
@@ -4177,64 +4228,13 @@
       "sourceName": "University of Sheffield – Postgraduate Research Funding",
       "verified": false,
       "firstSeenAt": "2026-04-22T14:24:18.537Z",
-      "lastSeenAt": "2026-12-18T19:48:46.575Z",
+      "lastSeenAt": "2026-12-19T09:21:38.611Z",
       "score": 15,
       "status": "unknown",
       "applicationStatus": "Check source",
       "applicationStatusCode": "needs-review",
       "deadline": "See official page",
       "nextDeadlineIso": "",
-      "nextOpensIso": "",
-      "estimated": false,
-      "rolledOver": false
-    },
-    {
-      "id": "335d6c865dd9",
-      "sourceId": "scholarship-roar",
-      "title": "Meta PhD Fellowship 2027 (Fully Funded)",
-      "institution": "Scholarship Roar",
-      "country": "Japan",
-      "region": "Asia",
-      "location": "Japan",
-      "degreeLevel": "PhD",
-      "fields": "",
-      "funding": "",
-      "coverage": [],
-      "benefits": "If you are looking to pursue your PhD with a fully funded scholarship from the world's most famous company, then don't miss out on this opportunity.",
-      "eligibility": "The Meta PhD Fellowship 2027 is a fully funded scholarship for international students.",
-      "iraqEligible": null,
-      "summary": "If you are looking to pursue your PhD with a fully funded scholarship from the world's most famous company, then don't miss out on this opportunity. In this article, we have provided…",
-      "criteria": [
-        "The Meta PhD Fellowship 2027 is a fully funded scholarship for international students.",
-        "Eligibility Criteria for the Meta PhD Fellowship Pierre Elliott Trudeau Foundation Doctoral Scholarships Please follow the steps below to avail the Meta PhD Fellowship:",
-        "To be eligible for the Meta PhD Fellowship, applicants must meet the following criteria:",
-        "Applications will be assessed based on the strength of the student’s research statement, the publishing record, and the letter of recommendation."
-      ],
-      "requirements": [
-        "Eligibility Criteria for the Meta PhD Fellowship Pierre Elliott Trudeau Foundation Doctoral Scholarships Please follow the steps below to avail the Meta PhD Fellowship:",
-        "To be eligible for the Meta PhD Fellowship, applicants must meet the following criteria:",
-        "Applications will be assessed based on the strength of the student’s research statement, the publishing record, and the letter of recommendation."
-      ],
-      "url": "https://scholarshiproar.com/meta-phd-fellowship/",
-      "applyUrl": "https://scholarshiproar.com/meta-phd-fellowship/",
-      "opensIso": "",
-      "deadlineIso": "2026-09-20",
-      "deadlineType": "confirmed",
-      "deadlineLabel": "",
-      "deadlineNote": "",
-      "cycle": null,
-      "statusHint": "",
-      "sourceType": "directory",
-      "sourceName": "Scholarship Roar",
-      "verified": false,
-      "firstSeenAt": "2026-12-10T18:27:02.918Z",
-      "lastSeenAt": "2026-12-18T19:48:46.575Z",
-      "score": 18,
-      "status": "closed",
-      "applicationStatus": "Closed",
-      "applicationStatusCode": "closed",
-      "deadline": "Closed 20 Sep 2026",
-      "nextDeadlineIso": "2026-09-20",
       "nextOpensIso": "",
       "estimated": false,
       "rolledOver": false
@@ -4283,7 +4283,7 @@
       "sourceName": "Scholarship Roar",
       "verified": false,
       "firstSeenAt": "2026-12-10T18:27:02.918Z",
-      "lastSeenAt": "2026-12-18T19:48:46.575Z",
+      "lastSeenAt": "2026-12-19T09:21:38.611Z",
       "score": 18,
       "status": "closed",
       "applicationStatus": "Closed",
@@ -4338,7 +4338,7 @@
       "sourceName": "Scholarship Roar",
       "verified": false,
       "firstSeenAt": "2026-12-13T17:56:01.296Z",
-      "lastSeenAt": "2026-12-18T19:48:46.575Z",
+      "lastSeenAt": "2026-12-19T09:21:38.611Z",
       "score": 18,
       "status": "closed",
       "applicationStatus": "Closed",
