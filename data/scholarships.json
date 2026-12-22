@@ -1,15 +1,15 @@
 {
   "meta": {
-    "generatedAt": "2026-12-22T10:24:31.020Z",
+    "generatedAt": "2026-12-22T20:52:44.873Z",
     "runMode": "live",
     "cadence": "Every 12 hours",
-    "total": 78,
+    "total": 81,
     "curatedCount": 50,
-    "crawledCount": 28,
-    "freshCount": 58,
-    "absorbedCount": 36,
+    "crawledCount": 31,
+    "freshCount": 59,
+    "absorbedCount": 34,
     "counts": {
-      "open": 28,
+      "open": 31,
       "upcoming": 24,
       "rolling": 3,
       "closed": 3,
@@ -22,8 +22,8 @@
       "failedSources": 0,
       "discoveredUrls": 450,
       "discoveredUniversities": 0,
-      "fetchedPages": 331,
-      "failedPages": 119,
+      "fetchedPages": 330,
+      "failedPages": 120,
       "sources": [
         {
           "id": "a-star-singa",
@@ -153,7 +153,7 @@
         {
           "id": "euraxess",
           "label": "EURAXESS Jobs (PhD)",
-          "candidateUrls": 16
+          "candidateUrls": 17
         },
         {
           "id": "findaphd",
@@ -303,7 +303,7 @@
         {
           "id": "lund-phd",
           "label": "Lund University – Scholarships and PhD",
-          "candidateUrls": 2
+          "candidateUrls": 12
         },
         {
           "id": "manchester-phd",
@@ -588,7 +588,7 @@
         {
           "id": "yenching-academy",
           "label": "Yenching Academy",
-          "candidateUrls": 2
+          "candidateUrls": 5
         }
       ]
     }
@@ -669,7 +669,7 @@
       "sourceName": "Nanyang Technological University – Research Scholarships",
       "verified": false,
       "firstSeenAt": "2026-12-10T18:27:02.918Z",
-      "lastSeenAt": "2026-12-22T10:24:31.020Z",
+      "lastSeenAt": "2026-12-22T20:52:44.873Z",
       "score": 21,
       "status": "open",
       "applicationStatus": "Open",
@@ -729,7 +729,7 @@
       "nextOpensIso": "2026-09-28",
       "estimated": false,
       "rolledOver": false,
-      "lastCrawledAt": "2026-12-22T10:24:31.020Z"
+      "lastCrawledAt": "2026-12-22T20:52:44.873Z"
     },
     {
       "id": "814f75da20c1",
@@ -774,7 +774,7 @@
       "sourceName": "Scholars4Dev",
       "verified": false,
       "firstSeenAt": "2026-12-14T19:30:38.331Z",
-      "lastSeenAt": "2026-12-22T10:24:31.020Z",
+      "lastSeenAt": "2026-12-22T20:52:44.873Z",
       "score": 19,
       "status": "open",
       "applicationStatus": "Open",
@@ -832,7 +832,7 @@
       "nextOpensIso": "",
       "estimated": false,
       "rolledOver": false,
-      "lastCrawledAt": "2026-12-22T10:24:31.020Z"
+      "lastCrawledAt": "2026-12-22T20:52:44.873Z"
     },
     {
       "id": "gates-cambridge",
@@ -884,7 +884,7 @@
       "nextOpensIso": "",
       "estimated": false,
       "rolledOver": false,
-      "lastCrawledAt": "2026-12-22T10:24:31.020Z"
+      "lastCrawledAt": "2026-12-22T20:52:44.873Z"
     },
     {
       "id": "isdb-scholarships",
@@ -1019,7 +1019,7 @@
       "sourceName": "jobs.ac.uk – Funded PhD Studentships",
       "verified": false,
       "firstSeenAt": "2026-12-10T18:27:02.918Z",
-      "lastSeenAt": "2026-12-22T10:24:31.020Z",
+      "lastSeenAt": "2026-12-22T20:52:44.873Z",
       "score": 19,
       "status": "open",
       "applicationStatus": "Open",
@@ -1031,9 +1031,9 @@
       "rolledOver": false
     },
     {
-      "id": "adca4f324417",
+      "id": "dd0d7a01b340",
       "sourceId": "bath-phd",
-      "title": "Sport and Exercise Science BSc (Hons) with professional placement or study abroad",
+      "title": "Mechanical with Automotive Engineering BEng (Hons)",
       "institution": "University of Bath – Postgraduate Scholarships",
       "country": "United Kingdom",
       "region": "United Kingdom",
@@ -1048,7 +1048,7 @@
       "benefits": "See the official page for the funding package.",
       "eligibility": "We consider UK International Foundation Years offered by other UK organisations on a case-by-case basis, including those delivered outside the UK.",
       "iraqEligible": null,
-      "summary": "Develop your biomechanics, physiology and psychology knowledge. Explore and understand how humans function in sport, physical activity and health environments.",
+      "summary": "Specialise in vehicle design, performance, analysis and systems. Develop the engineering skills to work in automotive, transport, mobility and motorsport industries.",
       "criteria": [
         "We consider UK International Foundation Years offered by other UK organisations on a case-by-case basis, including those delivered outside the UK.",
         "The requirements to practise a profession vary from country to country."
@@ -1056,7 +1056,7 @@
       "requirements": [
         "The requirements to practise a profession vary from country to country."
       ],
-      "url": "https://www.bath.ac.uk/courses/undergraduate-2027/sport-exercise-and-health/bsc-sport-and-exercise-science-with-professional-placement-or-study-abroad/",
+      "url": "https://www.bath.ac.uk/courses/undergraduate-2027/mechanical-engineering/beng-mechanical-with-automotive-engineering/",
       "applyUrl": "https://www.bath.ac.uk/guides/understanding-contextual-admissions-for-undergraduate-applicants/",
       "opensIso": "",
       "deadlineIso": "2027-01-13",
@@ -1068,8 +1068,8 @@
       "sourceType": "official",
       "sourceName": "University of Bath – Postgraduate Scholarships",
       "verified": false,
-      "firstSeenAt": "2026-12-21T22:39:42.747Z",
-      "lastSeenAt": "2026-12-22T10:24:31.020Z",
+      "firstSeenAt": "2026-12-22T20:52:44.873Z",
+      "lastSeenAt": "2026-12-22T20:52:44.873Z",
       "score": 18,
       "status": "open",
       "applicationStatus": "Open",
@@ -1081,9 +1081,9 @@
       "rolledOver": false
     },
     {
-      "id": "61024522bd31",
+      "id": "c1e28aaceb38",
       "sourceId": "bath-phd",
-      "title": "Sport and Exercise Science MSci (Hons)",
+      "title": "Mechanical with Automotive Engineering BEng (Hons) with professional placement",
       "institution": "University of Bath – Postgraduate Scholarships",
       "country": "United Kingdom",
       "region": "United Kingdom",
@@ -1098,19 +1098,15 @@
       "benefits": "See the official page for the funding package.",
       "eligibility": "We consider UK International Foundation Years offered by other UK organisations on a case-by-case basis, including those delivered outside the UK.",
       "iraqEligible": null,
-      "summary": "Develop your biomechanics, physiology and psychology knowledge. Explore and understand how humans function in sport, physical activity and health environments.",
+      "summary": "Specialise in vehicle design, performance, analysis and systems. Develop the engineering skills to work in automotive, transport, mobility and motorsport industries.",
       "criteria": [
         "We consider UK International Foundation Years offered by other UK organisations on a case-by-case basis, including those delivered outside the UK.",
-        "The requirements to practise a profession vary from country to country.",
-        "A Master in Science (MSci) degree is an integrated undergraduate degree.",
-        "This degree provides you with an opportunity to deepen and advance your knowledge with an extended dissertation, while gaining a master’s level qualification."
+        "The requirements to practise a profession vary from country to country."
       ],
       "requirements": [
-        "The requirements to practise a profession vary from country to country.",
-        "A Master in Science (MSci) degree is an integrated undergraduate degree.",
-        "This degree provides you with an opportunity to deepen and advance your knowledge with an extended dissertation, while gaining a master’s level qualification."
+        "The requirements to practise a profession vary from country to country."
       ],
-      "url": "https://www.bath.ac.uk/courses/undergraduate-2027/sport-exercise-and-health/msci-sport-and-exercise-science/",
+      "url": "https://www.bath.ac.uk/courses/undergraduate-2027/mechanical-engineering/beng-mechanical-with-automotive-engineering-with-professional-placement/",
       "applyUrl": "https://www.bath.ac.uk/guides/understanding-contextual-admissions-for-undergraduate-applicants/",
       "opensIso": "",
       "deadlineIso": "2027-01-13",
@@ -1122,8 +1118,108 @@
       "sourceType": "official",
       "sourceName": "University of Bath – Postgraduate Scholarships",
       "verified": false,
-      "firstSeenAt": "2026-12-21T22:39:42.747Z",
-      "lastSeenAt": "2026-12-22T10:24:31.020Z",
+      "firstSeenAt": "2026-12-22T20:52:44.873Z",
+      "lastSeenAt": "2026-12-22T20:52:44.873Z",
+      "score": 18,
+      "status": "open",
+      "applicationStatus": "Open",
+      "applicationStatusCode": "open",
+      "deadline": "Closes 13 Jan 2027",
+      "nextDeadlineIso": "2027-01-13",
+      "nextOpensIso": "",
+      "estimated": false,
+      "rolledOver": false
+    },
+    {
+      "id": "5b3c0b099846",
+      "sourceId": "bath-phd",
+      "title": "Mechanical with Automotive Engineering MEng (Hons)",
+      "institution": "University of Bath – Postgraduate Scholarships",
+      "country": "United Kingdom",
+      "region": "United Kingdom",
+      "location": "Bath, United Kingdom",
+      "degreeLevel": "Master's & PhD",
+      "fields": "",
+      "funding": "full",
+      "coverage": [
+        "tuition",
+        "stipend"
+      ],
+      "benefits": "See the official page for the funding package.",
+      "eligibility": "We consider UK International Foundation Years offered by other UK organisations on a case-by-case basis, including those delivered outside the UK.",
+      "iraqEligible": null,
+      "summary": "Specialise in vehicle design, performance, analysis and systems. Develop the engineering skills to work in automotive, transport, mobility and motorsport industries.",
+      "criteria": [
+        "We consider UK International Foundation Years offered by other UK organisations on a case-by-case basis, including those delivered outside the UK.",
+        "The requirements to practise a profession vary from country to country."
+      ],
+      "requirements": [
+        "The requirements to practise a profession vary from country to country."
+      ],
+      "url": "https://www.bath.ac.uk/courses/undergraduate-2027/mechanical-engineering/meng-mechanical-with-automotive-engineering/",
+      "applyUrl": "https://www.bath.ac.uk/guides/understanding-contextual-admissions-for-undergraduate-applicants/",
+      "opensIso": "",
+      "deadlineIso": "2027-01-13",
+      "deadlineType": "confirmed",
+      "deadlineLabel": "",
+      "deadlineNote": "",
+      "cycle": null,
+      "statusHint": "",
+      "sourceType": "official",
+      "sourceName": "University of Bath – Postgraduate Scholarships",
+      "verified": false,
+      "firstSeenAt": "2026-12-22T20:52:44.873Z",
+      "lastSeenAt": "2026-12-22T20:52:44.873Z",
+      "score": 18,
+      "status": "open",
+      "applicationStatus": "Open",
+      "applicationStatusCode": "open",
+      "deadline": "Closes 13 Jan 2027",
+      "nextDeadlineIso": "2027-01-13",
+      "nextOpensIso": "",
+      "estimated": false,
+      "rolledOver": false
+    },
+    {
+      "id": "0feb98265513",
+      "sourceId": "bath-phd",
+      "title": "Mechanical with Automotive Engineering MEng (Hons) with professional placement",
+      "institution": "University of Bath – Postgraduate Scholarships",
+      "country": "United Kingdom",
+      "region": "United Kingdom",
+      "location": "Bath, United Kingdom",
+      "degreeLevel": "Master's & PhD",
+      "fields": "",
+      "funding": "full",
+      "coverage": [
+        "tuition",
+        "stipend"
+      ],
+      "benefits": "See the official page for the funding package.",
+      "eligibility": "We consider UK International Foundation Years offered by other UK organisations on a case-by-case basis, including those delivered outside the UK.",
+      "iraqEligible": null,
+      "summary": "Specialise in vehicle design, performance, analysis and systems. Develop the engineering skills to work in automotive, transport, mobility and motorsport industries.",
+      "criteria": [
+        "We consider UK International Foundation Years offered by other UK organisations on a case-by-case basis, including those delivered outside the UK.",
+        "The requirements to practise a profession vary from country to country."
+      ],
+      "requirements": [
+        "The requirements to practise a profession vary from country to country."
+      ],
+      "url": "https://www.bath.ac.uk/courses/undergraduate-2027/mechanical-engineering/meng-mechanical-with-automotive-engineering-with-professional-placement/",
+      "applyUrl": "https://www.bath.ac.uk/guides/understanding-contextual-admissions-for-undergraduate-applicants/",
+      "opensIso": "",
+      "deadlineIso": "2027-01-13",
+      "deadlineType": "confirmed",
+      "deadlineLabel": "",
+      "deadlineNote": "",
+      "cycle": null,
+      "statusHint": "",
+      "sourceType": "official",
+      "sourceName": "University of Bath – Postgraduate Scholarships",
+      "verified": false,
+      "firstSeenAt": "2026-12-22T20:52:44.873Z",
+      "lastSeenAt": "2026-12-22T20:52:44.873Z",
       "score": 18,
       "status": "open",
       "applicationStatus": "Open",
@@ -1228,8 +1324,58 @@
       "nextOpensIso": "",
       "estimated": false,
       "rolledOver": false,
-      "lastCrawledAt": "2026-12-22T10:24:31.020Z",
+      "lastCrawledAt": "2026-12-22T20:52:44.873Z",
       "deadlineSource": "crawler"
+    },
+    {
+      "id": "638b110e1362",
+      "sourceId": "jobs-ac-uk",
+      "title": "LISS DTP Fully-Funded Social Science PhD Studentships at King's College London",
+      "institution": "jobs.ac.uk",
+      "country": "United Kingdom",
+      "region": "United Kingdom",
+      "location": "United Kingdom",
+      "degreeLevel": "PhD",
+      "fields": "",
+      "funding": "",
+      "coverage": [],
+      "benefits": "LISS DTP Fully-Funded Social Science PhD Studentships Nationality and residency requirements for both Home and International students can be found in EU and international eligibility for UKRI studentships from 2021 – UKRI.",
+      "eligibility": "LISS DTP Fully-Funded Social Science PhD Studentships Nationality and residency requirements for both Home and International students can be found in EU and international eligibility for UKRI studentships from 2021 – UKRI.",
+      "iraqEligible": null,
+      "summary": "Start your UK &amp; international job search for academic jobs, research jobs, science jobs and managerial jobs in leading universities and top global employers.",
+      "criteria": [
+        "LISS DTP Fully-Funded Social Science PhD Studentships Nationality and residency requirements for both Home and International students can be found in EU and international eligibility for UKRI studentships from 2021 – UKRI.",
+        "Applicants who have already been awarded a PhD or equivalent degree.",
+        "Candidates must complete their application for LISS DTP for their chosen studentship (1+3.5 or +3.5) and apply for admission to their chosen Masters’ or PhD programme at one of LISS DTP’s partner institutions."
+      ],
+      "requirements": [
+        "LISS DTP Fully-Funded Social Science PhD Studentships Nationality and residency requirements for both Home and International students can be found in EU and international eligibility for UKRI studentships from 2021 – UKRI.",
+        "Applicants who have already been awarded a PhD or equivalent degree.",
+        "Candidates must complete their application for LISS DTP for their chosen studentship (1+3.5 or +3.5) and apply for admission to their chosen Masters’ or PhD programme at one of LISS DTP’s partner institutions."
+      ],
+      "url": "https://www.jobs.ac.uk/job/DTL180/liss-dtp-fully-funded-social-science-phd-studentships",
+      "applyUrl": "https://www.jobs.ac.uk/job/DTL180/liss-dtp-fully-funded-social-science-phd-studentships",
+      "opensIso": "",
+      "deadlineIso": "2027-01-20",
+      "deadlineType": "confirmed",
+      "deadlineLabel": "",
+      "deadlineNote": "",
+      "cycle": null,
+      "statusHint": "",
+      "sourceType": "directory",
+      "sourceName": "jobs.ac.uk – Funded PhD Studentships",
+      "verified": false,
+      "firstSeenAt": "2026-12-22T20:52:44.873Z",
+      "lastSeenAt": "2026-12-22T20:52:44.873Z",
+      "score": 19,
+      "status": "open",
+      "applicationStatus": "Open",
+      "applicationStatusCode": "open",
+      "deadline": "Closes 20 Jan 2027",
+      "nextDeadlineIso": "2027-01-20",
+      "nextOpensIso": "",
+      "estimated": false,
+      "rolledOver": false
     },
     {
       "id": "clarendon",
@@ -1423,7 +1569,7 @@
       "nextOpensIso": "2026-10-01",
       "estimated": true,
       "rolledOver": false,
-      "lastCrawledAt": "2026-12-22T10:24:31.020Z"
+      "lastCrawledAt": "2026-12-22T20:52:44.873Z"
     },
     {
       "id": "vlir-uos-icp",
@@ -1522,7 +1668,7 @@
       "nextOpensIso": "",
       "estimated": false,
       "rolledOver": false,
-      "lastCrawledAt": "2026-12-22T10:24:31.020Z"
+      "lastCrawledAt": "2026-12-22T20:52:44.873Z"
     },
     {
       "id": "b5062b3f6f25",
@@ -1628,7 +1774,7 @@
       "nextOpensIso": "2026-10-16",
       "estimated": true,
       "rolledOver": false,
-      "lastCrawledAt": "2026-12-22T10:24:31.020Z"
+      "lastCrawledAt": "2026-12-22T20:52:44.873Z"
     },
     {
       "id": "monash-graduate",
@@ -1724,7 +1870,7 @@
       "nextOpensIso": "",
       "estimated": false,
       "rolledOver": false,
-      "lastCrawledAt": "2026-12-22T10:24:31.020Z"
+      "lastCrawledAt": "2026-12-22T20:52:44.873Z"
     },
     {
       "id": "master-mind-flanders",
@@ -1773,7 +1919,7 @@
       "nextOpensIso": "",
       "estimated": false,
       "rolledOver": false,
-      "lastCrawledAt": "2026-12-22T10:24:31.020Z"
+      "lastCrawledAt": "2026-12-22T20:52:44.873Z"
     },
     {
       "id": "020dfa1520bf",
@@ -1916,7 +2062,7 @@
       "sourceName": "Wageningen University – PhD Programme",
       "verified": false,
       "firstSeenAt": "2026-12-10T18:27:02.918Z",
-      "lastSeenAt": "2026-12-22T10:24:31.020Z",
+      "lastSeenAt": "2026-12-22T20:52:44.873Z",
       "score": 21,
       "status": "open",
       "applicationStatus": "Open",
@@ -2213,7 +2359,7 @@
       "nextOpensIso": "2027-01-10",
       "estimated": true,
       "rolledOver": false,
-      "lastCrawledAt": "2026-12-22T10:24:31.020Z"
+      "lastCrawledAt": "2026-12-22T20:52:44.873Z"
     },
     {
       "id": "jj-wbgsp",
@@ -2361,7 +2507,7 @@
       "nextOpensIso": "2027-02-10",
       "estimated": true,
       "rolledOver": false,
-      "lastCrawledAt": "2026-12-22T10:24:31.020Z"
+      "lastCrawledAt": "2026-12-22T20:52:44.873Z"
     },
     {
       "id": "fulbright-iraq",
@@ -2562,7 +2708,7 @@
       "nextOpensIso": "2027-04-15",
       "estimated": true,
       "rolledOver": true,
-      "lastCrawledAt": "2026-12-22T10:24:31.020Z"
+      "lastCrawledAt": "2026-12-22T20:52:44.873Z"
     },
     {
       "id": "mccall-macbain",
@@ -2611,7 +2757,7 @@
       "nextOpensIso": "2027-06-01",
       "estimated": true,
       "rolledOver": true,
-      "lastCrawledAt": "2026-12-22T10:24:31.020Z"
+      "lastCrawledAt": "2026-12-22T20:52:44.873Z"
     },
     {
       "id": "rhodes",
@@ -2662,7 +2808,7 @@
       "nextOpensIso": "2027-06-01",
       "estimated": true,
       "rolledOver": false,
-      "lastCrawledAt": "2026-12-22T10:24:31.020Z"
+      "lastCrawledAt": "2026-12-22T20:52:44.873Z"
     },
     {
       "id": "chevening",
@@ -2713,7 +2859,7 @@
       "nextOpensIso": "2027-08-04",
       "estimated": true,
       "rolledOver": true,
-      "lastCrawledAt": "2026-12-22T10:24:31.020Z"
+      "lastCrawledAt": "2026-12-22T20:52:44.873Z"
     },
     {
       "id": "knight-hennessy",
@@ -2763,7 +2909,7 @@
       "nextOpensIso": "2027-06-01",
       "estimated": true,
       "rolledOver": true,
-      "lastCrawledAt": "2026-12-22T10:24:31.020Z"
+      "lastCrawledAt": "2026-12-22T20:52:44.873Z"
     },
     {
       "id": "daad-study-scholarships",
@@ -2960,7 +3106,7 @@
       "nextOpensIso": "2027-10-01",
       "estimated": true,
       "rolledOver": false,
-      "lastCrawledAt": "2026-12-22T10:24:31.020Z"
+      "lastCrawledAt": "2026-12-22T20:52:44.873Z"
     },
     {
       "id": "swiss-government-excellence",
@@ -3012,7 +3158,7 @@
       "nextOpensIso": "2027-08-20",
       "estimated": true,
       "rolledOver": false,
-      "lastCrawledAt": "2026-12-22T10:24:31.020Z"
+      "lastCrawledAt": "2026-12-22T20:52:44.873Z"
     },
     {
       "id": "yenching-academy",
@@ -3111,7 +3257,7 @@
       "sourceName": "Nanyang Technological University – Research Scholarships",
       "verified": false,
       "firstSeenAt": "2026-12-10T18:27:02.918Z",
-      "lastSeenAt": "2026-12-22T10:24:31.020Z",
+      "lastSeenAt": "2026-12-22T20:52:44.873Z",
       "score": 18,
       "status": "upcoming",
       "applicationStatus": "Upcoming",
@@ -3407,7 +3553,7 @@
       "nextOpensIso": "",
       "estimated": false,
       "rolledOver": false,
-      "lastCrawledAt": "2026-12-22T10:24:31.020Z"
+      "lastCrawledAt": "2026-12-22T20:52:44.873Z"
     },
     {
       "id": "nus-research-scholarship",
@@ -3452,7 +3598,7 @@
       "nextOpensIso": "",
       "estimated": false,
       "rolledOver": false,
-      "lastCrawledAt": "2026-12-22T10:24:31.020Z"
+      "lastCrawledAt": "2026-12-22T20:52:44.873Z"
     },
     {
       "id": "manchester-presidents-doctoral",
@@ -3497,7 +3643,7 @@
       "nextOpensIso": "",
       "estimated": false,
       "rolledOver": false,
-      "lastCrawledAt": "2026-12-22T10:24:31.020Z"
+      "lastCrawledAt": "2026-12-22T20:52:44.873Z"
     },
     {
       "id": "ubc-four-year-fellowship",
@@ -3542,7 +3688,7 @@
       "nextOpensIso": "",
       "estimated": false,
       "rolledOver": false,
-      "lastCrawledAt": "2026-12-22T10:24:31.020Z"
+      "lastCrawledAt": "2026-12-22T20:52:44.873Z"
     },
     {
       "id": "toronto-phd-funding",
@@ -3587,7 +3733,7 @@
       "nextOpensIso": "",
       "estimated": false,
       "rolledOver": false,
-      "lastCrawledAt": "2026-12-22T10:24:31.020Z"
+      "lastCrawledAt": "2026-12-22T20:52:44.873Z"
     },
     {
       "id": "ab49f54ce44d",
@@ -3625,7 +3771,7 @@
       "sourceName": "Nature Careers PhD positions",
       "verified": false,
       "firstSeenAt": "2026-12-10T18:27:02.918Z",
-      "lastSeenAt": "2026-12-22T10:24:31.020Z",
+      "lastSeenAt": "2026-12-22T20:52:44.873Z",
       "score": 12,
       "status": "unknown",
       "applicationStatus": "Check source",
@@ -3766,7 +3912,7 @@
       "sourceName": "Scholars4Dev",
       "verified": false,
       "firstSeenAt": "2026-12-10T18:27:02.918Z",
-      "lastSeenAt": "2026-12-22T10:24:31.020Z",
+      "lastSeenAt": "2026-12-22T20:52:44.873Z",
       "score": 16,
       "status": "unknown",
       "applicationStatus": "Check source",
@@ -3819,7 +3965,7 @@
       "sourceName": "Opportunities Corners",
       "verified": false,
       "firstSeenAt": "2026-12-10T18:27:02.918Z",
-      "lastSeenAt": "2026-12-22T10:24:31.020Z",
+      "lastSeenAt": "2026-12-22T20:52:44.873Z",
       "score": 16,
       "status": "unknown",
       "applicationStatus": "Check source",
@@ -3868,7 +4014,7 @@
       "sourceName": "Opportunities Corners",
       "verified": false,
       "firstSeenAt": "2026-12-10T18:27:02.918Z",
-      "lastSeenAt": "2026-12-22T10:24:31.020Z",
+      "lastSeenAt": "2026-12-22T20:52:44.873Z",
       "score": 16,
       "status": "unknown",
       "applicationStatus": "Check source",
@@ -3919,7 +4065,7 @@
       "sourceName": "jobs.ac.uk – Funded PhD Studentships",
       "verified": false,
       "firstSeenAt": "2026-12-18T19:48:46.575Z",
-      "lastSeenAt": "2026-12-22T10:24:31.020Z",
+      "lastSeenAt": "2026-12-22T20:52:44.873Z",
       "score": 16,
       "status": "unknown",
       "applicationStatus": "Check source",
@@ -3972,7 +4118,7 @@
       "sourceName": "Qatar University Graduate Admissions",
       "verified": false,
       "firstSeenAt": "2026-12-10T18:27:02.918Z",
-      "lastSeenAt": "2026-12-22T10:24:31.020Z",
+      "lastSeenAt": "2026-12-22T20:52:44.873Z",
       "score": 15,
       "status": "unknown",
       "applicationStatus": "Check source",
@@ -4026,7 +4172,7 @@
       "sourceName": "Qatar University Graduate Admissions",
       "verified": false,
       "firstSeenAt": "2026-12-10T18:27:02.918Z",
-      "lastSeenAt": "2026-12-22T10:24:31.020Z",
+      "lastSeenAt": "2026-12-22T20:52:44.873Z",
       "score": 15,
       "status": "unknown",
       "applicationStatus": "Check source",
@@ -4079,7 +4225,7 @@
       "sourceName": "Opportunities Corners",
       "verified": false,
       "firstSeenAt": "2026-12-10T18:27:02.918Z",
-      "lastSeenAt": "2026-12-22T10:24:31.020Z",
+      "lastSeenAt": "2026-12-22T20:52:44.873Z",
       "score": 16,
       "status": "unknown",
       "applicationStatus": "Check source",
@@ -4133,7 +4279,7 @@
       "sourceName": "Carnegie Mellon University – Graduate Fellowships",
       "verified": false,
       "firstSeenAt": "2026-12-10T18:27:02.918Z",
-      "lastSeenAt": "2026-12-22T10:24:31.020Z",
+      "lastSeenAt": "2026-12-22T20:52:44.873Z",
       "score": 15,
       "status": "unknown",
       "applicationStatus": "Check source",
@@ -4185,7 +4331,7 @@
       "sourceName": "Qatar University Graduate Admissions",
       "verified": false,
       "firstSeenAt": "2026-12-10T18:27:02.918Z",
-      "lastSeenAt": "2026-12-22T10:24:31.020Z",
+      "lastSeenAt": "2026-12-22T20:52:44.873Z",
       "score": 15,
       "status": "unknown",
       "applicationStatus": "Check source",
@@ -4286,7 +4432,7 @@
       "sourceName": "University of Nottingham – Postgraduate Funding",
       "verified": false,
       "firstSeenAt": "2026-12-10T18:27:02.918Z",
-      "lastSeenAt": "2026-12-22T10:24:31.020Z",
+      "lastSeenAt": "2026-12-22T20:52:44.873Z",
       "score": 15,
       "status": "unknown",
       "applicationStatus": "Check source",
@@ -4334,7 +4480,7 @@
       "sourceName": "University of Sheffield – Postgraduate Research Funding",
       "verified": false,
       "firstSeenAt": "2026-04-22T14:24:18.537Z",
-      "lastSeenAt": "2026-12-22T10:24:31.020Z",
+      "lastSeenAt": "2026-12-22T20:52:44.873Z",
       "score": 15,
       "status": "unknown",
       "applicationStatus": "Check source",
@@ -4385,7 +4531,7 @@
       "sourceName": "Scholarship Roar",
       "verified": false,
       "firstSeenAt": "2026-12-22T10:24:31.020Z",
-      "lastSeenAt": "2026-12-22T10:24:31.020Z",
+      "lastSeenAt": "2026-12-22T20:52:44.873Z",
       "score": 18,
       "status": "closed",
       "applicationStatus": "Closed",
@@ -4440,7 +4586,7 @@
       "sourceName": "Scholarship Roar",
       "verified": false,
       "firstSeenAt": "2026-12-10T18:27:02.918Z",
-      "lastSeenAt": "2026-12-22T10:24:31.020Z",
+      "lastSeenAt": "2026-12-22T20:52:44.873Z",
       "score": 18,
       "status": "closed",
       "applicationStatus": "Closed",
@@ -4495,7 +4641,7 @@
       "sourceName": "Scholarship Roar",
       "verified": false,
       "firstSeenAt": "2026-12-13T17:56:01.296Z",
-      "lastSeenAt": "2026-12-22T10:24:31.020Z",
+      "lastSeenAt": "2026-12-22T20:52:44.873Z",
       "score": 18,
       "status": "closed",
       "applicationStatus": "Closed",
