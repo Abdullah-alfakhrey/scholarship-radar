@@ -1,19 +1,19 @@
 {
   "meta": {
-    "generatedAt": "2026-12-25T10:43:52.851Z",
+    "generatedAt": "2026-12-25T20:36:49.177Z",
     "runMode": "live",
     "cadence": "Every 12 hours",
-    "total": 80,
+    "total": 79,
     "curatedCount": 50,
-    "crawledCount": 30,
-    "freshCount": 60,
-    "absorbedCount": 36,
+    "crawledCount": 29,
+    "freshCount": 57,
+    "absorbedCount": 33,
     "counts": {
-      "open": 30,
-      "upcoming": 24,
+      "open": 31,
+      "upcoming": 23,
       "rolling": 3,
       "closed": 3,
-      "unknown": 20
+      "unknown": 19
     },
     "verifiedSourceCount": 116,
     "notice": "",
@@ -22,13 +22,13 @@
       "failedSources": 0,
       "discoveredUrls": 450,
       "discoveredUniversities": 0,
-      "fetchedPages": 330,
-      "failedPages": 120,
+      "fetchedPages": 322,
+      "failedPages": 128,
       "sources": [
         {
           "id": "a-star-singa",
           "label": "A*STAR – Singapore International Graduate Award",
-          "candidateUrls": 1
+          "candidateUrls": 4
         },
         {
           "id": "academic-positions",
@@ -68,7 +68,7 @@
         {
           "id": "cambridge-trust",
           "label": "Cambridge Trust – Scholarships",
-          "candidateUrls": 14
+          "candidateUrls": 2
         },
         {
           "id": "chevening",
@@ -178,7 +178,7 @@
         {
           "id": "gks",
           "label": "Global Korea Scholarship",
-          "candidateUrls": 10
+          "candidateUrls": 1
         },
         {
           "id": "glasgow-phd",
@@ -253,7 +253,7 @@
         {
           "id": "kaist-phd",
           "label": "KAIST – Graduate Scholarships",
-          "candidateUrls": 10
+          "candidateUrls": 3
         },
         {
           "id": "kaust",
@@ -313,7 +313,7 @@
         {
           "id": "master-mind",
           "label": "Master Mind Scholarship",
-          "candidateUrls": 6
+          "candidateUrls": 1
         },
         {
           "id": "mbzuai",
@@ -408,7 +408,7 @@
         {
           "id": "oslo-phd",
           "label": "University of Oslo – PhD Positions",
-          "candidateUrls": 3
+          "candidateUrls": 2
         },
         {
           "id": "oxford-graduate",
@@ -528,7 +528,7 @@
         {
           "id": "tum-phd",
           "label": "Technical University of Munich – Doctoral Positions",
-          "candidateUrls": 12
+          "candidateUrls": 3
         },
         {
           "id": "turkiye-scholarships",
@@ -588,7 +588,7 @@
         {
           "id": "yenching-academy",
           "label": "Yenching Academy",
-          "candidateUrls": 2
+          "candidateUrls": 5
         }
       ]
     }
@@ -669,7 +669,7 @@
       "sourceName": "Nanyang Technological University – Research Scholarships",
       "verified": false,
       "firstSeenAt": "2026-12-10T18:27:02.918Z",
-      "lastSeenAt": "2026-12-25T10:43:52.851Z",
+      "lastSeenAt": "2026-12-25T20:36:49.177Z",
       "score": 21,
       "status": "open",
       "applicationStatus": "Open",
@@ -729,7 +729,7 @@
       "nextOpensIso": "2026-09-28",
       "estimated": false,
       "rolledOver": false,
-      "lastCrawledAt": "2026-12-25T10:43:52.851Z"
+      "lastCrawledAt": "2026-12-25T20:36:49.177Z"
     },
     {
       "id": "814f75da20c1",
@@ -774,7 +774,7 @@
       "sourceName": "Scholars4Dev",
       "verified": false,
       "firstSeenAt": "2026-12-14T19:30:38.331Z",
-      "lastSeenAt": "2026-12-25T10:43:52.851Z",
+      "lastSeenAt": "2026-12-25T20:36:49.177Z",
       "score": 19,
       "status": "open",
       "applicationStatus": "Open",
@@ -831,8 +831,7 @@
       "nextDeadlineIso": "2027-01-06",
       "nextOpensIso": "",
       "estimated": false,
-      "rolledOver": false,
-      "lastCrawledAt": "2026-12-25T10:43:52.851Z"
+      "rolledOver": false
     },
     {
       "id": "gates-cambridge",
@@ -884,7 +883,7 @@
       "nextOpensIso": "",
       "estimated": false,
       "rolledOver": false,
-      "lastCrawledAt": "2026-12-25T10:43:52.851Z"
+      "lastCrawledAt": "2026-12-25T20:36:49.177Z"
     },
     {
       "id": "d987bc2eeed1",
@@ -930,7 +929,7 @@
       "sourceName": "WeMakeScholars",
       "verified": false,
       "firstSeenAt": "2026-12-24T10:34:27.830Z",
-      "lastSeenAt": "2026-12-25T10:43:52.851Z",
+      "lastSeenAt": "2026-12-25T20:36:49.177Z",
       "score": 19,
       "status": "open",
       "applicationStatus": "Open",
@@ -1040,6 +1039,59 @@
       "rolledOver": false
     },
     {
+      "id": "yenching-academy",
+      "sourceId": "yenching-academy",
+      "title": "Yenching Academy Fellowship",
+      "institution": "Peking University",
+      "country": "China",
+      "region": "Asia",
+      "location": "Beijing, China",
+      "degreeLevel": "Master's",
+      "fields": "China Studies (interdisciplinary)",
+      "funding": "full",
+      "coverage": [
+        "tuition",
+        "stipend",
+        "travel",
+        "housing",
+        "insurance"
+      ],
+      "benefits": "Tuition fees, on-campus accommodation, a monthly living stipend, medical insurance and one round-trip international airfare.",
+      "eligibility": "Outstanding graduates from all countries; around three-quarters of each cohort are international students.",
+      "iraqEligible": true,
+      "summary": "A fully funded interdisciplinary master's in China Studies at Peking University.",
+      "criteria": [
+        "A bachelor's degree by the start of the programme.",
+        "Interviews are held after the deadline."
+      ],
+      "requirements": [],
+      "url": "https://yenchingacademy.pku.edu.cn/ADMISSIONS.htm",
+      "applyUrl": "https://yenchingacademy.pku.edu.cn/ADMISSIONS.htm",
+      "opensIso": "2026-09-01",
+      "deadlineIso": "2027-01-08",
+      "deadlineType": "confirmed",
+      "deadlineLabel": "",
+      "deadlineNote": "Deadline auto-detected on the official page (2026-12-25). Double-check before applying.",
+      "cycle": {
+        "opens": "09-01",
+        "closes": "11-30"
+      },
+      "sourceType": "curated",
+      "sourceName": "Curated and verified",
+      "verified": true,
+      "verifiedAt": "2026-12-10",
+      "status": "open",
+      "applicationStatus": "Open",
+      "applicationStatusCode": "open",
+      "deadline": "Closes 8 Jan 2027",
+      "nextDeadlineIso": "2027-01-08",
+      "nextOpensIso": "2026-09-01",
+      "estimated": false,
+      "rolledOver": false,
+      "lastCrawledAt": "2026-12-25T20:36:49.177Z",
+      "deadlineSource": "crawler"
+    },
+    {
       "id": "cc48371be308",
       "sourceId": "jobs-ac-uk",
       "title": "50 fully funded 4-year EPSRC PhD Studentships in Engineering and Physical Sciences at UCL",
@@ -1074,7 +1126,7 @@
       "sourceName": "jobs.ac.uk – Funded PhD Studentships",
       "verified": false,
       "firstSeenAt": "2026-12-10T18:27:02.918Z",
-      "lastSeenAt": "2026-12-25T10:43:52.851Z",
+      "lastSeenAt": "2026-12-25T20:36:49.177Z",
       "score": 19,
       "status": "open",
       "applicationStatus": "Open",
@@ -1179,7 +1231,7 @@
       "nextOpensIso": "",
       "estimated": false,
       "rolledOver": false,
-      "lastCrawledAt": "2026-12-25T10:43:52.851Z",
+      "lastCrawledAt": "2026-12-25T20:36:49.177Z",
       "deadlineSource": "crawler"
     },
     {
@@ -1221,7 +1273,7 @@
       "sourceName": "jobs.ac.uk – Funded PhD Studentships",
       "verified": false,
       "firstSeenAt": "2026-12-22T20:52:44.873Z",
-      "lastSeenAt": "2026-12-25T10:43:52.851Z",
+      "lastSeenAt": "2026-12-25T20:36:49.177Z",
       "score": 19,
       "status": "open",
       "applicationStatus": "Open",
@@ -1424,7 +1476,7 @@
       "nextOpensIso": "2026-10-01",
       "estimated": true,
       "rolledOver": false,
-      "lastCrawledAt": "2026-12-25T10:43:52.851Z"
+      "lastCrawledAt": "2026-12-25T20:36:49.177Z"
     },
     {
       "id": "vlir-uos-icp",
@@ -1523,7 +1575,7 @@
       "nextOpensIso": "",
       "estimated": false,
       "rolledOver": false,
-      "lastCrawledAt": "2026-12-25T10:43:52.851Z"
+      "lastCrawledAt": "2026-12-25T20:36:49.177Z"
     },
     {
       "id": "b5062b3f6f25",
@@ -1629,7 +1681,7 @@
       "nextOpensIso": "2026-10-16",
       "estimated": true,
       "rolledOver": false,
-      "lastCrawledAt": "2026-12-25T10:43:52.851Z"
+      "lastCrawledAt": "2026-12-25T20:36:49.177Z"
     },
     {
       "id": "monash-graduate",
@@ -1725,7 +1777,7 @@
       "nextOpensIso": "",
       "estimated": false,
       "rolledOver": false,
-      "lastCrawledAt": "2026-12-25T10:43:52.851Z"
+      "lastCrawledAt": "2026-12-25T20:36:49.177Z"
     },
     {
       "id": "master-mind-flanders",
@@ -1773,8 +1825,7 @@
       "nextDeadlineIso": "2027-03-15",
       "nextOpensIso": "",
       "estimated": false,
-      "rolledOver": false,
-      "lastCrawledAt": "2026-12-25T10:43:52.851Z"
+      "rolledOver": false
     },
     {
       "id": "020dfa1520bf",
@@ -1870,7 +1921,7 @@
       "sourceName": "WeMakeScholars",
       "verified": false,
       "firstSeenAt": "2026-12-24T10:34:27.830Z",
-      "lastSeenAt": "2026-12-25T10:43:52.851Z",
+      "lastSeenAt": "2026-12-25T20:36:49.177Z",
       "score": 19,
       "status": "open",
       "applicationStatus": "Open",
@@ -1971,7 +2022,7 @@
       "sourceName": "Wageningen University – PhD Programme",
       "verified": false,
       "firstSeenAt": "2026-12-10T18:27:02.918Z",
-      "lastSeenAt": "2026-12-25T10:43:52.851Z",
+      "lastSeenAt": "2026-12-25T20:36:49.177Z",
       "score": 21,
       "status": "open",
       "applicationStatus": "Open",
@@ -2080,7 +2131,7 @@
       "sourceName": "University of Bath – Postgraduate Scholarships",
       "verified": false,
       "firstSeenAt": "2026-12-23T20:45:01.323Z",
-      "lastSeenAt": "2026-12-25T10:43:52.851Z",
+      "lastSeenAt": "2026-12-25T20:36:49.177Z",
       "score": 18,
       "status": "open",
       "applicationStatus": "Open",
@@ -2322,7 +2373,7 @@
       "nextOpensIso": "2027-01-10",
       "estimated": true,
       "rolledOver": false,
-      "lastCrawledAt": "2026-12-25T10:43:52.851Z"
+      "lastCrawledAt": "2026-12-25T20:36:49.177Z"
     },
     {
       "id": "jj-wbgsp",
@@ -2469,8 +2520,7 @@
       "nextDeadlineIso": "2027-03-15",
       "nextOpensIso": "2027-02-10",
       "estimated": true,
-      "rolledOver": false,
-      "lastCrawledAt": "2026-12-25T10:43:52.851Z"
+      "rolledOver": false
     },
     {
       "id": "fulbright-iraq",
@@ -2671,7 +2721,7 @@
       "nextOpensIso": "2027-04-15",
       "estimated": true,
       "rolledOver": true,
-      "lastCrawledAt": "2026-12-25T10:43:52.851Z"
+      "lastCrawledAt": "2026-12-25T20:36:49.177Z"
     },
     {
       "id": "mccall-macbain",
@@ -2720,7 +2770,7 @@
       "nextOpensIso": "2027-06-01",
       "estimated": true,
       "rolledOver": true,
-      "lastCrawledAt": "2026-12-25T10:43:52.851Z"
+      "lastCrawledAt": "2026-12-25T20:36:49.177Z"
     },
     {
       "id": "rhodes",
@@ -2771,7 +2821,7 @@
       "nextOpensIso": "2027-06-01",
       "estimated": true,
       "rolledOver": false,
-      "lastCrawledAt": "2026-12-25T10:43:52.851Z"
+      "lastCrawledAt": "2026-12-25T20:36:49.177Z"
     },
     {
       "id": "chevening",
@@ -2822,7 +2872,7 @@
       "nextOpensIso": "2027-08-04",
       "estimated": true,
       "rolledOver": true,
-      "lastCrawledAt": "2026-12-25T10:43:52.851Z"
+      "lastCrawledAt": "2026-12-25T20:36:49.177Z"
     },
     {
       "id": "knight-hennessy",
@@ -2872,7 +2922,7 @@
       "nextOpensIso": "2027-06-01",
       "estimated": true,
       "rolledOver": true,
-      "lastCrawledAt": "2026-12-25T10:43:52.851Z"
+      "lastCrawledAt": "2026-12-25T20:36:49.177Z"
     },
     {
       "id": "daad-study-scholarships",
@@ -3069,7 +3119,7 @@
       "nextOpensIso": "2027-10-01",
       "estimated": true,
       "rolledOver": false,
-      "lastCrawledAt": "2026-12-25T10:43:52.851Z"
+      "lastCrawledAt": "2026-12-25T20:36:49.177Z"
     },
     {
       "id": "swiss-government-excellence",
@@ -3121,58 +3171,7 @@
       "nextOpensIso": "2027-08-20",
       "estimated": true,
       "rolledOver": false,
-      "lastCrawledAt": "2026-12-25T10:43:52.851Z"
-    },
-    {
-      "id": "yenching-academy",
-      "sourceId": "yenching-academy",
-      "title": "Yenching Academy Fellowship",
-      "institution": "Peking University",
-      "country": "China",
-      "region": "Asia",
-      "location": "Beijing, China",
-      "degreeLevel": "Master's",
-      "fields": "China Studies (interdisciplinary)",
-      "funding": "full",
-      "coverage": [
-        "tuition",
-        "stipend",
-        "travel",
-        "housing",
-        "insurance"
-      ],
-      "benefits": "Tuition fees, on-campus accommodation, a monthly living stipend, medical insurance and one round-trip international airfare.",
-      "eligibility": "Outstanding graduates from all countries; around three-quarters of each cohort are international students.",
-      "iraqEligible": true,
-      "summary": "A fully funded interdisciplinary master's in China Studies at Peking University.",
-      "criteria": [
-        "A bachelor's degree by the start of the programme.",
-        "Interviews are held after the deadline."
-      ],
-      "requirements": [],
-      "url": "https://yenchingacademy.pku.edu.cn/ADMISSIONS.htm",
-      "applyUrl": "https://yenchingacademy.pku.edu.cn/ADMISSIONS.htm",
-      "opensIso": "2026-09-01",
-      "deadlineIso": "2026-11-30",
-      "deadlineType": "confirmed",
-      "deadlineLabel": "",
-      "deadlineNote": "The international deadline for the 2027 cohort was 30 Nov 2026. Applicants from Hong Kong, Macao and Taiwan: 8 Jan 2027.",
-      "cycle": {
-        "opens": "09-01",
-        "closes": "11-30"
-      },
-      "sourceType": "curated",
-      "sourceName": "Curated and verified",
-      "verified": true,
-      "verifiedAt": "2026-12-10",
-      "status": "upcoming",
-      "applicationStatus": "Upcoming",
-      "applicationStatusCode": "upcoming",
-      "deadline": "Opens ~Sep 2027",
-      "nextDeadlineIso": "2027-11-30",
-      "nextOpensIso": "2027-09-01",
-      "estimated": true,
-      "rolledOver": true
+      "lastCrawledAt": "2026-12-25T20:36:49.177Z"
     },
     {
       "id": "e0c01315b339",
@@ -3220,7 +3219,7 @@
       "sourceName": "Nanyang Technological University – Research Scholarships",
       "verified": false,
       "firstSeenAt": "2026-12-10T18:27:02.918Z",
-      "lastSeenAt": "2026-12-25T10:43:52.851Z",
+      "lastSeenAt": "2026-12-25T20:36:49.177Z",
       "score": 18,
       "status": "upcoming",
       "applicationStatus": "Upcoming",
@@ -3516,7 +3515,7 @@
       "nextOpensIso": "",
       "estimated": false,
       "rolledOver": false,
-      "lastCrawledAt": "2026-12-25T10:43:52.851Z"
+      "lastCrawledAt": "2026-12-25T20:36:49.177Z"
     },
     {
       "id": "nus-research-scholarship",
@@ -3560,8 +3559,7 @@
       "nextDeadlineIso": "",
       "nextOpensIso": "",
       "estimated": false,
-      "rolledOver": false,
-      "lastCrawledAt": "2026-12-25T10:43:52.851Z"
+      "rolledOver": false
     },
     {
       "id": "manchester-presidents-doctoral",
@@ -3606,7 +3604,7 @@
       "nextOpensIso": "",
       "estimated": false,
       "rolledOver": false,
-      "lastCrawledAt": "2026-12-25T10:43:52.851Z"
+      "lastCrawledAt": "2026-12-25T20:36:49.177Z"
     },
     {
       "id": "ubc-four-year-fellowship",
@@ -3651,7 +3649,7 @@
       "nextOpensIso": "",
       "estimated": false,
       "rolledOver": false,
-      "lastCrawledAt": "2026-12-25T10:43:52.851Z"
+      "lastCrawledAt": "2026-12-25T20:36:49.177Z"
     },
     {
       "id": "toronto-phd-funding",
@@ -3696,7 +3694,7 @@
       "nextOpensIso": "",
       "estimated": false,
       "rolledOver": false,
-      "lastCrawledAt": "2026-12-25T10:43:52.851Z"
+      "lastCrawledAt": "2026-12-25T20:36:49.177Z"
     },
     {
       "id": "ab49f54ce44d",
@@ -3734,58 +3732,8 @@
       "sourceName": "Nature Careers PhD positions",
       "verified": false,
       "firstSeenAt": "2026-12-10T18:27:02.918Z",
-      "lastSeenAt": "2026-12-25T10:43:52.851Z",
+      "lastSeenAt": "2026-12-25T20:36:49.177Z",
       "score": 12,
-      "status": "unknown",
-      "applicationStatus": "Check source",
-      "applicationStatusCode": "needs-review",
-      "deadline": "See official page",
-      "nextDeadlineIso": "",
-      "nextOpensIso": "",
-      "estimated": false,
-      "rolledOver": false
-    },
-    {
-      "id": "cd9236b83116",
-      "sourceId": "wemakescholars",
-      "title": "25+ High/Secondary School Scholarships to Study Abroad",
-      "institution": "WeMakeScholars",
-      "country": "Australia",
-      "region": "Oceania",
-      "location": "Australia",
-      "degreeLevel": "PhD",
-      "fields": "",
-      "funding": "full",
-      "coverage": [
-        "tuition",
-        "stipend"
-      ],
-      "benefits": "Academic Excellence Scholarship for International Students in the Faculty of Skills and Foundational Learning at NorQuest College 2027 Tuition fees + Maintenance grant • PhD School of Health and Psychological Sciences Doctoral studentships at City University of London 2026 Not eligible for this scholarship?",
-      "eligibility": "Academic Excellence Scholarship for International Students in the Faculty of Skills and Foundational Learning at NorQuest College 2027 Tuition fees + Maintenance grant • PhD School of Health and Psychological Sciences Doctoral studentships at City University of London 2026 Not eligible for this scholarship?",
-      "iraqEligible": null,
-      "summary": "Explore the latest High/Secondary School scholarships for Indian students in 2026-27 to study abroad. Check eligibility, award amounts, application deadlines, and how to apply.",
-      "criteria": [
-        "Academic Excellence Scholarship for International Students in the Faculty of Skills and Foundational Learning at NorQuest College 2027 Tuition fees + Maintenance grant • PhD School of Health and Psychological Sciences Doctoral studentships at City University of London 2026 Not eligible for this scholarship?",
-        "Check eligibility, award amounts, application deadlines, and how to apply."
-      ],
-      "requirements": [
-        "Check eligibility, award amounts, application deadlines, and how to apply."
-      ],
-      "url": "https://www.wemakescholars.com/high-secondary-school-scholarships-for-international-students",
-      "applyUrl": "https://www.wemakescholars.com/high-secondary-school-scholarships-for-international-students",
-      "opensIso": "",
-      "deadlineIso": "",
-      "deadlineType": "",
-      "deadlineLabel": "",
-      "deadlineNote": "",
-      "cycle": null,
-      "statusHint": "",
-      "sourceType": "directory",
-      "sourceName": "WeMakeScholars",
-      "verified": false,
-      "firstSeenAt": "2026-12-21T10:46:50.776Z",
-      "lastSeenAt": "2026-12-21T22:39:42.747Z",
-      "score": 16,
       "status": "unknown",
       "applicationStatus": "Check source",
       "applicationStatusCode": "needs-review",
@@ -3875,7 +3823,7 @@
       "sourceName": "Scholars4Dev",
       "verified": false,
       "firstSeenAt": "2026-12-10T18:27:02.918Z",
-      "lastSeenAt": "2026-12-25T10:43:52.851Z",
+      "lastSeenAt": "2026-12-25T20:36:49.177Z",
       "score": 16,
       "status": "unknown",
       "applicationStatus": "Check source",
@@ -3928,7 +3876,7 @@
       "sourceName": "Opportunities Corners",
       "verified": false,
       "firstSeenAt": "2026-12-10T18:27:02.918Z",
-      "lastSeenAt": "2026-12-25T10:43:52.851Z",
+      "lastSeenAt": "2026-12-25T20:36:49.177Z",
       "score": 16,
       "status": "unknown",
       "applicationStatus": "Check source",
@@ -3977,7 +3925,7 @@
       "sourceName": "Opportunities Corners",
       "verified": false,
       "firstSeenAt": "2026-12-10T18:27:02.918Z",
-      "lastSeenAt": "2026-12-25T10:43:52.851Z",
+      "lastSeenAt": "2026-12-25T20:36:49.177Z",
       "score": 16,
       "status": "unknown",
       "applicationStatus": "Check source",
@@ -4028,7 +3976,7 @@
       "sourceName": "jobs.ac.uk – Funded PhD Studentships",
       "verified": false,
       "firstSeenAt": "2026-12-18T19:48:46.575Z",
-      "lastSeenAt": "2026-12-25T10:43:52.851Z",
+      "lastSeenAt": "2026-12-25T20:36:49.177Z",
       "score": 16,
       "status": "unknown",
       "applicationStatus": "Check source",
@@ -4081,7 +4029,7 @@
       "sourceName": "Qatar University Graduate Admissions",
       "verified": false,
       "firstSeenAt": "2026-12-10T18:27:02.918Z",
-      "lastSeenAt": "2026-12-25T10:43:52.851Z",
+      "lastSeenAt": "2026-12-25T20:36:49.177Z",
       "score": 15,
       "status": "unknown",
       "applicationStatus": "Check source",
@@ -4135,7 +4083,7 @@
       "sourceName": "Qatar University Graduate Admissions",
       "verified": false,
       "firstSeenAt": "2026-12-10T18:27:02.918Z",
-      "lastSeenAt": "2026-12-25T10:43:52.851Z",
+      "lastSeenAt": "2026-12-25T20:36:49.177Z",
       "score": 15,
       "status": "unknown",
       "applicationStatus": "Check source",
@@ -4188,7 +4136,7 @@
       "sourceName": "Opportunities Corners",
       "verified": false,
       "firstSeenAt": "2026-12-10T18:27:02.918Z",
-      "lastSeenAt": "2026-12-25T10:43:52.851Z",
+      "lastSeenAt": "2026-12-25T20:36:49.177Z",
       "score": 16,
       "status": "unknown",
       "applicationStatus": "Check source",
@@ -4242,7 +4190,7 @@
       "sourceName": "Carnegie Mellon University – Graduate Fellowships",
       "verified": false,
       "firstSeenAt": "2026-12-10T18:27:02.918Z",
-      "lastSeenAt": "2026-12-25T10:43:52.851Z",
+      "lastSeenAt": "2026-12-25T20:36:49.177Z",
       "score": 15,
       "status": "unknown",
       "applicationStatus": "Check source",
@@ -4294,7 +4242,7 @@
       "sourceName": "Qatar University Graduate Admissions",
       "verified": false,
       "firstSeenAt": "2026-12-10T18:27:02.918Z",
-      "lastSeenAt": "2026-12-25T10:43:52.851Z",
+      "lastSeenAt": "2026-12-25T20:36:49.177Z",
       "score": 15,
       "status": "unknown",
       "applicationStatus": "Check source",
@@ -4395,7 +4343,7 @@
       "sourceName": "University of Nottingham – Postgraduate Funding",
       "verified": false,
       "firstSeenAt": "2026-12-10T18:27:02.918Z",
-      "lastSeenAt": "2026-12-25T10:43:52.851Z",
+      "lastSeenAt": "2026-12-25T20:36:49.177Z",
       "score": 15,
       "status": "unknown",
       "applicationStatus": "Check source",
@@ -4443,7 +4391,7 @@
       "sourceName": "University of Sheffield – Postgraduate Research Funding",
       "verified": false,
       "firstSeenAt": "2026-04-22T14:24:18.537Z",
-      "lastSeenAt": "2026-12-25T10:43:52.851Z",
+      "lastSeenAt": "2026-12-25T20:36:49.177Z",
       "score": 15,
       "status": "unknown",
       "applicationStatus": "Check source",
@@ -4452,57 +4400,6 @@
       "nextDeadlineIso": "",
       "nextOpensIso": "",
       "estimated": false,
-      "rolledOver": false
-    },
-    {
-      "id": "a5d5c3963369",
-      "sourceId": "scholarship-roar",
-      "title": "KU Leuven Scholarship 2027 – Application Process – Fully Funded",
-      "institution": "Scholarship Roar",
-      "country": "Belgium",
-      "region": "Europe",
-      "location": "Belgium",
-      "degreeLevel": "Master's",
-      "fields": "",
-      "funding": "",
-      "coverage": [],
-      "benefits": "If you plan to study in Belgium with financial support, the KU Leuven Scholarship is one of the best opportunities for international students.",
-      "eligibility": "KU Leuven offers a fully funded Science@Leuven scholarship for 2027-2028 for international students.",
-      "iraqEligible": null,
-      "summary": "If you plan to study in Belgium with financial support, the KU Leuven Scholarship is one of the best opportunities for international students. This scholarship provides fully funded programs at Belgian universities…",
-      "criteria": [
-        "KU Leuven offers a fully funded Science@Leuven scholarship for 2027-2028 for international students.",
-        "In this article, we will explain everything you need to know about the KU Leuven Scholarship, including its benefits, eligibility criteria, required documents, and a detailed step-by-step application process to help you apply successfully.",
-        "He writes scholarship guides and reviews all articles for eligibility, deadlines and application details.",
-        "Eligibility Criteria for the KU Leuven Scholarship The KU Leuven Scholarship provides the recipient with:"
-      ],
-      "requirements": [
-        "In this article, we will explain everything you need to know about the KU Leuven Scholarship, including its benefits, eligibility criteria, required documents, and a detailed step-by-step application process to help you apply successfully.",
-        "He writes scholarship guides and reviews all articles for eligibility, deadlines and application details.",
-        "Eligibility Criteria for the KU Leuven Scholarship The KU Leuven Scholarship provides the recipient with:"
-      ],
-      "url": "https://scholarshiproar.com/ku-leuven-masters-scholarships/",
-      "applyUrl": "https://scholarshiproar.com/ku-leuven-masters-scholarships/",
-      "opensIso": "",
-      "deadlineIso": "2026-12-19",
-      "deadlineType": "estimated",
-      "deadlineLabel": "",
-      "deadlineNote": "",
-      "cycle": null,
-      "statusHint": "",
-      "sourceType": "directory",
-      "sourceName": "Scholarship Roar",
-      "verified": false,
-      "firstSeenAt": "2026-12-22T10:24:31.020Z",
-      "lastSeenAt": "2026-12-25T10:43:52.851Z",
-      "score": 18,
-      "status": "closed",
-      "applicationStatus": "Closed",
-      "applicationStatusCode": "closed",
-      "deadline": "Closed 19 Dec 2026",
-      "nextDeadlineIso": "2026-12-19",
-      "nextOpensIso": "",
-      "estimated": true,
       "rolledOver": false
     },
     {
@@ -4549,7 +4446,7 @@
       "sourceName": "Scholarship Roar",
       "verified": false,
       "firstSeenAt": "2026-12-10T18:27:02.918Z",
-      "lastSeenAt": "2026-12-25T10:43:52.851Z",
+      "lastSeenAt": "2026-12-25T20:36:49.177Z",
       "score": 18,
       "status": "closed",
       "applicationStatus": "Closed",
@@ -4604,13 +4501,64 @@
       "sourceName": "Scholarship Roar",
       "verified": false,
       "firstSeenAt": "2026-12-13T17:56:01.296Z",
-      "lastSeenAt": "2026-12-25T10:43:52.851Z",
+      "lastSeenAt": "2026-12-25T20:36:49.177Z",
       "score": 18,
       "status": "closed",
       "applicationStatus": "Closed",
       "applicationStatusCode": "closed",
       "deadline": "Closed 11 Aug 2026",
       "nextDeadlineIso": "2026-08-11",
+      "nextOpensIso": "",
+      "estimated": true,
+      "rolledOver": false
+    },
+    {
+      "id": "f2e485acb609",
+      "sourceId": "wemakescholars",
+      "title": "27+ High/Secondary School Scholarships to Study Abroad",
+      "institution": "WeMakeScholars",
+      "country": "United States",
+      "region": "North America",
+      "location": "United States",
+      "degreeLevel": "Master's",
+      "fields": "",
+      "funding": "",
+      "coverage": [],
+      "benefits": "There are generally two types of scholarships fully funded scholarships and partially funded scholarships.",
+      "eligibility": "These scholarships are offered by governments, institutions universities, and foundations based in countries all over the world To start your application process you need to start by checking the eligibility criteria for the scholarships mentioned on this page to find the best one for you.",
+      "iraqEligible": null,
+      "summary": "Explore the latest High/Secondary School scholarships for Indian students in 2026-27 to study abroad. Check eligibility, award amounts, application deadlines, and how to apply.",
+      "criteria": [
+        "These scholarships are offered by governments, institutions universities, and foundations based in countries all over the world To start your application process you need to start by checking the eligibility criteria for the scholarships mentioned on this page to find the best one for you.",
+        "Duke Law India Masters scholarship 2027 Science & Technology Undergraduate Scholarship at NUS 2026 Scholarship Questions, Answered Not eligible for this scholarship?",
+        "India's first Scholarship Consultancy, will get you a study abroad admission with a scholarship.",
+        "Check eligibility, award amounts, application deadlines, and how to apply."
+      ],
+      "requirements": [
+        "Duke Law India Masters scholarship 2027 Science & Technology Undergraduate Scholarship at NUS 2026 Scholarship Questions, Answered Not eligible for this scholarship?",
+        "India's first Scholarship Consultancy, will get you a study abroad admission with a scholarship.",
+        "Check eligibility, award amounts, application deadlines, and how to apply."
+      ],
+      "url": "https://www.wemakescholars.com/high-secondary-school-scholarships-for-international-students",
+      "applyUrl": "https://www.wemakescholars.com/scholarship/ap-ambedkar-overseas-vidya-nidhi-scholarships-for-sc-students",
+      "opensIso": "",
+      "deadlineIso": "2025-11-05",
+      "deadlineType": "estimated",
+      "deadlineLabel": "",
+      "deadlineNote": "",
+      "cycle": null,
+      "statusHint": "",
+      "sourceType": "directory",
+      "sourceName": "WeMakeScholars",
+      "verified": false,
+      "firstSeenAt": "2026-12-21T10:46:50.776Z",
+      "lastSeenAt": "2026-12-25T20:36:49.177Z",
+      "score": 18,
+      "status": "closed",
+      "applicationStatus": "Closed",
+      "applicationStatusCode": "closed",
+      "deadline": "Closed 5 Nov 2025",
+      "nextDeadlineIso": "2025-11-05",
       "nextOpensIso": "",
       "estimated": true,
       "rolledOver": false
