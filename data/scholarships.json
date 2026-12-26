@@ -1,13 +1,13 @@
 {
   "meta": {
-    "generatedAt": "2026-12-25T20:36:49.177Z",
+    "generatedAt": "2026-12-26T10:13:06.338Z",
     "runMode": "live",
     "cadence": "Every 12 hours",
     "total": 79,
     "curatedCount": 50,
     "crawledCount": 29,
-    "freshCount": 57,
-    "absorbedCount": 33,
+    "freshCount": 59,
+    "absorbedCount": 34,
     "counts": {
       "open": 31,
       "upcoming": 23,
@@ -22,8 +22,8 @@
       "failedSources": 0,
       "discoveredUrls": 450,
       "discoveredUniversities": 0,
-      "fetchedPages": 322,
-      "failedPages": 128,
+      "fetchedPages": 319,
+      "failedPages": 131,
       "sources": [
         {
           "id": "a-star-singa",
@@ -38,7 +38,7 @@
         {
           "id": "academic-transfer",
           "label": "Academic Transfer – PhD Positions (Netherlands)",
-          "candidateUrls": 22
+          "candidateUrls": 2
         },
         {
           "id": "agence-universitaire-francophonie",
@@ -68,7 +68,7 @@
         {
           "id": "cambridge-trust",
           "label": "Cambridge Trust – Scholarships",
-          "candidateUrls": 2
+          "candidateUrls": 14
         },
         {
           "id": "chevening",
@@ -153,7 +153,7 @@
         {
           "id": "euraxess",
           "label": "EURAXESS Jobs (PhD)",
-          "candidateUrls": 18
+          "candidateUrls": 20
         },
         {
           "id": "findaphd",
@@ -669,7 +669,7 @@
       "sourceName": "Nanyang Technological University – Research Scholarships",
       "verified": false,
       "firstSeenAt": "2026-12-10T18:27:02.918Z",
-      "lastSeenAt": "2026-12-25T20:36:49.177Z",
+      "lastSeenAt": "2026-12-26T10:13:06.338Z",
       "score": 21,
       "status": "open",
       "applicationStatus": "Open",
@@ -729,7 +729,7 @@
       "nextOpensIso": "2026-09-28",
       "estimated": false,
       "rolledOver": false,
-      "lastCrawledAt": "2026-12-25T20:36:49.177Z"
+      "lastCrawledAt": "2026-12-26T10:13:06.338Z"
     },
     {
       "id": "814f75da20c1",
@@ -774,7 +774,7 @@
       "sourceName": "Scholars4Dev",
       "verified": false,
       "firstSeenAt": "2026-12-14T19:30:38.331Z",
-      "lastSeenAt": "2026-12-25T20:36:49.177Z",
+      "lastSeenAt": "2026-12-26T10:13:06.338Z",
       "score": 19,
       "status": "open",
       "applicationStatus": "Open",
@@ -831,7 +831,8 @@
       "nextDeadlineIso": "2027-01-06",
       "nextOpensIso": "",
       "estimated": false,
-      "rolledOver": false
+      "rolledOver": false,
+      "lastCrawledAt": "2026-12-26T10:13:06.338Z"
     },
     {
       "id": "gates-cambridge",
@@ -883,7 +884,7 @@
       "nextOpensIso": "",
       "estimated": false,
       "rolledOver": false,
-      "lastCrawledAt": "2026-12-25T20:36:49.177Z"
+      "lastCrawledAt": "2026-12-26T10:13:06.338Z"
     },
     {
       "id": "d987bc2eeed1",
@@ -929,7 +930,7 @@
       "sourceName": "WeMakeScholars",
       "verified": false,
       "firstSeenAt": "2026-12-24T10:34:27.830Z",
-      "lastSeenAt": "2026-12-25T20:36:49.177Z",
+      "lastSeenAt": "2026-12-26T10:13:06.338Z",
       "score": 19,
       "status": "open",
       "applicationStatus": "Open",
@@ -1071,7 +1072,7 @@
       "deadlineIso": "2027-01-08",
       "deadlineType": "confirmed",
       "deadlineLabel": "",
-      "deadlineNote": "Deadline auto-detected on the official page (2026-12-25). Double-check before applying.",
+      "deadlineNote": "Deadline auto-detected on the official page (2026-12-26). Double-check before applying.",
       "cycle": {
         "opens": "09-01",
         "closes": "11-30"
@@ -1088,7 +1089,7 @@
       "nextOpensIso": "2026-09-01",
       "estimated": false,
       "rolledOver": false,
-      "lastCrawledAt": "2026-12-25T20:36:49.177Z",
+      "lastCrawledAt": "2026-12-26T10:13:06.338Z",
       "deadlineSource": "crawler"
     },
     {
@@ -1126,7 +1127,7 @@
       "sourceName": "jobs.ac.uk – Funded PhD Studentships",
       "verified": false,
       "firstSeenAt": "2026-12-10T18:27:02.918Z",
-      "lastSeenAt": "2026-12-25T20:36:49.177Z",
+      "lastSeenAt": "2026-12-26T10:13:06.338Z",
       "score": 19,
       "status": "open",
       "applicationStatus": "Open",
@@ -1217,7 +1218,7 @@
       "deadlineIso": "2027-01-19",
       "deadlineType": "confirmed",
       "deadlineLabel": "",
-      "deadlineNote": "Deadline auto-detected on the official page (2026-12-25). Double-check before applying.",
+      "deadlineNote": "Deadline auto-detected on the official page (2026-12-26). Double-check before applying.",
       "cycle": null,
       "sourceType": "curated",
       "sourceName": "Curated and verified",
@@ -1231,7 +1232,7 @@
       "nextOpensIso": "",
       "estimated": false,
       "rolledOver": false,
-      "lastCrawledAt": "2026-12-25T20:36:49.177Z",
+      "lastCrawledAt": "2026-12-26T10:13:06.338Z",
       "deadlineSource": "crawler"
     },
     {
@@ -1273,7 +1274,7 @@
       "sourceName": "jobs.ac.uk – Funded PhD Studentships",
       "verified": false,
       "firstSeenAt": "2026-12-22T20:52:44.873Z",
-      "lastSeenAt": "2026-12-25T20:36:49.177Z",
+      "lastSeenAt": "2026-12-26T10:13:06.338Z",
       "score": 19,
       "status": "open",
       "applicationStatus": "Open",
@@ -1476,7 +1477,7 @@
       "nextOpensIso": "2026-10-01",
       "estimated": true,
       "rolledOver": false,
-      "lastCrawledAt": "2026-12-25T20:36:49.177Z"
+      "lastCrawledAt": "2026-12-26T10:13:06.338Z"
     },
     {
       "id": "vlir-uos-icp",
@@ -1575,7 +1576,7 @@
       "nextOpensIso": "",
       "estimated": false,
       "rolledOver": false,
-      "lastCrawledAt": "2026-12-25T20:36:49.177Z"
+      "lastCrawledAt": "2026-12-26T10:13:06.338Z"
     },
     {
       "id": "b5062b3f6f25",
@@ -1621,7 +1622,7 @@
       "sourceName": "Scholars4Dev",
       "verified": false,
       "firstSeenAt": "2026-12-14T19:30:38.331Z",
-      "lastSeenAt": "2026-12-23T10:18:50.949Z",
+      "lastSeenAt": "2026-12-26T10:13:06.338Z",
       "score": 19,
       "status": "open",
       "applicationStatus": "Open",
@@ -1681,7 +1682,7 @@
       "nextOpensIso": "2026-10-16",
       "estimated": true,
       "rolledOver": false,
-      "lastCrawledAt": "2026-12-25T20:36:49.177Z"
+      "lastCrawledAt": "2026-12-26T10:13:06.338Z"
     },
     {
       "id": "monash-graduate",
@@ -1777,7 +1778,7 @@
       "nextOpensIso": "",
       "estimated": false,
       "rolledOver": false,
-      "lastCrawledAt": "2026-12-25T20:36:49.177Z"
+      "lastCrawledAt": "2026-12-26T10:13:06.338Z"
     },
     {
       "id": "master-mind-flanders",
@@ -1921,7 +1922,7 @@
       "sourceName": "WeMakeScholars",
       "verified": false,
       "firstSeenAt": "2026-12-24T10:34:27.830Z",
-      "lastSeenAt": "2026-12-25T20:36:49.177Z",
+      "lastSeenAt": "2026-12-26T10:13:06.338Z",
       "score": 19,
       "status": "open",
       "applicationStatus": "Open",
@@ -2022,7 +2023,7 @@
       "sourceName": "Wageningen University – PhD Programme",
       "verified": false,
       "firstSeenAt": "2026-12-10T18:27:02.918Z",
-      "lastSeenAt": "2026-12-25T20:36:49.177Z",
+      "lastSeenAt": "2026-12-26T10:13:06.338Z",
       "score": 21,
       "status": "open",
       "applicationStatus": "Open",
@@ -2131,7 +2132,7 @@
       "sourceName": "University of Bath – Postgraduate Scholarships",
       "verified": false,
       "firstSeenAt": "2026-12-23T20:45:01.323Z",
-      "lastSeenAt": "2026-12-25T20:36:49.177Z",
+      "lastSeenAt": "2026-12-26T10:13:06.338Z",
       "score": 18,
       "status": "open",
       "applicationStatus": "Open",
@@ -2373,7 +2374,7 @@
       "nextOpensIso": "2027-01-10",
       "estimated": true,
       "rolledOver": false,
-      "lastCrawledAt": "2026-12-25T20:36:49.177Z"
+      "lastCrawledAt": "2026-12-26T10:13:06.338Z"
     },
     {
       "id": "jj-wbgsp",
@@ -2721,7 +2722,7 @@
       "nextOpensIso": "2027-04-15",
       "estimated": true,
       "rolledOver": true,
-      "lastCrawledAt": "2026-12-25T20:36:49.177Z"
+      "lastCrawledAt": "2026-12-26T10:13:06.338Z"
     },
     {
       "id": "mccall-macbain",
@@ -2770,7 +2771,7 @@
       "nextOpensIso": "2027-06-01",
       "estimated": true,
       "rolledOver": true,
-      "lastCrawledAt": "2026-12-25T20:36:49.177Z"
+      "lastCrawledAt": "2026-12-26T10:13:06.338Z"
     },
     {
       "id": "rhodes",
@@ -2821,7 +2822,7 @@
       "nextOpensIso": "2027-06-01",
       "estimated": true,
       "rolledOver": false,
-      "lastCrawledAt": "2026-12-25T20:36:49.177Z"
+      "lastCrawledAt": "2026-12-26T10:13:06.338Z"
     },
     {
       "id": "chevening",
@@ -2872,7 +2873,7 @@
       "nextOpensIso": "2027-08-04",
       "estimated": true,
       "rolledOver": true,
-      "lastCrawledAt": "2026-12-25T20:36:49.177Z"
+      "lastCrawledAt": "2026-12-26T10:13:06.338Z"
     },
     {
       "id": "knight-hennessy",
@@ -2922,7 +2923,7 @@
       "nextOpensIso": "2027-06-01",
       "estimated": true,
       "rolledOver": true,
-      "lastCrawledAt": "2026-12-25T20:36:49.177Z"
+      "lastCrawledAt": "2026-12-26T10:13:06.338Z"
     },
     {
       "id": "daad-study-scholarships",
@@ -3119,7 +3120,7 @@
       "nextOpensIso": "2027-10-01",
       "estimated": true,
       "rolledOver": false,
-      "lastCrawledAt": "2026-12-25T20:36:49.177Z"
+      "lastCrawledAt": "2026-12-26T10:13:06.338Z"
     },
     {
       "id": "swiss-government-excellence",
@@ -3171,7 +3172,7 @@
       "nextOpensIso": "2027-08-20",
       "estimated": true,
       "rolledOver": false,
-      "lastCrawledAt": "2026-12-25T20:36:49.177Z"
+      "lastCrawledAt": "2026-12-26T10:13:06.338Z"
     },
     {
       "id": "e0c01315b339",
@@ -3219,7 +3220,7 @@
       "sourceName": "Nanyang Technological University – Research Scholarships",
       "verified": false,
       "firstSeenAt": "2026-12-10T18:27:02.918Z",
-      "lastSeenAt": "2026-12-25T20:36:49.177Z",
+      "lastSeenAt": "2026-12-26T10:13:06.338Z",
       "score": 18,
       "status": "upcoming",
       "applicationStatus": "Upcoming",
@@ -3515,7 +3516,7 @@
       "nextOpensIso": "",
       "estimated": false,
       "rolledOver": false,
-      "lastCrawledAt": "2026-12-25T20:36:49.177Z"
+      "lastCrawledAt": "2026-12-26T10:13:06.338Z"
     },
     {
       "id": "nus-research-scholarship",
@@ -3604,7 +3605,7 @@
       "nextOpensIso": "",
       "estimated": false,
       "rolledOver": false,
-      "lastCrawledAt": "2026-12-25T20:36:49.177Z"
+      "lastCrawledAt": "2026-12-26T10:13:06.338Z"
     },
     {
       "id": "ubc-four-year-fellowship",
@@ -3649,7 +3650,7 @@
       "nextOpensIso": "",
       "estimated": false,
       "rolledOver": false,
-      "lastCrawledAt": "2026-12-25T20:36:49.177Z"
+      "lastCrawledAt": "2026-12-26T10:13:06.338Z"
     },
     {
       "id": "toronto-phd-funding",
@@ -3694,7 +3695,7 @@
       "nextOpensIso": "",
       "estimated": false,
       "rolledOver": false,
-      "lastCrawledAt": "2026-12-25T20:36:49.177Z"
+      "lastCrawledAt": "2026-12-26T10:13:06.338Z"
     },
     {
       "id": "ab49f54ce44d",
@@ -3732,7 +3733,7 @@
       "sourceName": "Nature Careers PhD positions",
       "verified": false,
       "firstSeenAt": "2026-12-10T18:27:02.918Z",
-      "lastSeenAt": "2026-12-25T20:36:49.177Z",
+      "lastSeenAt": "2026-12-26T10:13:06.338Z",
       "score": 12,
       "status": "unknown",
       "applicationStatus": "Check source",
@@ -3823,7 +3824,7 @@
       "sourceName": "Scholars4Dev",
       "verified": false,
       "firstSeenAt": "2026-12-10T18:27:02.918Z",
-      "lastSeenAt": "2026-12-25T20:36:49.177Z",
+      "lastSeenAt": "2026-12-26T10:13:06.338Z",
       "score": 16,
       "status": "unknown",
       "applicationStatus": "Check source",
@@ -3876,7 +3877,7 @@
       "sourceName": "Opportunities Corners",
       "verified": false,
       "firstSeenAt": "2026-12-10T18:27:02.918Z",
-      "lastSeenAt": "2026-12-25T20:36:49.177Z",
+      "lastSeenAt": "2026-12-26T10:13:06.338Z",
       "score": 16,
       "status": "unknown",
       "applicationStatus": "Check source",
@@ -3925,7 +3926,7 @@
       "sourceName": "Opportunities Corners",
       "verified": false,
       "firstSeenAt": "2026-12-10T18:27:02.918Z",
-      "lastSeenAt": "2026-12-25T20:36:49.177Z",
+      "lastSeenAt": "2026-12-26T10:13:06.338Z",
       "score": 16,
       "status": "unknown",
       "applicationStatus": "Check source",
@@ -3976,7 +3977,7 @@
       "sourceName": "jobs.ac.uk – Funded PhD Studentships",
       "verified": false,
       "firstSeenAt": "2026-12-18T19:48:46.575Z",
-      "lastSeenAt": "2026-12-25T20:36:49.177Z",
+      "lastSeenAt": "2026-12-26T10:13:06.338Z",
       "score": 16,
       "status": "unknown",
       "applicationStatus": "Check source",
@@ -4029,7 +4030,7 @@
       "sourceName": "Qatar University Graduate Admissions",
       "verified": false,
       "firstSeenAt": "2026-12-10T18:27:02.918Z",
-      "lastSeenAt": "2026-12-25T20:36:49.177Z",
+      "lastSeenAt": "2026-12-26T10:13:06.338Z",
       "score": 15,
       "status": "unknown",
       "applicationStatus": "Check source",
@@ -4083,7 +4084,7 @@
       "sourceName": "Qatar University Graduate Admissions",
       "verified": false,
       "firstSeenAt": "2026-12-10T18:27:02.918Z",
-      "lastSeenAt": "2026-12-25T20:36:49.177Z",
+      "lastSeenAt": "2026-12-26T10:13:06.338Z",
       "score": 15,
       "status": "unknown",
       "applicationStatus": "Check source",
@@ -4136,7 +4137,7 @@
       "sourceName": "Opportunities Corners",
       "verified": false,
       "firstSeenAt": "2026-12-10T18:27:02.918Z",
-      "lastSeenAt": "2026-12-25T20:36:49.177Z",
+      "lastSeenAt": "2026-12-26T10:13:06.338Z",
       "score": 16,
       "status": "unknown",
       "applicationStatus": "Check source",
@@ -4190,7 +4191,7 @@
       "sourceName": "Carnegie Mellon University – Graduate Fellowships",
       "verified": false,
       "firstSeenAt": "2026-12-10T18:27:02.918Z",
-      "lastSeenAt": "2026-12-25T20:36:49.177Z",
+      "lastSeenAt": "2026-12-26T10:13:06.338Z",
       "score": 15,
       "status": "unknown",
       "applicationStatus": "Check source",
@@ -4242,7 +4243,7 @@
       "sourceName": "Qatar University Graduate Admissions",
       "verified": false,
       "firstSeenAt": "2026-12-10T18:27:02.918Z",
-      "lastSeenAt": "2026-12-25T20:36:49.177Z",
+      "lastSeenAt": "2026-12-26T10:13:06.338Z",
       "score": 15,
       "status": "unknown",
       "applicationStatus": "Check source",
@@ -4343,7 +4344,7 @@
       "sourceName": "University of Nottingham – Postgraduate Funding",
       "verified": false,
       "firstSeenAt": "2026-12-10T18:27:02.918Z",
-      "lastSeenAt": "2026-12-25T20:36:49.177Z",
+      "lastSeenAt": "2026-12-26T10:13:06.338Z",
       "score": 15,
       "status": "unknown",
       "applicationStatus": "Check source",
@@ -4391,7 +4392,7 @@
       "sourceName": "University of Sheffield – Postgraduate Research Funding",
       "verified": false,
       "firstSeenAt": "2026-04-22T14:24:18.537Z",
-      "lastSeenAt": "2026-12-25T20:36:49.177Z",
+      "lastSeenAt": "2026-12-26T10:13:06.338Z",
       "score": 15,
       "status": "unknown",
       "applicationStatus": "Check source",
@@ -4446,7 +4447,7 @@
       "sourceName": "Scholarship Roar",
       "verified": false,
       "firstSeenAt": "2026-12-10T18:27:02.918Z",
-      "lastSeenAt": "2026-12-25T20:36:49.177Z",
+      "lastSeenAt": "2026-12-26T10:13:06.338Z",
       "score": 18,
       "status": "closed",
       "applicationStatus": "Closed",
@@ -4501,7 +4502,7 @@
       "sourceName": "Scholarship Roar",
       "verified": false,
       "firstSeenAt": "2026-12-13T17:56:01.296Z",
-      "lastSeenAt": "2026-12-25T20:36:49.177Z",
+      "lastSeenAt": "2026-12-26T10:13:06.338Z",
       "score": 18,
       "status": "closed",
       "applicationStatus": "Closed",
@@ -4552,7 +4553,7 @@
       "sourceName": "WeMakeScholars",
       "verified": false,
       "firstSeenAt": "2026-12-21T10:46:50.776Z",
-      "lastSeenAt": "2026-12-25T20:36:49.177Z",
+      "lastSeenAt": "2026-12-26T10:13:06.338Z",
       "score": 18,
       "status": "closed",
       "applicationStatus": "Closed",
